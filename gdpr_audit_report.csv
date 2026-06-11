@@ -1,0 +1,2001 @@
+RecordID,DataSubjectType,ProcessingPurpose,LegalBasis,Department,System,RiskScore,RiskLevel,HasSpecialCategory,IsEncrypted,RetentionBreached
+REC-00701,Customer,Analytics & Reporting,Contract,IT,Salesforce CRM,100,Critical,True,False,True
+REC-00625,Employee,Payroll Processing,,Legal,Internal DB,100,Critical,True,True,True
+REC-01277,Applicant,Security & Access Control,,HR,Access Control System,100,Critical,True,True,False
+REC-01742,Customer,Payroll Processing,Consent,Marketing,Access Control System,100,Critical,True,False,False
+REC-01789,Employee,Security & Access Control,,Operations,SAP HR,100,Critical,False,False,True
+REC-00610,Customer,HR Management,Legitimate Interest,Operations,Internal DB,100,Critical,True,False,False
+REC-00172,Customer,Payroll Processing,Contract,HR,Oracle ERP,100,Critical,True,True,False
+REC-01142,Applicant,Payroll Processing,Legitimate Interest,Operations,Oracle ERP,100,Critical,True,False,False
+REC-00161,Contractor,HR Management,Contract,Finance,Workday,100,Critical,True,False,False
+REC-00763,Employee,Payroll Processing,Legitimate Interest,IT,Oracle ERP,100,Critical,True,False,False
+REC-00238,Employee,Payroll Processing,,Marketing,Salesforce CRM,100,Critical,False,False,False
+REC-00199,Customer,Customer Service,Consent,Operations,Internal DB,100,Critical,True,True,False
+REC-00289,Customer,HR Management,Contract,Marketing,Salesforce CRM,100,Critical,True,False,False
+REC-00015,Customer,HR Management,Legitimate Interest,HR,Oracle ERP,100,Critical,True,False,True
+REC-01436,Customer,Analytics & Reporting,Contract,HR,Workday,100,Critical,True,True,False
+REC-00919,Contractor,Analytics & Reporting,,Legal,Access Control System,95,Critical,True,False,True
+REC-01853,Employee,Marketing,,Marketing,Workday,95,Critical,False,True,False
+REC-01815,Employee,Security & Access Control,Contract,Legal,Internal DB,95,Critical,True,False,False
+REC-01857,Employee,Security & Access Control,Legal Obligation,Operations,Email Server,95,Critical,True,True,True
+REC-01246,Contractor,Payroll Processing,,IT,Access Control System,95,Critical,True,False,True
+REC-01790,Contractor,Marketing,,Finance,SAP HR,95,Critical,True,False,True
+REC-00032,Employee,Payroll Processing,Legitimate Interest,Operations,Oracle ERP,95,Critical,False,False,False
+REC-00528,Employee,Analytics & Reporting,Legal Obligation,IT,Oracle ERP,95,Critical,True,False,False
+REC-01976,Employee,Security & Access Control,Consent,Finance,Workday,95,Critical,True,False,False
+REC-01939,Customer,Analytics & Reporting,Contract,Finance,SAP HR,95,Critical,True,False,True
+REC-01132,Customer,HR Management,,IT,Internal DB,95,Critical,True,False,False
+REC-00465,Employee,Payroll Processing,Consent,Legal,SAP HR,95,Critical,True,False,False
+REC-00249,Employee,Security & Access Control,Legal Obligation,HR,Oracle ERP,95,Critical,True,False,False
+REC-01318,Employee,Analytics & Reporting,Legal Obligation,Legal,Internal DB,95,Critical,True,False,True
+REC-01410,Employee,Analytics & Reporting,Contract,Finance,Internal DB,95,Critical,True,True,False
+REC-01776,Employee,Payroll Processing,,HR,Workday,95,Critical,False,False,False
+REC-01671,Employee,Security & Access Control,Contract,Sales,Oracle ERP,95,Critical,True,False,False
+REC-01034,Employee,Payroll Processing,,IT,SAP HR,95,Critical,True,False,True
+REC-01331,Applicant,Marketing,Legitimate Interest,Operations,Access Control System,95,Critical,True,False,True
+REC-01218,Employee,Customer Service,Contract,Marketing,Oracle ERP,90,Critical,True,False,True
+REC-00698,Contractor,Payroll Processing,,Operations,Oracle ERP,90,Critical,False,False,False
+REC-01944,Applicant,Analytics & Reporting,Consent,IT,Email Server,90,Critical,True,True,False
+REC-00972,Customer,Marketing,Contract,Legal,Access Control System,90,Critical,True,True,False
+REC-00373,Customer,HR Management,Consent,Legal,Salesforce CRM,90,Critical,True,True,False
+REC-01358,Customer,Customer Service,Legitimate Interest,Finance,Email Server,90,Critical,False,False,False
+REC-01792,Contractor,Marketing,,Sales,Access Control System,90,Critical,False,False,False
+REC-00842,Employee,Analytics & Reporting,Legal Obligation,Marketing,Workday,90,Critical,True,True,True
+REC-01620,Employee,Security & Access Control,Contract,Marketing,Oracle ERP,90,Critical,True,False,False
+REC-01480,Applicant,Analytics & Reporting,Contract,IT,Oracle ERP,90,Critical,False,False,False
+REC-00556,Contractor,Security & Access Control,Contract,HR,SAP HR,90,Critical,True,True,True
+REC-01499,Applicant,Analytics & Reporting,,IT,Oracle ERP,90,Critical,False,False,False
+REC-01427,Contractor,Analytics & Reporting,,HR,Access Control System,90,Critical,False,True,False
+REC-01477,Customer,HR Management,Contract,HR,Oracle ERP,90,Critical,True,False,False
+REC-01468,Customer,HR Management,Contract,Sales,Oracle ERP,90,Critical,True,False,True
+REC-00237,Customer,Customer Service,Contract,Marketing,Workday,90,Critical,True,False,True
+REC-01519,Contractor,Analytics & Reporting,,Sales,SAP HR,90,Critical,False,True,True
+REC-00188,Employee,Security & Access Control,Contract,Legal,Internal DB,90,Critical,False,True,False
+REC-00716,Customer,HR Management,Consent,Finance,Access Control System,90,Critical,True,True,False
+REC-01043,Applicant,HR Management,Legal Obligation,Finance,Workday,90,Critical,True,False,False
+REC-01056,Customer,Analytics & Reporting,Contract,Finance,Internal DB,85,Critical,True,False,True
+REC-00711,Applicant,Marketing,Legitimate Interest,Operations,Access Control System,85,Critical,True,True,True
+REC-01138,Customer,HR Management,Contract,Finance,Access Control System,85,Critical,True,True,True
+REC-01140,Customer,Analytics & Reporting,Legitimate Interest,Legal,Access Control System,85,Critical,True,False,False
+REC-01707,Employee,Security & Access Control,Legal Obligation,IT,Email Server,85,Critical,False,False,False
+REC-01844,Employee,Marketing,Legitimate Interest,HR,SAP HR,85,Critical,True,True,True
+REC-01751,Contractor,Payroll Processing,Consent,Legal,Email Server,85,Critical,False,False,False
+REC-00971,Employee,Payroll Processing,Contract,IT,Oracle ERP,85,Critical,True,False,False
+REC-00179,Customer,Analytics & Reporting,Contract,HR,Oracle ERP,85,Critical,True,True,True
+REC-01910,Contractor,Customer Service,Consent,Finance,Internal DB,85,Critical,True,False,True
+REC-00488,Employee,Customer Service,Legitimate Interest,HR,Email Server,85,Critical,True,True,True
+REC-00656,Employee,Payroll Processing,Consent,IT,Email Server,85,Critical,False,False,True
+REC-01483,Applicant,Payroll Processing,Legal Obligation,Legal,Email Server,85,Critical,True,False,False
+REC-00828,Employee,Security & Access Control,Contract,HR,Access Control System,85,Critical,True,True,False
+REC-00312,Customer,Security & Access Control,Legitimate Interest,,Email Server,85,Critical,True,True,True
+REC-00566,Customer,HR Management,Consent,Marketing,Email Server,85,Critical,True,False,True
+REC-01309,Customer,HR Management,Consent,Legal,Access Control System,85,Critical,True,True,False
+REC-00824,Employee,HR Management,,Marketing,Internal DB,85,Critical,True,True,False
+REC-01009,Customer,HR Management,Contract,Operations,Oracle ERP,85,Critical,False,False,True
+REC-01357,Employee,Marketing,Contract,HR,SAP HR,85,Critical,True,True,False
+REC-01830,Applicant,Customer Service,Legitimate Interest,Marketing,Internal DB,85,Critical,False,False,False
+REC-01571,Employee,Analytics & Reporting,,Sales,Workday,85,Critical,True,True,False
+REC-00843,Employee,HR Management,Contract,IT,SAP HR,85,Critical,True,True,True
+REC-01577,Customer,Marketing,Contract,Sales,Access Control System,85,Critical,False,False,True
+REC-01929,Contractor,Security & Access Control,Consent,Marketing,SAP HR,85,Critical,False,False,False
+REC-00650,Contractor,HR Management,Contract,Marketing,Salesforce CRM,85,Critical,True,False,True
+REC-01609,Employee,Marketing,Legitimate Interest,Finance,Email Server,85,Critical,False,False,False
+REC-01029,Customer,Customer Service,,IT,Email Server,85,Critical,False,True,False
+REC-01014,Contractor,Security & Access Control,Legitimate Interest,HR,Access Control System,85,Critical,True,True,True
+REC-00256,Customer,Customer Service,Legitimate Interest,Marketing,SAP HR,85,Critical,True,False,True
+REC-00239,Employee,Payroll Processing,Contract,HR,Salesforce CRM,85,Critical,True,True,False
+REC-01606,Employee,Payroll Processing,,Marketing,Email Server,85,Critical,False,True,False
+REC-01591,Employee,Customer Service,,HR,Email Server,85,Critical,False,False,True
+REC-00552,Employee,HR Management,Contract,Finance,Email Server,85,Critical,True,True,False
+REC-00443,Customer,Customer Service,Contract,IT,Salesforce CRM,80,Critical,True,True,True
+REC-00022,Employee,Analytics & Reporting,,Sales,SAP HR,80,Critical,False,True,True
+REC-01656,Employee,Security & Access Control,Contract,Legal,Email Server,80,Critical,True,False,True
+REC-00996,Customer,Marketing,Contract,Sales,Internal DB,80,Critical,True,False,True
+REC-00904,Customer,Analytics & Reporting,,Sales,Salesforce CRM,80,Critical,False,True,True
+REC-01636,Customer,Marketing,Legal Obligation,Sales,Internal DB,80,Critical,True,True,False
+REC-01542,Customer,HR Management,Legal Obligation,Sales,Internal DB,80,Critical,False,False,False
+REC-01028,Customer,Marketing,Legal Obligation,Legal,Email Server,80,Critical,True,True,False
+REC-01597,Customer,Security & Access Control,Consent,IT,Email Server,80,Critical,False,False,False
+REC-01569,Employee,Customer Service,Legal Obligation,Legal,Email Server,80,Critical,True,False,False
+REC-00246,Customer,Analytics & Reporting,Contract,Operations,Access Control System,80,Critical,True,False,False
+REC-00124,Applicant,Analytics & Reporting,Contract,HR,Oracle ERP,80,Critical,True,False,False
+REC-01240,Customer,Marketing,Consent,Finance,SAP HR,80,Critical,False,False,False
+REC-01342,Employee,Payroll Processing,Contract,Finance,Salesforce CRM,80,Critical,False,True,False
+REC-00294,Customer,Payroll Processing,Legitimate Interest,Marketing,Email Server,80,Critical,True,True,True
+REC-00915,Customer,Security & Access Control,Contract,HR,Salesforce CRM,80,Critical,True,True,True
+REC-00468,Employee,Security & Access Control,,HR,Internal DB,80,Critical,False,False,True
+REC-00721,Customer,Customer Service,Legitimate Interest,HR,Access Control System,80,Critical,True,False,False
+REC-00699,Customer,Marketing,Legitimate Interest,IT,Oracle ERP,80,Critical,True,False,True
+REC-00822,Applicant,Customer Service,,Finance,Internal DB,80,Critical,False,False,False
+REC-00652,Employee,Security & Access Control,Contract,HR,Workday,80,Critical,True,False,True
+REC-01035,Employee,HR Management,Legal Obligation,IT,Access Control System,80,Critical,True,False,False
+REC-01691,Customer,HR Management,Contract,Legal,Internal DB,80,Critical,True,True,False
+REC-00923,Customer,Payroll Processing,Contract,Finance,Access Control System,80,Critical,False,False,False
+REC-00581,Customer,Marketing,,HR,Oracle ERP,80,Critical,False,True,True
+REC-00047,Employee,Security & Access Control,,Operations,Access Control System,80,Critical,False,False,True
+REC-00648,Employee,HR Management,,Sales,Workday,80,Critical,True,True,True
+REC-01424,Customer,Security & Access Control,Legal Obligation,Operations,Oracle ERP,80,Critical,True,True,False
+REC-01375,Applicant,Customer Service,Contract,HR,Internal DB,80,Critical,True,False,False
+REC-00723,Employee,Marketing,Contract,Legal,Email Server,80,Critical,True,True,True
+REC-00722,Employee,Payroll Processing,Contract,HR,Oracle ERP,80,Critical,True,True,True
+REC-00396,Customer,Payroll Processing,Legitimate Interest,Operations,Workday,80,Critical,True,True,True
+REC-01273,Customer,Analytics & Reporting,Legitimate Interest,Operations,Salesforce CRM,80,Critical,False,False,False
+REC-00992,Customer,Marketing,,Legal,Salesforce CRM,80,Critical,True,True,False
+REC-00469,Employee,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,80,Critical,True,True,False
+REC-01515,Contractor,Analytics & Reporting,Contract,Legal,Internal DB,80,Critical,True,False,False
+REC-00407,Customer,Marketing,Legitimate Interest,Finance,Access Control System,80,Critical,True,False,False
+REC-01042,Contractor,Marketing,Legal Obligation,HR,Salesforce CRM,80,Critical,True,False,True
+REC-00314,Customer,Marketing,Legitimate Interest,Legal,Salesforce CRM,80,Critical,True,False,False
+REC-01863,Customer,HR Management,Consent,IT,Email Server,75,High,True,False,True
+REC-00023,Customer,Security & Access Control,Contract,HR,Workday,75,High,False,False,False
+REC-01429,Employee,HR Management,Legitimate Interest,HR,Access Control System,75,High,False,False,False
+REC-01681,Applicant,HR Management,Consent,HR,Access Control System,75,High,True,True,False
+REC-01125,Customer,Marketing,Legal Obligation,HR,Workday,75,High,True,True,False
+REC-01026,Employee,Security & Access Control,Consent,HR,SAP HR,75,High,True,False,False
+REC-00901,Employee,Payroll Processing,Contract,HR,Email Server,75,High,True,False,False
+REC-01118,Employee,Payroll Processing,Legitimate Interest,IT,Access Control System,75,High,True,False,True
+REC-01654,Customer,HR Management,Legal Obligation,Operations,Access Control System,75,High,True,True,False
+REC-01692,Employee,Security & Access Control,,Marketing,Email Server,75,High,False,False,True
+REC-00978,Contractor,HR Management,Legitimate Interest,Finance,Oracle ERP,75,High,False,True,False
+REC-00988,Applicant,Customer Service,Contract,HR,Salesforce CRM,75,High,True,False,False
+REC-00737,Employee,Analytics & Reporting,Contract,HR,SAP HR,75,High,False,True,False
+REC-00054,Customer,Analytics & Reporting,Consent,Operations,SAP HR,75,High,False,True,True
+REC-00068,Employee,Customer Service,Legal Obligation,Finance,Access Control System,75,High,True,False,False
+REC-01859,Customer,Customer Service,Contract,Finance,SAP HR,75,High,True,False,True
+REC-00405,Employee,Security & Access Control,Legal Obligation,Sales,SAP HR,75,High,True,True,True
+REC-01858,Customer,Security & Access Control,Contract,Finance,Workday,75,High,True,True,False
+REC-00096,Employee,Analytics & Reporting,Legal Obligation,Legal,SAP HR,75,High,False,True,False
+REC-01848,Contractor,HR Management,Legitimate Interest,Sales,Internal DB,75,High,True,False,False
+REC-01778,Employee,HR Management,Contract,Finance,Access Control System,75,High,True,True,False
+REC-01129,Employee,Analytics & Reporting,Contract,Marketing,Internal DB,75,High,True,False,True
+REC-00140,Employee,HR Management,Legal Obligation,Operations,Email Server,75,High,True,False,True
+REC-01137,Customer,Marketing,Contract,Operations,Workday,75,High,False,False,False
+REC-01307,Contractor,Security & Access Control,Legal Obligation,IT,SAP HR,75,High,True,False,False
+REC-01270,Customer,Marketing,Consent,HR,Access Control System,75,High,True,True,True
+REC-00110,Employee,HR Management,Legitimate Interest,Marketing,Access Control System,75,High,True,True,False
+REC-01423,Customer,Payroll Processing,Contract,Legal,Workday,75,High,True,False,True
+REC-00627,Customer,Marketing,Contract,Operations,Oracle ERP,75,High,True,False,True
+REC-00337,Contractor,Analytics & Reporting,Legitimate Interest,HR,Workday,75,High,True,True,False
+REC-00341,Customer,HR Management,Legal Obligation,IT,SAP HR,75,High,True,False,False
+REC-00060,Applicant,Analytics & Reporting,Contract,Marketing,Email Server,75,High,False,False,False
+REC-00313,Employee,HR Management,Legitimate Interest,HR,Workday,75,High,True,True,True
+REC-01487,Customer,Customer Service,Contract,HR,Email Server,75,High,False,False,True
+REC-00210,Employee,Customer Service,Legal Obligation,Sales,Internal DB,75,High,True,False,True
+REC-00651,Applicant,Analytics & Reporting,Contract,Finance,Workday,75,High,True,True,False
+REC-00564,Employee,HR Management,Legal Obligation,IT,Oracle ERP,75,High,True,False,False
+REC-00464,Contractor,HR Management,Legal Obligation,HR,Email Server,75,High,True,True,True
+REC-00285,Employee,Marketing,Legal Obligation,HR,Salesforce CRM,75,High,True,True,True
+REC-01543,Customer,Customer Service,Contract,Finance,Internal DB,75,High,True,False,True
+REC-00203,Customer,Payroll Processing,Legitimate Interest,Finance,Salesforce CRM,75,High,True,False,False
+REC-01549,Customer,Analytics & Reporting,Contract,Finance,Email Server,75,High,True,True,True
+REC-00874,Contractor,Analytics & Reporting,Legal Obligation,Legal,SAP HR,75,High,True,False,True
+REC-00192,Customer,Analytics & Reporting,Legitimate Interest,Legal,Salesforce CRM,75,High,True,False,False
+REC-00671,Contractor,HR Management,Contract,HR,Email Server,75,High,False,False,False
+REC-00259,Customer,Analytics & Reporting,Contract,HR,Access Control System,75,High,True,True,False
+REC-00683,Employee,Customer Service,Legal Obligation,Marketing,Workday,75,High,False,False,True
+REC-01328,Employee,Customer Service,Legitimate Interest,Marketing,Salesforce CRM,75,High,False,False,True
+REC-01497,Customer,Analytics & Reporting,Contract,Finance,Salesforce CRM,75,High,True,False,False
+REC-01494,Applicant,Marketing,Contract,Legal,Email Server,75,High,False,False,True
+REC-01629,Customer,Analytics & Reporting,Legitimate Interest,HR,Internal DB,75,High,True,False,True
+REC-01079,Customer,Customer Service,Legal Obligation,HR,Access Control System,75,High,True,False,True
+REC-00955,Contractor,Customer Service,Legal Obligation,Operations,Email Server,75,High,True,True,True
+REC-00607,Employee,Payroll Processing,Contract,Marketing,SAP HR,75,High,True,False,False
+REC-01836,Contractor,Marketing,Consent,HR,Salesforce CRM,75,High,True,True,True
+REC-00960,Customer,Marketing,Contract,HR,Access Control System,75,High,True,True,True
+REC-01649,Employee,Security & Access Control,Legitimate Interest,Legal,Internal DB,75,High,True,False,False
+REC-01224,Employee,Marketing,Legal Obligation,HR,Oracle ERP,75,High,True,True,True
+REC-00754,Employee,Marketing,Consent,Marketing,Salesforce CRM,75,High,True,True,False
+REC-00679,Employee,Analytics & Reporting,,Legal,Email Server,75,High,True,True,True
+REC-00424,Contractor,Analytics & Reporting,Consent,Legal,Internal DB,70,High,True,True,False
+REC-01352,Employee,Security & Access Control,Contract,IT,Email Server,70,High,True,True,True
+REC-01256,Contractor,Marketing,Legal Obligation,HR,Oracle ERP,70,High,True,False,False
+REC-01027,Employee,Customer Service,Consent,IT,Email Server,70,High,True,True,False
+REC-00225,Employee,Analytics & Reporting,Consent,Legal,Access Control System,70,High,True,False,False
+REC-01761,Customer,Marketing,Legitimate Interest,HR,Internal DB,70,High,False,True,False
+REC-01233,Customer,Payroll Processing,Consent,Operations,Internal DB,70,High,True,True,False
+REC-01736,Applicant,Payroll Processing,Contract,Marketing,Oracle ERP,70,High,False,True,False
+REC-00958,Customer,Marketing,Contract,Sales,Oracle ERP,70,High,False,False,False
+REC-01648,Customer,Analytics & Reporting,Contract,Sales,Internal DB,70,High,False,False,False
+REC-00600,Contractor,Payroll Processing,Legitimate Interest,Legal,Email Server,70,High,False,False,False
+REC-00598,Employee,Marketing,Legal Obligation,Finance,Salesforce CRM,70,High,True,False,True
+REC-01723,Employee,Customer Service,Consent,Legal,Salesforce CRM,70,High,True,True,False
+REC-00934,Customer,Analytics & Reporting,,Marketing,Internal DB,70,High,False,False,False
+REC-00585,Employee,Payroll Processing,Legitimate Interest,HR,Internal DB,70,High,True,True,False
+REC-00582,Customer,Analytics & Reporting,Contract,Legal,SAP HR,70,High,False,False,False
+REC-01646,Employee,Customer Service,Legitimate Interest,Operations,SAP HR,70,High,False,False,False
+REC-00854,Employee,Security & Access Control,Legitimate Interest,Finance,Internal DB,70,High,False,True,True
+REC-01502,Employee,Customer Service,Consent,HR,Internal DB,70,High,False,False,False
+REC-00279,Employee,Analytics & Reporting,Consent,Finance,Access Control System,70,High,False,False,False
+REC-01539,Contractor,Analytics & Reporting,Consent,Sales,Salesforce CRM,70,High,True,True,False
+REC-01530,Customer,HR Management,Contract,Legal,Workday,70,High,True,False,True
+REC-01463,Contractor,Analytics & Reporting,Contract,IT,Salesforce CRM,70,High,False,False,False
+REC-00243,Applicant,Customer Service,Contract,HR,Workday,70,High,True,False,True
+REC-01642,Contractor,HR Management,Legitimate Interest,IT,Salesforce CRM,70,High,False,False,False
+REC-01644,Customer,Analytics & Reporting,Legitimate Interest,Operations,Access Control System,70,High,True,True,False
+REC-01508,Customer,Security & Access Control,Legal Obligation,Operations,Oracle ERP,70,High,True,False,True
+REC-00206,Applicant,Marketing,Contract,Finance,Internal DB,70,High,False,False,False
+REC-01511,Customer,Security & Access Control,Legitimate Interest,IT,Internal DB,70,High,False,True,True
+REC-00220,Contractor,Payroll Processing,Consent,Finance,Workday,70,High,False,False,False
+REC-00218,Employee,Marketing,Legitimate Interest,HR,Internal DB,70,High,True,False,False
+REC-01081,Customer,Marketing,Contract,Operations,Email Server,70,High,False,False,False
+REC-01627,Contractor,Analytics & Reporting,,IT,Access Control System,70,High,True,True,True
+REC-01049,Contractor,Security & Access Control,Contract,Sales,SAP HR,70,High,True,False,False
+REC-00546,Employee,Customer Service,Legitimate Interest,Legal,Email Server,70,High,False,False,False
+REC-01422,Employee,HR Management,Contract,Finance,Email Server,70,High,False,False,False
+REC-00922,Employee,Security & Access Control,,Marketing,Email Server,70,High,False,True,False
+REC-01406,Customer,Payroll Processing,Consent,Finance,Workday,70,High,False,True,False
+REC-00338,Employee,Analytics & Reporting,Contract,Legal,Email Server,70,High,True,False,False
+REC-00343,Customer,Customer Service,Legitimate Interest,Sales,Access Control System,70,High,True,False,True
+REC-00342,Employee,Security & Access Control,Legal Obligation,Operations,SAP HR,70,High,False,False,False
+REC-00357,Employee,Analytics & Reporting,Legitimate Interest,IT,Access Control System,70,High,True,False,True
+REC-00311,Customer,Payroll Processing,Contract,Legal,Internal DB,70,High,False,False,False
+REC-00819,Customer,HR Management,Legitimate Interest,Sales,Email Server,70,High,True,True,False
+REC-00578,Employee,Analytics & Reporting,Legitimate Interest,HR,Internal DB,70,High,True,False,False
+REC-01492,Employee,Customer Service,Contract,Sales,Access Control System,70,High,True,False,False
+REC-00673,Customer,HR Management,,IT,Workday,70,High,True,True,False
+REC-00789,Employee,Marketing,Contract,Operations,Workday,70,High,True,False,False
+REC-01949,Applicant,Analytics & Reporting,Contract,HR,SAP HR,70,High,False,False,False
+REC-00479,Customer,Customer Service,Contract,HR,Salesforce CRM,70,High,True,False,False
+REC-01201,Customer,Marketing,Contract,HR,Oracle ERP,70,High,False,False,False
+REC-01180,Employee,Customer Service,Legitimate Interest,HR,Oracle ERP,70,High,False,True,False
+REC-00991,Customer,Customer Service,Contract,HR,Workday,70,High,True,False,False
+REC-00563,Contractor,Marketing,Contract,Legal,Access Control System,70,High,True,False,False
+REC-01181,Employee,Security & Access Control,Legitimate Interest,Legal,Internal DB,70,High,True,True,False
+REC-00560,Employee,Payroll Processing,Contract,IT,Salesforce CRM,70,High,True,False,True
+REC-00283,Employee,Analytics & Reporting,Legal Obligation,IT,Internal DB,70,High,True,False,True
+REC-00471,Employee,Payroll Processing,Contract,Marketing,Access Control System,70,High,False,False,False
+REC-00632,Customer,Marketing,Legal Obligation,Marketing,Salesforce CRM,70,High,True,True,True
+REC-00900,Contractor,Security & Access Control,Contract,IT,Access Control System,70,High,True,True,True
+REC-00891,Contractor,Marketing,,Sales,Oracle ERP,70,High,False,True,False
+REC-00889,Customer,Analytics & Reporting,Legitimate Interest,Legal,Email Server,70,High,True,True,False
+REC-01676,Customer,Marketing,Contract,Marketing,Internal DB,70,High,True,False,False
+REC-00205,Employee,HR Management,Contract,Operations,Access Control System,70,High,False,False,False
+REC-01621,Applicant,Payroll Processing,,Operations,Oracle ERP,70,High,False,True,False
+REC-00861,Customer,HR Management,Contract,Operations,Salesforce CRM,70,High,True,False,False
+REC-00856,Applicant,Security & Access Control,Contract,Legal,Access Control System,70,High,True,True,False
+REC-00750,Customer,Customer Service,Contract,IT,Internal DB,70,High,False,True,True
+REC-01865,Contractor,Payroll Processing,Consent,Marketing,Access Control System,70,High,True,False,True
+REC-00761,Customer,Payroll Processing,Consent,Sales,Salesforce CRM,70,High,False,False,True
+REC-00805,Customer,Customer Service,Legitimate Interest,Finance,Access Control System,70,High,False,False,False
+REC-01840,Contractor,Analytics & Reporting,,Legal,Salesforce CRM,70,High,False,True,False
+REC-00090,Employee,Customer Service,Legal Obligation,Finance,Email Server,70,High,False,False,False
+REC-01860,Customer,Payroll Processing,Legitimate Interest,Legal,Salesforce CRM,70,High,False,False,False
+REC-00421,Employee,Security & Access Control,Legitimate Interest,Sales,Workday,70,High,True,True,True
+REC-00021,Customer,HR Management,Consent,Finance,Access Control System,70,High,True,True,False
+REC-00591,Employee,HR Management,Contract,Sales,Oracle ERP,70,High,True,True,True
+REC-00797,Contractor,Marketing,Consent,Sales,Salesforce CRM,70,High,True,False,True
+REC-01279,Customer,Analytics & Reporting,Legitimate Interest,Finance,Workday,70,High,True,False,True
+REC-01144,Customer,Security & Access Control,Legitimate Interest,Operations,SAP HR,70,High,True,False,True
+REC-00151,Employee,Marketing,Contract,Operations,Internal DB,70,High,True,False,False
+REC-01098,Employee,Security & Access Control,Legitimate Interest,Legal,Oracle ERP,70,High,True,True,True
+REC-01101,Employee,Payroll Processing,Consent,Marketing,SAP HR,70,High,True,False,True
+REC-01382,Employee,Customer Service,Consent,IT,SAP HR,70,High,False,False,False
+REC-01384,Customer,Customer Service,Legal Obligation,Operations,Salesforce CRM,70,High,True,True,False
+REC-01376,Customer,Analytics & Reporting,Consent,Operations,SAP HR,70,High,True,False,True
+REC-01368,Contractor,Security & Access Control,Contract,Operations,Workday,70,High,False,False,False
+REC-01301,Contractor,Marketing,Legitimate Interest,Operations,Access Control System,70,High,False,False,False
+REC-00116,Contractor,Payroll Processing,Contract,Operations,Oracle ERP,70,High,True,False,True
+REC-01842,Employee,Customer Service,Contract,Operations,Access Control System,70,High,True,True,False
+REC-01397,Applicant,Marketing,Consent,HR,Internal DB,70,High,True,True,False
+REC-01892,Contractor,Customer Service,Consent,HR,Internal DB,70,High,True,False,True
+REC-00368,Employee,Customer Service,Contract,IT,Workday,70,High,True,False,False
+REC-01706,Applicant,Marketing,Contract,Sales,Internal DB,70,High,True,True,False
+REC-01886,Applicant,Analytics & Reporting,Contract,HR,Oracle ERP,70,High,True,False,True
+REC-01807,Contractor,HR Management,Contract,IT,Access Control System,70,High,True,False,True
+REC-01811,Customer,HR Management,Legitimate Interest,Legal,SAP HR,70,High,False,False,False
+REC-01793,Applicant,Security & Access Control,Consent,Finance,Oracle ERP,70,High,True,False,False
+REC-01795,Employee,Marketing,,Finance,Email Server,70,High,False,False,False
+REC-01726,Customer,Analytics & Reporting,Legitimate Interest,Legal,SAP HR,70,High,True,True,False
+REC-01155,Customer,Customer Service,Legitimate Interest,HR,Access Control System,70,High,True,False,True
+REC-00163,Contractor,HR Management,Consent,Legal,Salesforce CRM,70,High,False,False,True
+REC-01942,Contractor,Marketing,Legitimate Interest,Sales,Access Control System,70,High,True,True,False
+REC-00000,Employee,Payroll Processing,Legal Obligation,Operations,Workday,70,High,True,True,True
+REC-00706,Customer,HR Management,Legitimate Interest,Finance,Email Server,70,High,True,True,False
+REC-01392,Contractor,Analytics & Reporting,Contract,HR,Oracle ERP,70,High,False,False,True
+REC-00317,Customer,Customer Service,Legitimate Interest,Finance,Salesforce CRM,65,High,True,True,True
+REC-00291,Employee,HR Management,Contract,Sales,SAP HR,65,High,True,False,False
+REC-01162,Employee,Customer Service,Legitimate Interest,Sales,SAP HR,65,High,True,True,True
+REC-00543,Contractor,Payroll Processing,Legitimate Interest,Marketing,SAP HR,65,High,True,False,False
+REC-00267,Customer,Marketing,Consent,HR,SAP HR,65,High,True,False,False
+REC-00395,Customer,HR Management,Contract,Legal,Access Control System,65,High,True,True,False
+REC-00122,Applicant,Customer Service,Legal Obligation,IT,Access Control System,65,High,True,False,True
+REC-01249,Employee,Customer Service,Legal Obligation,IT,Workday,65,High,True,True,False
+REC-00428,Employee,Marketing,Legal Obligation,IT,SAP HR,65,High,True,True,True
+REC-01351,Employee,Marketing,Legal Obligation,HR,Workday,65,High,False,False,False
+REC-01363,Customer,Analytics & Reporting,Contract,IT,Workday,65,High,False,False,False
+REC-01245,Employee,Customer Service,Legitimate Interest,Operations,Oracle ERP,65,High,True,True,False
+REC-01760,Employee,Payroll Processing,Contract,Sales,Oracle ERP,65,High,False,False,True
+REC-01242,Applicant,Customer Service,Legal Obligation,Operations,SAP HR,65,High,False,False,False
+REC-00449,Employee,Security & Access Control,Contract,Legal,Email Server,65,High,False,False,False
+REC-01185,Employee,Marketing,Contract,Legal,Oracle ERP,65,High,False,False,False
+REC-01188,Contractor,HR Management,Consent,Legal,SAP HR,65,High,False,False,False
+REC-01223,Employee,Analytics & Reporting,Contract,IT,Internal DB,65,High,False,False,True
+REC-00956,Customer,Analytics & Reporting,Contract,HR,Access Control System,65,High,True,True,False
+REC-00970,Customer,Analytics & Reporting,Legitimate Interest,Finance,Workday,65,High,False,False,True
+REC-00594,Employee,Analytics & Reporting,Legal Obligation,Legal,Salesforce CRM,65,High,True,False,True
+REC-01062,Customer,HR Management,Legitimate Interest,Legal,Email Server,65,High,True,False,False
+REC-01032,Contractor,HR Management,Consent,HR,Access Control System,65,High,True,False,True
+REC-00757,Customer,Security & Access Control,Contract,Operations,Access Control System,65,High,False,False,False
+REC-01954,Customer,Payroll Processing,Contract,Marketing,Internal DB,65,High,False,False,False
+REC-01021,Customer,Payroll Processing,Legal Obligation,Sales,SAP HR,65,High,True,True,False
+REC-01645,Customer,Customer Service,Legitimate Interest,Marketing,Salesforce CRM,65,High,True,True,False
+REC-00215,Contractor,HR Management,Legitimate Interest,IT,Email Server,65,High,True,True,True
+REC-00248,Customer,Marketing,Consent,Legal,Salesforce CRM,65,High,True,False,True
+REC-01570,Employee,Payroll Processing,Legitimate Interest,Legal,Oracle ERP,65,High,True,True,False
+REC-01495,Employee,Security & Access Control,Consent,IT,Workday,65,High,True,False,True
+REC-01458,Employee,Payroll Processing,Contract,Legal,Internal DB,65,High,False,False,False
+REC-01683,Applicant,HR Management,Contract,Sales,Email Server,65,High,True,False,False
+REC-00177,Customer,Customer Service,Contract,HR,Email Server,65,High,True,False,False
+REC-00044,Customer,Security & Access Control,Contract,Finance,Internal DB,65,High,True,True,False
+REC-00614,Customer,Payroll Processing,Contract,Sales,Email Server,65,High,True,False,True
+REC-00336,Contractor,Payroll Processing,Consent,Sales,Oracle ERP,65,High,True,False,True
+REC-00325,Employee,Analytics & Reporting,Legitimate Interest,IT,Salesforce CRM,65,High,False,False,False
+REC-01433,Customer,Security & Access Control,Contract,Marketing,Access Control System,65,High,True,False,False
+REC-01437,Customer,Security & Access Control,Consent,Marketing,Oracle ERP,65,High,True,True,False
+REC-00895,Employee,HR Management,Legitimate Interest,Legal,Email Server,65,High,False,False,True
+REC-00339,Applicant,Marketing,Legitimate Interest,Legal,SAP HR,65,High,True,False,True
+REC-00354,Employee,Payroll Processing,Contract,Legal,Email Server,65,High,True,False,False
+REC-00251,Customer,Customer Service,Legitimate Interest,Marketing,Email Server,65,High,True,True,True
+REC-00250,Employee,Marketing,Legitimate Interest,Sales,SAP HR,65,High,True,False,True
+REC-01633,Customer,Marketing,Contract,Operations,Internal DB,65,High,True,True,False
+REC-00840,Employee,Analytics & Reporting,,Marketing,Access Control System,65,High,False,True,False
+REC-01675,Contractor,HR Management,Legal Obligation,Finance,Oracle ERP,65,High,True,False,True
+REC-00899,Employee,Security & Access Control,Legitimate Interest,Finance,Oracle ERP,65,High,False,True,False
+REC-00884,Applicant,Payroll Processing,Consent,Marketing,Internal DB,65,High,True,False,True
+REC-00476,Employee,Analytics & Reporting,Consent,IT,Email Server,65,High,False,False,True
+REC-01211,Customer,Marketing,Contract,Sales,Access Control System,65,High,True,False,False
+REC-01212,Customer,Customer Service,Contract,IT,Email Server,65,High,True,True,True
+REC-00897,Customer,HR Management,,Operations,SAP HR,65,High,False,True,True
+REC-00579,Customer,Security & Access Control,Legitimate Interest,Sales,Internal DB,65,High,True,True,False
+REC-01411,Employee,Analytics & Reporting,,IT,Oracle ERP,65,High,False,False,True
+REC-01400,Contractor,Marketing,Consent,Operations,Access Control System,65,High,True,False,True
+REC-00655,Employee,HR Management,Legitimate Interest,HR,Workday,65,High,True,False,False
+REC-00662,Employee,Analytics & Reporting,Legitimate Interest,Finance,Internal DB,65,High,False,True,True
+REC-01007,Contractor,Marketing,Contract,HR,Internal DB,65,High,True,True,False
+REC-00826,Contractor,Customer Service,Contract,Marketing,Internal DB,65,High,False,True,False
+REC-01709,Customer,Customer Service,Contract,Marketing,SAP HR,65,High,True,True,False
+REC-01690,Applicant,Customer Service,Legal Obligation,Operations,Internal DB,65,High,False,False,False
+REC-00168,Employee,HR Management,Consent,IT,Email Server,65,High,True,False,True
+REC-01771,Customer,Security & Access Control,Legitimate Interest,Sales,Internal DB,65,High,True,False,True
+REC-01817,Employee,Marketing,Consent,HR,Oracle ERP,65,High,False,False,False
+REC-01479,Employee,Security & Access Control,Contract,Operations,SAP HR,65,High,True,False,True
+REC-00320,Customer,Customer Service,Legal Obligation,Legal,Access Control System,65,High,False,False,False
+REC-01097,Customer,Analytics & Reporting,Contract,IT,Oracle ERP,65,High,True,True,False
+REC-01373,Contractor,Customer Service,Contract,Operations,Internal DB,65,High,False,False,False
+REC-00178,Employee,Marketing,Contract,Sales,Access Control System,65,High,True,True,False
+REC-01791,Employee,Security & Access Control,Contract,Marketing,Email Server,65,High,False,True,True
+REC-00108,Customer,Payroll Processing,Contract,Finance,Access Control System,65,High,True,False,False
+REC-00138,Customer,Marketing,Legal Obligation,Marketing,Internal DB,65,High,False,False,False
+REC-00166,Customer,Analytics & Reporting,Legal Obligation,HR,Email Server,65,High,False,False,False
+REC-00056,Contractor,Analytics & Reporting,Consent,Finance,Access Control System,65,High,True,True,False
+REC-00413,Employee,HR Management,Contract,IT,Internal DB,65,High,True,True,False
+REC-01922,Customer,Security & Access Control,,HR,Access Control System,65,High,False,True,False
+REC-01924,Employee,Marketing,Legal Obligation,Operations,SAP HR,65,High,True,True,False
+REC-01324,Customer,HR Management,Contract,IT,Email Server,65,High,False,False,False
+REC-00498,Customer,Marketing,Consent,Sales,SAP HR,65,High,True,True,False
+REC-00412,Contractor,Payroll Processing,,Operations,Email Server,65,High,False,False,True
+REC-01838,Employee,Marketing,Contract,Marketing,Email Server,65,High,True,True,False
+REC-00680,Employee,Security & Access Control,Legal Obligation,IT,Email Server,65,High,True,True,False
+REC-01905,Employee,HR Management,Consent,Operations,Access Control System,65,High,True,False,True
+REC-00036,Employee,Marketing,Legal Obligation,Finance,Email Server,65,High,False,False,False
+REC-00765,Applicant,Security & Access Control,Consent,Operations,Internal DB,65,High,True,True,False
+REC-00688,Customer,Marketing,Legitimate Interest,Operations,Access Control System,65,High,False,False,False
+REC-01061,Applicant,Customer Service,Consent,HR,Workday,65,High,True,True,True
+REC-00778,Employee,Analytics & Reporting,Legal Obligation,IT,Salesforce CRM,60,High,True,True,False
+REC-00812,Contractor,Customer Service,,Finance,Access Control System,60,High,False,True,True
+REC-00800,Employee,HR Management,Legitimate Interest,Sales,Salesforce CRM,60,High,False,True,False
+REC-00802,Customer,Security & Access Control,Legitimate Interest,Sales,Workday,60,High,True,True,False
+REC-00804,Applicant,Analytics & Reporting,Legitimate Interest,Sales,Oracle ERP,60,High,False,False,True
+REC-00792,Applicant,Customer Service,Legal Obligation,Legal,Workday,60,High,False,True,False
+REC-00088,Employee,Customer Service,Legal Obligation,Operations,Access Control System,60,High,True,True,False
+REC-00072,Customer,Security & Access Control,Legal Obligation,Operations,Salesforce CRM,60,High,False,False,False
+REC-01874,Employee,Customer Service,Legal Obligation,Operations,Email Server,60,High,False,False,False
+REC-01875,Customer,Analytics & Reporting,Consent,HR,Access Control System,60,High,True,True,True
+REC-01864,Customer,Analytics & Reporting,Contract,IT,SAP HR,60,High,True,False,True
+REC-00094,Customer,Customer Service,Legitimate Interest,IT,SAP HR,60,High,True,False,True
+REC-01996,Employee,HR Management,Legitimate Interest,Finance,SAP HR,60,High,True,True,True
+REC-00718,Contractor,Customer Service,Consent,Legal,Oracle ERP,60,High,True,False,True
+REC-00712,Contractor,Customer Service,Contract,Operations,Oracle ERP,60,High,True,True,True
+REC-00744,Employee,Payroll Processing,Contract,Finance,Workday,60,High,False,False,False
+REC-00734,Employee,Payroll Processing,Legitimate Interest,Legal,Workday,60,High,False,False,True
+REC-00739,Employee,Customer Service,Legal Obligation,HR,SAP HR,60,High,True,True,True
+REC-00051,Employee,Marketing,Contract,Marketing,Internal DB,60,High,False,False,False
+REC-00038,Contractor,Security & Access Control,Consent,HR,Workday,60,High,False,False,True
+REC-00043,Employee,HR Management,Consent,Operations,Access Control System,60,High,False,False,False
+REC-00061,Employee,Payroll Processing,,Marketing,Workday,60,High,False,True,False
+REC-01935,Employee,Payroll Processing,Contract,HR,Email Server,60,High,False,False,True
+REC-01928,Customer,Analytics & Reporting,Legal Obligation,HR,SAP HR,60,High,True,True,False
+REC-01317,Applicant,Customer Service,Consent,Sales,Access Control System,60,High,False,False,False
+REC-01323,Employee,Analytics & Reporting,Legitimate Interest,HR,Workday,60,High,False,True,False
+REC-00419,Applicant,Analytics & Reporting,Consent,Marketing,Workday,60,High,False,True,False
+REC-00420,Employee,Payroll Processing,Legal Obligation,Legal,Internal DB,60,High,False,False,False
+REC-01335,Employee,Payroll Processing,Consent,Marketing,SAP HR,60,High,True,True,True
+REC-01322,Employee,Security & Access Control,Contract,Legal,Salesforce CRM,60,High,True,True,True
+REC-00957,Contractor,Analytics & Reporting,Legitimate Interest,Sales,Internal DB,60,High,True,False,True
+REC-00942,Contractor,Payroll Processing,Contract,Sales,Oracle ERP,60,High,True,False,True
+REC-00939,Customer,Analytics & Reporting,Legal Obligation,,Workday,60,High,False,True,True
+REC-00593,Customer,Security & Access Control,Legal Obligation,HR,SAP HR,60,High,False,True,True
+REC-00608,Customer,HR Management,Contract,IT,Salesforce CRM,60,High,False,True,True
+REC-00601,Contractor,Security & Access Control,Contract,HR,Internal DB,60,High,False,False,False
+REC-00592,Contractor,Payroll Processing,Legitimate Interest,Marketing,Email Server,60,High,True,True,True
+REC-00982,Customer,Payroll Processing,Contract,Finance,SAP HR,60,High,True,True,False
+REC-01210,Employee,HR Management,Legal Obligation,IT,Internal DB,60,High,True,True,False
+REC-01253,Contractor,Customer Service,Consent,Finance,Workday,60,High,False,False,False
+REC-01243,Customer,Marketing,Legitimate Interest,IT,Email Server,60,High,False,False,False
+REC-01275,Employee,Customer Service,Contract,Finance,SAP HR,60,High,True,True,True
+REC-01260,Applicant,Marketing,,Marketing,Oracle ERP,60,High,False,True,True
+REC-01183,Customer,Payroll Processing,Contract,Marketing,Oracle ERP,60,High,False,False,True
+REC-01187,Contractor,Customer Service,Legitimate Interest,Marketing,Oracle ERP,60,High,False,False,True
+REC-00361,Employee,Analytics & Reporting,Contract,IT,Email Server,60,High,True,False,False
+REC-00381,Customer,Security & Access Control,Legitimate Interest,HR,Internal DB,60,High,True,True,False
+REC-00369,Contractor,Security & Access Control,Legitimate Interest,IT,Access Control System,60,High,True,True,True
+REC-00359,Customer,HR Management,Legitimate Interest,Operations,Oracle ERP,60,High,True,False,True
+REC-01386,Customer,Security & Access Control,Contract,HR,Internal DB,60,High,False,True,False
+REC-00926,Customer,Customer Service,Contract,IT,Oracle ERP,60,High,True,False,True
+REC-00929,Employee,Marketing,Legitimate Interest,Operations,SAP HR,60,High,True,False,True
+REC-01409,Customer,Security & Access Control,Contract,IT,Workday,60,High,True,True,False
+REC-01399,Customer,Analytics & Reporting,Contract,IT,Oracle ERP,60,High,False,False,False
+REC-00348,Employee,Analytics & Reporting,Contract,Legal,SAP HR,60,High,False,False,True
+REC-01420,Contractor,HR Management,Consent,Finance,Access Control System,60,High,True,True,False
+REC-00356,Customer,Security & Access Control,Legitimate Interest,Legal,Access Control System,60,High,False,True,False
+REC-01475,Employee,Customer Service,Consent,Operations,Oracle ERP,60,High,True,True,False
+REC-01484,Customer,Security & Access Control,Consent,Sales,Email Server,60,High,True,False,True
+REC-01486,Customer,Payroll Processing,Legal Obligation,Marketing,SAP HR,60,High,False,True,True
+REC-01489,Employee,Security & Access Control,Legitimate Interest,Marketing,Internal DB,60,High,True,False,False
+REC-00879,Employee,Marketing,Consent,Sales,SAP HR,60,High,True,True,True
+REC-00881,Contractor,Security & Access Control,Contract,HR,SAP HR,60,High,True,True,False
+REC-00617,Customer,Security & Access Control,Contract,Sales,Access Control System,60,High,True,True,True
+REC-00618,Customer,Customer Service,Legitimate Interest,Finance,SAP HR,60,High,True,False,False
+REC-00898,Customer,Marketing,Contract,HR,Internal DB,60,High,True,True,True
+REC-00638,Employee,Security & Access Control,Legal Obligation,Marketing,Salesforce CRM,60,High,False,False,True
+REC-01178,Applicant,Customer Service,Contract,Legal,Salesforce CRM,60,High,True,True,True
+REC-01179,Employee,Analytics & Reporting,Legal Obligation,Sales,Access Control System,60,High,False,True,False
+REC-00467,Customer,Security & Access Control,Consent,Finance,Access Control System,60,High,True,False,False
+REC-00477,Customer,HR Management,Consent,Operations,Internal DB,60,High,True,False,False
+REC-00463,Contractor,HR Management,Contract,HR,Workday,60,High,False,False,False
+REC-01190,Customer,Security & Access Control,Contract,Operations,Internal DB,60,High,True,True,False
+REC-00572,Employee,HR Management,,Sales,SAP HR,60,High,False,True,True
+REC-00559,Customer,Payroll Processing,Legal Obligation,Sales,Salesforce CRM,60,High,False,False,True
+REC-01017,Contractor,Payroll Processing,Legitimate Interest,Sales,Internal DB,60,High,True,True,False
+REC-00284,Applicant,Customer Service,Contract,Operations,Salesforce CRM,60,High,False,True,True
+REC-00274,Employee,Analytics & Reporting,Legitimate Interest,Operations,Oracle ERP,60,High,True,True,True
+REC-00292,Contractor,Payroll Processing,Consent,Legal,Oracle ERP,60,High,True,True,False
+REC-00293,Contractor,Security & Access Control,Legitimate Interest,Finance,Workday,60,High,False,False,False
+REC-01536,Contractor,Marketing,,HR,Access Control System,60,High,False,True,False
+REC-01533,Contractor,Marketing,,Operations,Salesforce CRM,60,High,False,True,False
+REC-01454,Employee,Payroll Processing,Consent,Finance,Oracle ERP,60,High,True,False,False
+REC-01450,Customer,Payroll Processing,Contract,Finance,Email Server,60,High,True,True,False
+REC-00316,Customer,Analytics & Reporting,Contract,Finance,Email Server,60,High,False,False,False
+REC-00301,Employee,Marketing,Consent,Sales,Email Server,60,High,False,True,True
+REC-01643,Contractor,HR Management,Contract,Operations,Oracle ERP,60,High,True,True,False
+REC-01561,Employee,HR Management,Consent,Legal,SAP HR,60,High,True,True,False
+REC-01553,Customer,Marketing,Contract,HR,Workday,60,High,False,True,False
+REC-01566,Customer,Analytics & Reporting,Legitimate Interest,Operations,Internal DB,60,High,True,True,False
+REC-01572,Employee,Analytics & Reporting,Contract,IT,Email Server,60,High,True,True,False
+REC-01594,Customer,Analytics & Reporting,Contract,Operations,Internal DB,60,High,True,False,False
+REC-00269,Customer,Payroll Processing,Consent,Operations,Oracle ERP,60,High,True,True,True
+REC-00846,Employee,Customer Service,Contract,Sales,SAP HR,60,High,False,True,False
+REC-00845,Employee,Analytics & Reporting,Legal Obligation,Operations,Internal DB,60,High,False,False,True
+REC-01618,Customer,Analytics & Reporting,,HR,Salesforce CRM,60,High,False,True,False
+REC-01613,Contractor,Customer Service,Legitimate Interest,Sales,SAP HR,60,High,True,False,True
+REC-00209,Employee,Analytics & Reporting,Consent,Legal,SAP HR,60,High,True,True,True
+REC-00212,Contractor,Customer Service,Contract,Operations,Salesforce CRM,60,High,False,True,False
+REC-00171,Employee,Analytics & Reporting,Contract,Operations,Access Control System,60,High,True,False,True
+REC-00197,Employee,Customer Service,Contract,Operations,Email Server,60,High,False,False,False
+REC-00184,Employee,Marketing,Contract,Finance,Internal DB,60,High,True,True,False
+REC-01696,Employee,Customer Service,Legitimate Interest,HR,Oracle ERP,60,High,False,False,False
+REC-00809,Customer,Analytics & Reporting,Legitimate Interest,Finance,Workday,60,High,False,False,False
+REC-00661,Employee,Analytics & Reporting,Contract,IT,SAP HR,60,High,False,True,True
+REC-01011,Employee,Marketing,Consent,HR,Workday,60,High,True,True,True
+REC-01004,Customer,Marketing,Contract,HR,SAP HR,60,High,False,False,False
+REC-01105,Contractor,Analytics & Reporting,Contract,Legal,Workday,60,High,True,True,True
+REC-01094,Customer,Security & Access Control,Contract,Marketing,SAP HR,60,High,False,False,True
+REC-01096,Customer,Analytics & Reporting,,IT,Salesforce CRM,60,High,False,True,False
+REC-01135,Customer,Security & Access Control,Legitimate Interest,IT,Workday,60,High,False,False,True
+REC-01708,Customer,Security & Access Control,Consent,Sales,Internal DB,60,High,False,True,False
+REC-00141,Customer,Analytics & Reporting,,Sales,Access Control System,60,High,False,True,True
+REC-01727,Employee,Customer Service,Legal Obligation,IT,Internal DB,60,High,False,False,False
+REC-01731,Customer,Customer Service,Consent,Marketing,Email Server,60,High,True,True,False
+REC-01755,Applicant,HR Management,Consent,Operations,Workday,60,High,False,False,True
+REC-01747,Employee,Payroll Processing,Legitimate Interest,Marketing,Access Control System,60,High,False,False,False
+REC-01741,Customer,Security & Access Control,Contract,Legal,Workday,60,High,True,True,False
+REC-01764,Applicant,HR Management,Contract,Finance,Salesforce CRM,60,High,False,False,True
+REC-01638,Applicant,Security & Access Control,Legitimate Interest,Sales,Email Server,60,High,True,True,False
+REC-01640,Applicant,Security & Access Control,Consent,HR,Oracle ERP,60,High,True,False,True
+REC-01908,Contractor,Marketing,Consent,IT,Email Server,60,High,False,False,False
+REC-01889,Contractor,Customer Service,Legal Obligation,Legal,Email Server,60,High,False,False,False
+REC-01881,Employee,Security & Access Control,Legitimate Interest,IT,SAP HR,60,High,False,False,True
+REC-01884,Customer,Payroll Processing,Consent,Sales,Access Control System,60,High,False,True,True
+REC-01785,Applicant,Customer Service,Contract,Sales,SAP HR,60,High,True,True,False
+REC-01813,Employee,Payroll Processing,Legal Obligation,Finance,SAP HR,60,High,True,True,True
+REC-01802,Customer,Security & Access Control,Contract,HR,Email Server,60,High,True,False,False
+REC-00104,Applicant,Customer Service,Contract,Finance,Internal DB,60,High,True,True,True
+REC-00128,Employee,Customer Service,Contract,Finance,Access Control System,60,High,False,True,True
+REC-01160,Employee,Customer Service,Legitimate Interest,IT,Salesforce CRM,60,High,False,False,True
+REC-00510,Employee,HR Management,Legitimate Interest,Marketing,Email Server,60,High,True,True,True
+REC-00515,Employee,Payroll Processing,Legitimate Interest,Sales,Access Control System,60,High,False,True,True
+REC-00505,Applicant,Payroll Processing,Contract,Operations,Salesforce CRM,60,High,True,True,False
+REC-01045,Customer,Payroll Processing,Legal Obligation,Legal,Internal DB,60,High,False,True,False
+REC-01031,Employee,Customer Service,Contract,HR,Salesforce CRM,60,High,False,False,False
+REC-01066,Applicant,Payroll Processing,Legal Obligation,Marketing,Salesforce CRM,60,High,True,True,False
+REC-00547,Customer,Customer Service,Contract,IT,Access Control System,60,High,True,False,True
+REC-01084,Applicant,Payroll Processing,Consent,Operations,Oracle ERP,60,High,False,False,True
+REC-01072,Employee,Payroll Processing,Consent,Operations,Email Server,60,High,False,False,False
+REC-01077,Customer,Payroll Processing,Contract,Legal,Internal DB,60,High,False,False,False
+REC-01064,Employee,Payroll Processing,Contract,IT,SAP HR,60,High,False,False,False
+REC-01065,Employee,HR Management,Contract,Operations,Oracle ERP,60,High,True,True,False
+REC-01089,Employee,Marketing,Legitimate Interest,IT,Workday,60,High,True,True,False
+REC-00016,Customer,Customer Service,Contract,Finance,Access Control System,60,High,False,False,False
+REC-01990,Contractor,Payroll Processing,Legal Obligation,Marketing,Internal DB,60,High,False,True,True
+REC-00691,Employee,Analytics & Reporting,Consent,Legal,Access Control System,60,High,False,False,True
+REC-00689,Customer,Analytics & Reporting,Contract,Marketing,Workday,60,High,False,False,False
+REC-00019,Customer,Analytics & Reporting,Contract,IT,Salesforce CRM,60,High,False,False,True
+REC-01989,Customer,Payroll Processing,Consent,Marketing,Salesforce CRM,55,High,False,False,False
+REC-00004,Contractor,Payroll Processing,Legitimate Interest,Marketing,Access Control System,55,High,True,True,False
+REC-01953,Customer,HR Management,Contract,Finance,Email Server,55,High,True,True,False
+REC-01956,Employee,Marketing,Legal Obligation,Legal,Oracle ERP,55,High,False,True,False
+REC-01946,Customer,HR Management,Consent,Sales,Internal DB,55,High,False,False,False
+REC-01931,Customer,HR Management,Contract,Sales,SAP HR,55,High,True,True,False
+REC-00065,Employee,Analytics & Reporting,Legitimate Interest,HR,Email Server,55,High,False,True,False
+REC-00055,Customer,HR Management,Contract,HR,Workday,55,High,False,False,False
+REC-00046,Applicant,Analytics & Reporting,Legal Obligation,Finance,Workday,55,High,False,False,False
+REC-01925,Employee,Analytics & Reporting,Contract,Sales,Workday,55,High,False,False,False
+REC-00746,Customer,Security & Access Control,Legitimate Interest,Sales,Email Server,55,High,True,True,False
+REC-00749,Customer,Analytics & Reporting,Consent,Marketing,Workday,55,High,True,True,True
+REC-00728,Customer,Payroll Processing,Legitimate Interest,Finance,Internal DB,55,High,True,True,False
+REC-00731,Employee,Marketing,Contract,Legal,SAP HR,55,High,True,True,False
+REC-00720,Employee,Marketing,Consent,Legal,SAP HR,55,High,False,False,False
+REC-01986,Customer,HR Management,Consent,Legal,SAP HR,55,High,False,False,False
+REC-01987,Contractor,Customer Service,Legal Obligation,Finance,Internal DB,55,High,False,False,False
+REC-01980,Customer,Security & Access Control,Contract,Legal,Oracle ERP,55,High,True,False,True
+REC-01971,Customer,HR Management,Consent,Sales,Internal DB,55,High,False,True,False
+REC-01972,Customer,Security & Access Control,Contract,Finance,SAP HR,55,High,True,False,True
+REC-01959,Employee,Security & Access Control,Legitimate Interest,Marketing,SAP HR,55,High,True,True,False
+REC-00037,Employee,Payroll Processing,Contract,Sales,Salesforce CRM,55,High,False,False,False
+REC-00014,Customer,Analytics & Reporting,Legal Obligation,Operations,Salesforce CRM,55,High,True,True,False
+REC-01088,Customer,Security & Access Control,Legal Obligation,Marketing,Internal DB,55,High,False,True,False
+REC-01092,Employee,Marketing,Legal Obligation,Marketing,Access Control System,55,High,True,False,False
+REC-01093,Contractor,Security & Access Control,Consent,HR,Internal DB,55,High,False,False,True
+REC-01080,Employee,Marketing,Contract,Sales,Internal DB,55,High,True,True,False
+REC-01082,Employee,Analytics & Reporting,Contract,Sales,Internal DB,55,High,True,True,True
+REC-01083,Employee,Customer Service,Contract,Operations,Internal DB,55,High,False,False,False
+REC-01073,Contractor,HR Management,Legal Obligation,Finance,Salesforce CRM,55,High,True,True,True
+REC-00548,Customer,Security & Access Control,Legitimate Interest,HR,Email Server,55,High,False,False,True
+REC-01051,Employee,Analytics & Reporting,Legitimate Interest,IT,Access Control System,55,High,True,True,False
+REC-01052,Contractor,Payroll Processing,Consent,Legal,Email Server,55,High,True,True,False
+REC-01171,Contractor,Security & Access Control,Consent,Marketing,Internal DB,55,High,False,False,False
+REC-01172,Employee,Marketing,Legitimate Interest,Finance,Workday,55,High,False,True,False
+REC-00506,Customer,Security & Access Control,Contract,Marketing,Internal DB,55,High,True,False,False
+REC-01126,Employee,Security & Access Control,Contract,Operations,Email Server,55,High,True,True,True
+REC-01113,Customer,HR Management,Consent,Sales,SAP HR,55,High,True,True,True
+REC-01114,Employee,HR Management,Legitimate Interest,Operations,SAP HR,55,High,False,False,False
+REC-01115,Contractor,Security & Access Control,,Legal,Workday,55,High,False,True,True
+REC-01095,Employee,Payroll Processing,Contract,Sales,Email Server,55,High,False,True,False
+REC-01036,Employee,Payroll Processing,Contract,Finance,Workday,55,High,True,True,True
+REC-01003,Customer,Security & Access Control,Consent,HR,Internal DB,55,High,False,False,False
+REC-00580,Employee,HR Management,Contract,IT,Salesforce CRM,55,High,True,True,False
+REC-00571,Employee,Security & Access Control,Contract,HR,Internal DB,55,High,False,False,False
+REC-00995,Contractor,Payroll Processing,Consent,Operations,Workday,55,High,True,True,True
+REC-01200,Customer,Customer Service,Legitimate Interest,Finance,Access Control System,55,High,True,True,True
+REC-01205,Customer,Marketing,Contract,Legal,Internal DB,55,High,False,False,False
+REC-01192,Employee,HR Management,Legal Obligation,Sales,Email Server,55,High,True,True,False
+REC-01195,Customer,Marketing,Legitimate Interest,Finance,Oracle ERP,55,High,False,False,False
+REC-01197,Employee,Security & Access Control,Legal Obligation,Sales,Oracle ERP,55,High,False,True,False
+REC-00480,Applicant,Customer Service,Contract,Legal,SAP HR,55,High,True,True,False
+REC-00475,Employee,Customer Service,Contract,Operations,Access Control System,55,High,False,False,True
+REC-00455,Employee,Marketing,Legitimate Interest,HR,Email Server,55,High,True,True,False
+REC-00456,Customer,HR Management,Consent,IT,Email Server,55,High,True,True,False
+REC-00459,Employee,Analytics & Reporting,Legitimate Interest,Sales,Salesforce CRM,55,High,True,True,False
+REC-01265,Customer,Analytics & Reporting,Contract,Sales,SAP HR,55,High,False,False,False
+REC-01268,Applicant,Marketing,Legal Obligation,Operations,SAP HR,55,High,False,False,True
+REC-00448,Customer,HR Management,Contract,HR,Salesforce CRM,55,High,False,False,True
+REC-00450,Customer,Analytics & Reporting,Consent,IT,Salesforce CRM,55,High,False,False,True
+REC-00441,Employee,HR Management,Legitimate Interest,Marketing,Workday,55,High,False,False,False
+REC-00444,Customer,Customer Service,Legitimate Interest,Finance,Oracle ERP,55,High,True,True,True
+REC-00431,Customer,Payroll Processing,Contract,Marketing,Salesforce CRM,55,High,True,True,False
+REC-01241,Employee,Customer Service,Legitimate Interest,IT,Oracle ERP,55,High,False,False,True
+REC-01234,Customer,Customer Service,Legitimate Interest,HR,Salesforce CRM,55,High,True,True,True
+REC-01217,Employee,Security & Access Control,Consent,HR,Access Control System,55,High,True,True,False
+REC-01219,Employee,Security & Access Control,Contract,Finance,Workday,55,High,False,False,True
+REC-01207,Contractor,Marketing,Consent,Legal,Workday,55,High,False,False,True
+REC-00997,Customer,HR Management,Contract,IT,Internal DB,55,High,True,True,True
+REC-00967,Contractor,Analytics & Reporting,Legitimate Interest,Operations,Workday,55,High,False,False,False
+REC-00596,Customer,Customer Service,Legitimate Interest,Finance,Salesforce CRM,55,High,False,False,False
+REC-00588,Customer,Analytics & Reporting,Contract,Operations,Oracle ERP,55,High,False,False,True
+REC-00951,Employee,Marketing,Legal Obligation,IT,Access Control System,55,High,True,True,False
+REC-00945,Contractor,Analytics & Reporting,Legitimate Interest,Legal,Internal DB,55,High,True,True,False
+REC-01348,Employee,Marketing,Contract,Finance,Oracle ERP,55,High,True,True,False
+REC-01336,Customer,Analytics & Reporting,Legitimate Interest,HR,Oracle ERP,55,High,False,False,True
+REC-01337,Employee,HR Management,Legitimate Interest,Legal,Workday,55,High,True,True,True
+REC-00418,Employee,Analytics & Reporting,Contract,HR,Salesforce CRM,55,High,False,False,False
+REC-00408,Customer,HR Management,Contract,HR,Email Server,55,High,False,False,True
+REC-00404,Employee,Security & Access Control,Legitimate Interest,Legal,Workday,55,High,True,True,True
+REC-00392,Employee,HR Management,Legal Obligation,Finance,Salesforce CRM,55,High,True,False,True
+REC-01303,Customer,HR Management,Legal Obligation,Marketing,Access Control System,55,High,False,False,False
+REC-01296,Customer,Marketing,Consent,Finance,SAP HR,55,High,True,True,False
+REC-01390,Customer,HR Management,Legal Obligation,Finance,Salesforce CRM,55,High,False,True,False
+REC-01389,Customer,Payroll Processing,Contract,Finance,Workday,55,High,False,True,True
+REC-00386,Customer,Marketing,Contract,Operations,Salesforce CRM,55,High,False,False,False
+REC-00366,Customer,Marketing,Legitimate Interest,Operations,SAP HR,55,High,False,True,True
+REC-00367,Employee,HR Management,Consent,HR,Salesforce CRM,55,High,False,False,True
+REC-00372,Customer,Marketing,Contract,Finance,Oracle ERP,55,High,True,True,False
+REC-00362,Customer,Customer Service,Contract,IT,Access Control System,55,High,True,True,False
+REC-00365,Employee,Customer Service,Contract,Operations,Internal DB,55,High,False,False,False
+REC-01371,Employee,Payroll Processing,Legitimate Interest,IT,Workday,55,High,False,True,True
+REC-01360,Customer,Payroll Processing,Contract,Operations,Email Server,55,High,True,True,True
+REC-01343,Employee,HR Management,Legitimate Interest,HR,Oracle ERP,55,High,False,True,True
+REC-01453,Applicant,Customer Service,Contract,,Workday,55,High,False,False,True
+REC-01443,Employee,Payroll Processing,Contract,IT,Oracle ERP,55,High,True,True,True
+REC-00349,Customer,Customer Service,Legal Obligation,Sales,Workday,55,High,False,False,True
+REC-00340,Contractor,Marketing,Contract,Operations,Workday,55,High,True,True,False
+REC-01398,Employee,Marketing,Legal Obligation,HR,Oracle ERP,55,High,True,False,True
+REC-01404,Customer,Security & Access Control,,Finance,Salesforce CRM,55,High,False,True,False
+REC-00918,Employee,Marketing,Consent,Marketing,Workday,55,High,True,True,False
+REC-00921,Employee,Customer Service,Legitimate Interest,HR,SAP HR,55,High,True,True,False
+REC-00925,Employee,Security & Access Control,Legitimate Interest,Marketing,Email Server,55,High,False,True,False
+REC-00917,Employee,Customer Service,Legitimate Interest,Legal,Internal DB,55,High,False,False,False
+REC-00896,Customer,Security & Access Control,Consent,IT,Workday,55,High,False,True,True
+REC-00890,Employee,Marketing,,Operations,SAP HR,55,High,False,True,False
+REC-00878,Customer,Payroll Processing,Consent,Sales,Workday,55,High,False,True,False
+REC-01500,Contractor,Security & Access Control,Contract,IT,Salesforce CRM,55,High,True,True,False
+REC-01491,Customer,Customer Service,Legitimate Interest,IT,Workday,55,High,False,True,True
+REC-00322,Employee,Marketing,Legitimate Interest,Marketing,SAP HR,55,High,True,True,True
+REC-01462,Contractor,Security & Access Control,Contract,Legal,Oracle ERP,55,High,True,True,True
+REC-01457,Employee,Customer Service,Legitimate Interest,Operations,Access Control System,55,High,True,True,False
+REC-01460,Contractor,HR Management,Contract,IT,Salesforce CRM,55,High,False,False,False
+REC-01446,Employee,Payroll Processing,Legitimate Interest,HR,Workday,55,High,False,True,False
+REC-01532,Employee,Payroll Processing,Contract,Marketing,Workday,55,High,True,True,True
+REC-01522,Contractor,Analytics & Reporting,Contract,HR,Oracle ERP,55,High,False,False,True
+REC-01523,Contractor,HR Management,Legitimate Interest,Operations,Oracle ERP,55,High,True,True,False
+REC-01514,Employee,Marketing,Contract,Operations,SAP HR,55,High,True,True,False
+REC-00282,Employee,Payroll Processing,Legitimate Interest,Finance,Oracle ERP,55,High,False,False,False
+REC-00271,Applicant,Marketing,Legal Obligation,HR,Internal DB,55,High,False,False,False
+REC-00275,Customer,Payroll Processing,Contract,Legal,Email Server,55,High,False,False,False
+REC-01498,Contractor,Marketing,Contract,Sales,Oracle ERP,55,High,True,True,True
+REC-01595,Employee,Analytics & Reporting,Contract,Marketing,Internal DB,55,High,False,False,True
+REC-01576,Contractor,HR Management,Legal Obligation,Operations,Email Server,55,High,False,True,False
+REC-00261,Customer,Payroll Processing,Legal Obligation,,Oracle ERP,55,High,False,False,False
+REC-00247,Customer,Payroll Processing,Legal Obligation,Sales,SAP HR,55,High,True,True,True
+REC-00230,Employee,HR Management,Consent,IT,Internal DB,55,High,True,True,True
+REC-01565,Contractor,Marketing,Contract,Sales,Oracle ERP,55,High,True,True,False
+REC-01554,Employee,Payroll Processing,Legitimate Interest,Marketing,Oracle ERP,55,High,False,False,False
+REC-01556,Employee,Marketing,Consent,Operations,Oracle ERP,55,High,True,True,False
+REC-00222,Customer,HR Management,Legitimate Interest,Finance,Oracle ERP,55,High,False,False,False
+REC-00229,Customer,Marketing,Consent,Marketing,Email Server,55,High,True,False,True
+REC-00221,Customer,HR Management,Contract,Finance,Workday,55,High,False,True,False
+REC-00213,Customer,Customer Service,Legal Obligation,Sales,Internal DB,55,High,True,True,False
+REC-01628,Employee,Marketing,Legal Obligation,HR,Access Control System,55,High,False,False,True
+REC-01615,Customer,Customer Service,Contract,Finance,Email Server,55,High,False,False,True
+REC-00875,Employee,HR Management,Contract,Legal,Internal DB,55,High,True,True,False
+REC-00865,Customer,Customer Service,Legitimate Interest,Sales,Workday,55,High,False,False,True
+REC-00857,Contractor,HR Management,Consent,HR,Access Control System,55,High,False,True,False
+REC-00860,Applicant,Marketing,Legitimate Interest,Legal,Access Control System,55,High,False,False,True
+REC-00849,Customer,Payroll Processing,Consent,Finance,Oracle ERP,55,High,False,True,False
+REC-00838,Customer,Payroll Processing,Consent,HR,Salesforce CRM,55,High,True,True,True
+REC-00825,Employee,Payroll Processing,Legitimate Interest,Sales,Oracle ERP,55,High,False,False,False
+REC-00187,Employee,Security & Access Control,Legal Obligation,Legal,Access Control System,55,High,False,True,False
+REC-01665,Customer,Analytics & Reporting,Legitimate Interest,Marketing,Internal DB,55,High,False,True,False
+REC-01657,Employee,Marketing,Consent,HR,Email Server,55,High,False,False,False
+REC-01650,Employee,Customer Service,Consent,Marketing,Workday,55,High,False,False,False
+REC-01765,Employee,Marketing,Contract,Legal,Workday,55,High,False,True,False
+REC-01744,Customer,HR Management,Contract,Legal,Email Server,55,High,True,True,True
+REC-01720,Customer,HR Management,Legitimate Interest,HR,Salesforce CRM,55,High,False,False,False
+REC-01722,Employee,Security & Access Control,Contract,Operations,Workday,55,High,True,True,True
+REC-01710,Customer,Analytics & Reporting,Legitimate Interest,HR,SAP HR,55,High,False,False,True
+REC-01715,Employee,HR Management,Consent,Finance,Email Server,55,High,False,False,False
+REC-01702,Customer,HR Management,Legitimate Interest,IT,Internal DB,55,High,False,False,False
+REC-01843,Employee,Analytics & Reporting,Contract,Legal,SAP HR,55,High,False,True,False
+REC-00117,Employee,Payroll Processing,Contract,IT,Workday,55,High,False,False,True
+REC-00109,Customer,Customer Service,Contract,HR,Oracle ERP,55,High,True,True,True
+REC-01826,Contractor,Marketing,Contract,Sales,Workday,55,High,False,True,True
+REC-01812,Customer,Security & Access Control,Legal Obligation,HR,Email Server,55,High,False,False,False
+REC-01799,Customer,Analytics & Reporting,Legal Obligation,Operations,Access Control System,55,High,True,True,False
+REC-01803,Employee,Analytics & Reporting,Consent,IT,Salesforce CRM,55,High,False,True,False
+REC-01796,Contractor,HR Management,Contract,HR,Email Server,55,High,True,False,False
+REC-01893,Employee,HR Management,Contract,IT,Access Control System,55,High,True,True,False
+REC-01869,Customer,HR Management,Contract,Sales,Oracle ERP,55,High,True,True,False
+REC-00098,Employee,Payroll Processing,Consent,Sales,SAP HR,55,High,False,False,False
+REC-00101,Contractor,Customer Service,Contract,Operations,Access Control System,55,High,False,False,True
+REC-00089,Customer,Analytics & Reporting,Contract,Marketing,Workday,55,High,True,True,False
+REC-00093,Employee,Security & Access Control,Contract,IT,Access Control System,55,High,False,False,False
+REC-00071,Employee,Customer Service,Contract,IT,Workday,55,High,True,True,False
+REC-00801,Employee,Customer Service,Consent,Operations,Salesforce CRM,55,High,False,False,True
+REC-00704,Contractor,Payroll Processing,Legitimate Interest,HR,SAP HR,55,High,True,True,False
+REC-00690,Applicant,Security & Access Control,Legitimate Interest,IT,Oracle ERP,55,High,True,True,False
+REC-00678,Employee,Analytics & Reporting,Legitimate Interest,Finance,Internal DB,55,High,False,False,False
+REC-00685,Customer,HR Management,Contract,HR,Internal DB,55,High,False,False,False
+REC-00770,Applicant,Customer Service,Legal Obligation,,Workday,55,High,False,False,False
+REC-00756,Employee,Payroll Processing,Legitimate Interest,Legal,Oracle ERP,55,High,False,True,False
+REC-01998,Contractor,Security & Access Control,Legitimate Interest,Operations,Salesforce CRM,55,High,False,True,True
+REC-00007,Employee,Marketing,Legal Obligation,,Oracle ERP,55,High,True,True,True
+REC-01903,Applicant,Security & Access Control,Legitimate Interest,IT,Email Server,50,Medium,True,True,False
+REC-00029,Employee,Customer Service,Contract,HR,Salesforce CRM,50,Medium,False,False,True
+REC-01914,Customer,HR Management,,Finance,Email Server,50,Medium,False,True,True
+REC-00741,Employee,Analytics & Reporting,Consent,Marketing,Internal DB,50,Medium,False,True,False
+REC-00008,Employee,Customer Service,Consent,Operations,SAP HR,50,Medium,False,True,True
+REC-00027,Employee,Analytics & Reporting,Contract,IT,Email Server,50,Medium,False,False,True
+REC-00389,Employee,HR Management,Consent,Legal,Access Control System,50,Medium,True,False,True
+REC-01321,Customer,Security & Access Control,Legitimate Interest,Operations,Salesforce CRM,50,Medium,False,False,False
+REC-01325,Contractor,Customer Service,Consent,Marketing,Email Server,50,Medium,False,False,True
+REC-01332,Contractor,Payroll Processing,Legal Obligation,Operations,Email Server,50,Medium,False,False,False
+REC-00380,Contractor,Marketing,Contract,Sales,Salesforce CRM,50,Medium,False,True,False
+REC-00360,Employee,Analytics & Reporting,Legitimate Interest,IT,Oracle ERP,50,Medium,True,True,False
+REC-01267,Customer,Security & Access Control,Legitimate Interest,Sales,Access Control System,50,Medium,True,True,False
+REC-00415,Contractor,Security & Access Control,Legal Obligation,Legal,Email Server,50,Medium,True,True,False
+REC-00416,Customer,Payroll Processing,Contract,Sales,Internal DB,50,Medium,False,False,True
+REC-01385,Customer,Marketing,Contract,HR,Oracle ERP,50,Medium,False,True,False
+REC-01316,Customer,HR Management,Contract,HR,Access Control System,50,Medium,True,False,False
+REC-01266,Contractor,Customer Service,Contract,Operations,Oracle ERP,50,Medium,False,False,True
+REC-00664,Employee,Security & Access Control,Contract,Operations,Email Server,50,Medium,False,False,False
+REC-00790,Contractor,Analytics & Reporting,Legitimate Interest,Sales,Workday,50,Medium,False,False,False
+REC-00697,Employee,Security & Access Control,Contract,Marketing,Salesforce CRM,50,Medium,False,False,True
+REC-00702,Employee,Customer Service,Contract,IT,SAP HR,50,Medium,False,False,False
+REC-00782,Contractor,Analytics & Reporting,Contract,Finance,Access Control System,50,Medium,True,True,True
+REC-00694,Contractor,HR Management,Contract,Sales,Oracle ERP,50,Medium,False,False,False
+REC-00773,Customer,Security & Access Control,Legitimate Interest,Marketing,Salesforce CRM,50,Medium,False,False,True
+REC-00707,Employee,HR Management,Legal Obligation,Operations,Access Control System,50,Medium,True,True,False
+REC-00759,Employee,Customer Service,Consent,HR,Salesforce CRM,50,Medium,False,False,False
+REC-00762,Contractor,Analytics & Reporting,Contract,HR,Oracle ERP,50,Medium,True,True,False
+REC-01372,Employee,Marketing,Consent,Finance,Internal DB,50,Medium,True,True,False
+REC-01308,Customer,Customer Service,Contract,Operations,Email Server,50,Medium,False,True,True
+REC-01311,Contractor,Analytics & Reporting,Legitimate Interest,Legal,SAP HR,50,Medium,False,True,False
+REC-01365,Contractor,HR Management,Contract,Marketing,Salesforce CRM,50,Medium,True,True,True
+REC-00363,Contractor,Payroll Processing,Consent,IT,Workday,50,Medium,True,True,False
+REC-01781,Contractor,HR Management,Contract,Operations,Access Control System,50,Medium,False,False,True
+REC-01745,Customer,Customer Service,Consent,Legal,SAP HR,50,Medium,True,True,True
+REC-01298,Customer,HR Management,Legitimate Interest,Legal,Access Control System,50,Medium,False,True,False
+REC-01299,Contractor,Security & Access Control,,Sales,Salesforce CRM,50,Medium,False,True,False
+REC-01290,Customer,Marketing,Contract,Operations,Workday,50,Medium,False,False,False
+REC-01271,Employee,Payroll Processing,Contract,IT,Access Control System,50,Medium,False,False,True
+REC-01272,Applicant,Analytics & Reporting,Legitimate Interest,Operations,Access Control System,50,Medium,False,False,False
+REC-01274,Employee,Marketing,Legitimate Interest,Finance,SAP HR,50,Medium,True,True,False
+REC-01276,Customer,Customer Service,Consent,IT,Internal DB,50,Medium,False,False,True
+REC-01293,Customer,Analytics & Reporting,Legal Obligation,Operations,SAP HR,50,Medium,False,False,True
+REC-00427,Applicant,Customer Service,Legitimate Interest,,Access Control System,50,Medium,True,True,True
+REC-01262,Applicant,Customer Service,Contract,IT,Salesforce CRM,50,Medium,False,False,True
+REC-01824,Customer,Customer Service,Contract,,Oracle ERP,50,Medium,False,False,False
+REC-01247,Contractor,Payroll Processing,Legal Obligation,Marketing,Salesforce CRM,50,Medium,False,True,True
+REC-00170,Employee,Analytics & Reporting,Consent,Finance,Salesforce CRM,50,Medium,False,True,True
+REC-01660,Employee,Customer Service,Legal Obligation,Sales,Email Server,50,Medium,False,False,True
+REC-01711,Employee,HR Management,Consent,HR,Oracle ERP,50,Medium,True,True,True
+REC-00776,Applicant,Payroll Processing,Contract,HR,Internal DB,50,Medium,False,False,True
+REC-00777,Customer,Security & Access Control,Legitimate Interest,Operations,Access Control System,50,Medium,True,True,True
+REC-00779,Customer,Marketing,Legitimate Interest,Finance,SAP HR,50,Medium,True,True,True
+REC-00806,Employee,Analytics & Reporting,Contract,Operations,Workday,50,Medium,False,False,False
+REC-00787,Employee,Security & Access Control,Legitimate Interest,HR,Email Server,50,Medium,False,False,True
+REC-01805,Customer,Customer Service,Contract,IT,Access Control System,50,Medium,True,True,True
+REC-01808,Customer,Payroll Processing,Consent,HR,Oracle ERP,50,Medium,False,True,False
+REC-00333,Employee,Security & Access Control,Contract,IT,Access Control System,50,Medium,False,False,True
+REC-00335,Employee,Marketing,Legitimate Interest,Legal,SAP HR,50,Medium,True,True,False
+REC-01408,Applicant,Payroll Processing,Contract,Marketing,Workday,50,Medium,False,False,False
+REC-01391,Contractor,Marketing,Legal Obligation,Finance,Oracle ERP,50,Medium,False,False,False
+REC-00453,Applicant,Customer Service,Contract,Marketing,Salesforce CRM,50,Medium,False,False,False
+REC-01257,Customer,Analytics & Reporting,Contract,Sales,Internal DB,50,Medium,False,False,False
+REC-00436,Customer,HR Management,Contract,Legal,Workday,50,Medium,False,True,True
+REC-01194,Employee,Security & Access Control,Legitimate Interest,Sales,Access Control System,50,Medium,False,False,True
+REC-01203,Employee,Security & Access Control,Contract,IT,Oracle ERP,50,Medium,True,True,True
+REC-00493,Applicant,Marketing,Contract,,Email Server,50,Medium,False,True,False
+REC-01191,Employee,HR Management,Legitimate Interest,Sales,Email Server,50,Medium,False,True,False
+REC-01254,Customer,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,50,Medium,False,False,True
+REC-01182,Employee,Analytics & Reporting,Legitimate Interest,Marketing,Email Server,50,Medium,False,False,False
+REC-00454,Contractor,Analytics & Reporting,Contract,Legal,SAP HR,50,Medium,False,False,True
+REC-00457,Customer,Customer Service,Legal Obligation,Legal,Oracle ERP,50,Medium,False,False,False
+REC-00460,Customer,Customer Service,Legal Obligation,Finance,Access Control System,50,Medium,False,True,False
+REC-00472,Applicant,Analytics & Reporting,Consent,Operations,SAP HR,50,Medium,False,True,False
+REC-01451,Employee,HR Management,Contract,Sales,Salesforce CRM,50,Medium,False,True,True
+REC-01175,Contractor,HR Management,Legitimate Interest,Sales,SAP HR,50,Medium,True,False,False
+REC-01231,Customer,Marketing,Contract,IT,Workday,50,Medium,False,True,False
+REC-01237,Employee,Security & Access Control,Contract,Marketing,Internal DB,50,Medium,True,True,False
+REC-00639,Employee,Analytics & Reporting,Legal Obligation,IT,Internal DB,50,Medium,True,True,True
+REC-00641,Employee,Payroll Processing,Legitimate Interest,Operations,Salesforce CRM,50,Medium,True,True,False
+REC-00642,Applicant,Analytics & Reporting,Contract,IT,Access Control System,50,Medium,False,False,False
+REC-00647,Employee,Marketing,Legitimate Interest,Sales,Salesforce CRM,50,Medium,False,True,True
+REC-00653,Customer,HR Management,Legitimate Interest,Sales,Access Control System,50,Medium,True,True,False
+REC-00654,Contractor,HR Management,Consent,IT,Email Server,50,Medium,False,True,False
+REC-00658,Employee,Payroll Processing,Contract,HR,Access Control System,50,Medium,False,False,True
+REC-00833,Applicant,Payroll Processing,Legal Obligation,Sales,Internal DB,50,Medium,False,True,False
+REC-00836,Employee,Payroll Processing,Consent,Finance,Internal DB,50,Medium,False,False,False
+REC-00864,Customer,Analytics & Reporting,Consent,Marketing,Email Server,50,Medium,True,True,True
+REC-00829,Employee,Marketing,Contract,HR,Access Control System,50,Medium,False,False,True
+REC-01440,Employee,Security & Access Control,Consent,HR,Workday,50,Medium,False,False,False
+REC-00315,Employee,Marketing,Contract,Marketing,Access Control System,50,Medium,False,False,True
+REC-01425,Contractor,Marketing,Consent,Sales,Salesforce CRM,50,Medium,True,True,False
+REC-01435,Customer,Customer Service,Contract,Sales,Salesforce CRM,50,Medium,False,False,False
+REC-01414,Contractor,Customer Service,Contract,HR,Salesforce CRM,50,Medium,False,False,False
+REC-01120,Customer,Customer Service,Legitimate Interest,,Email Server,50,Medium,False,True,False
+REC-01417,Applicant,Analytics & Reporting,Legitimate Interest,Sales,Internal DB,50,Medium,True,True,False
+REC-00496,Employee,Security & Access Control,Legitimate Interest,Sales,Oracle ERP,50,Medium,True,True,True
+REC-01122,Customer,Customer Service,Contract,IT,Email Server,50,Medium,False,True,False
+REC-00517,Employee,Customer Service,Consent,Finance,Workday,50,Medium,False,True,False
+REC-00114,Contractor,Customer Service,Contract,IT,Workday,50,Medium,False,True,False
+REC-00115,Applicant,Customer Service,Legitimate Interest,IT,SAP HR,50,Medium,False,True,False
+REC-00501,Employee,Payroll Processing,Contract,Operations,Workday,50,Medium,False,False,True
+REC-00490,Employee,Analytics & Reporting,Contract,Sales,Email Server,50,Medium,False,True,False
+REC-01143,Employee,Security & Access Control,Contract,HR,Internal DB,50,Medium,False,True,False
+REC-01145,Contractor,Customer Service,Consent,Sales,Internal DB,50,Medium,False,False,False
+REC-00105,Customer,Security & Access Control,Legitimate Interest,Finance,Oracle ERP,50,Medium,False,False,False
+REC-01149,Customer,Customer Service,Consent,Finance,Access Control System,50,Medium,False,True,False
+REC-01150,Contractor,HR Management,Legitimate Interest,IT,Internal DB,50,Medium,False,False,False
+REC-00113,Employee,Security & Access Control,Legitimate Interest,Marketing,Access Control System,50,Medium,True,True,False
+REC-01139,Customer,HR Management,Contract,HR,Salesforce CRM,50,Medium,False,False,False
+REC-01141,Customer,Marketing,Legitimate Interest,Operations,Internal DB,50,Medium,False,False,False
+REC-00319,Customer,HR Management,Consent,Finance,Oracle ERP,50,Medium,False,False,True
+REC-00321,Employee,Payroll Processing,Consent,HR,SAP HR,50,Medium,False,False,False
+REC-00324,Employee,HR Management,Consent,Sales,Salesforce CRM,50,Medium,False,False,False
+REC-00302,Employee,HR Management,Legitimate Interest,Finance,Workday,50,Medium,False,True,False
+REC-00223,Employee,Security & Access Control,Consent,Legal,Salesforce CRM,50,Medium,True,True,True
+REC-01647,Contractor,Customer Service,Contract,HR,Salesforce CRM,50,Medium,False,True,False
+REC-01624,Employee,Customer Service,Consent,HR,Internal DB,50,Medium,False,True,True
+REC-01630,Customer,Analytics & Reporting,Consent,IT,Salesforce CRM,50,Medium,False,True,False
+REC-00219,Employee,Security & Access Control,Consent,Finance,Workday,50,Medium,False,True,False
+REC-00848,Contractor,Payroll Processing,Consent,Legal,Workday,50,Medium,False,False,False
+REC-00850,Employee,Customer Service,Legal Obligation,Sales,Internal DB,50,Medium,True,False,False
+REC-00852,Employee,Customer Service,Contract,Finance,Access Control System,50,Medium,True,False,False
+REC-00186,Contractor,Analytics & Reporting,Contract,Finance,Internal DB,50,Medium,True,True,True
+REC-00674,Customer,Analytics & Reporting,Legitimate Interest,Operations,SAP HR,50,Medium,False,False,False
+REC-00675,Applicant,Security & Access Control,Consent,,Salesforce CRM,50,Medium,True,False,False
+REC-00839,Contractor,HR Management,Contract,Operations,Internal DB,50,Medium,True,True,True
+REC-00869,Employee,Payroll Processing,Legal Obligation,Marketing,SAP HR,50,Medium,True,True,True
+REC-00306,Employee,HR Management,Legitimate Interest,Sales,Salesforce CRM,50,Medium,True,True,True
+REC-00308,Contractor,Payroll Processing,Contract,Finance,Internal DB,50,Medium,False,False,False
+REC-01470,Employee,Security & Access Control,Contract,Finance,Email Server,50,Medium,False,False,False
+REC-00276,Customer,Customer Service,Legal Obligation,Finance,Access Control System,50,Medium,False,False,False
+REC-00278,Employee,Analytics & Reporting,Contract,HR,Email Server,50,Medium,True,True,True
+REC-00540,Customer,Analytics & Reporting,Legal Obligation,Operations,SAP HR,50,Medium,False,False,True
+REC-01086,Applicant,Analytics & Reporting,Contract,Operations,Access Control System,50,Medium,False,False,True
+REC-01100,Customer,Analytics & Reporting,Legitimate Interest,Marketing,Internal DB,50,Medium,False,False,True
+REC-01833,Employee,Analytics & Reporting,Legitimate Interest,Legal,Email Server,50,Medium,True,True,True
+REC-00606,Customer,Payroll Processing,Legitimate Interest,Finance,Workday,50,Medium,False,True,False
+REC-00611,Customer,Customer Service,Contract,Marketing,Salesforce CRM,50,Medium,False,True,True
+REC-00612,Applicant,Security & Access Control,Contract,Marketing,Internal DB,50,Medium,False,True,False
+REC-00912,Applicant,Marketing,Legitimate Interest,Marketing,Workday,50,Medium,True,False,True
+REC-00920,Applicant,Marketing,Contract,Finance,Oracle ERP,50,Medium,False,False,True
+REC-00924,Applicant,Security & Access Control,Contract,Legal,Oracle ERP,50,Medium,False,False,False
+REC-00927,Contractor,Marketing,Contract,Finance,Oracle ERP,50,Medium,False,False,True
+REC-00620,Customer,Analytics & Reporting,Contract,Marketing,Access Control System,50,Medium,False,False,True
+REC-00908,Employee,Analytics & Reporting,Contract,IT,Salesforce CRM,50,Medium,True,True,True
+REC-01882,Employee,Analytics & Reporting,Legitimate Interest,Finance,Salesforce CRM,50,Medium,False,False,False
+REC-01887,Customer,Analytics & Reporting,Contract,Sales,SAP HR,50,Medium,False,True,False
+REC-01890,Customer,Marketing,Contract,Legal,Email Server,50,Medium,True,True,True
+REC-00519,Customer,Customer Service,Contract,Marketing,Access Control System,50,Medium,False,True,True
+REC-00523,Contractor,Payroll Processing,Legitimate Interest,Marketing,Salesforce CRM,50,Medium,False,True,False
+REC-00127,Contractor,Security & Access Control,Legal Obligation,Operations,Internal DB,50,Medium,True,True,False
+REC-00129,Employee,Security & Access Control,Consent,Legal,Internal DB,50,Medium,False,True,False
+REC-01109,Employee,Analytics & Reporting,Contract,Legal,Oracle ERP,50,Medium,False,False,True
+REC-01110,Employee,Analytics & Reporting,Legitimate Interest,Operations,Internal DB,50,Medium,True,True,True
+REC-00268,Employee,Security & Access Control,Legitimate Interest,IT,Email Server,50,Medium,False,False,True
+REC-00270,Employee,Analytics & Reporting,Consent,Sales,SAP HR,50,Medium,False,True,True
+REC-00273,Contractor,Analytics & Reporting,Contract,Marketing,Workday,50,Medium,False,True,True
+REC-01478,Contractor,Payroll Processing,Consent,Sales,Workday,50,Medium,False,False,True
+REC-01033,Employee,Analytics & Reporting,Contract,IT,Access Control System,50,Medium,True,True,False
+REC-00145,Customer,Payroll Processing,,Operations,SAP HR,50,Medium,False,True,True
+REC-00150,Contractor,Security & Access Control,Consent,Sales,Oracle ERP,50,Medium,True,True,True
+REC-00576,Customer,Analytics & Reporting,Contract,Legal,Workday,50,Medium,False,False,False
+REC-01019,Employee,Marketing,Contract,Sales,SAP HR,50,Medium,True,True,True
+REC-01025,Customer,Customer Service,Contract,HR,Email Server,50,Medium,False,False,True
+REC-00533,Customer,Analytics & Reporting,Consent,Legal,Email Server,50,Medium,True,True,True
+REC-01010,Customer,Customer Service,Legal Obligation,Legal,Access Control System,50,Medium,False,False,True
+REC-00570,Employee,Payroll Processing,Consent,Operations,Workday,50,Medium,False,False,True
+REC-01623,Contractor,Payroll Processing,Consent,Legal,Internal DB,50,Medium,False,False,True
+REC-01604,Contractor,Analytics & Reporting,Contract,Legal,Workday,50,Medium,True,True,False
+REC-01562,Customer,Marketing,Legitimate Interest,HR,Access Control System,50,Medium,True,True,False
+REC-01563,Customer,Marketing,Consent,Marketing,Workday,50,Medium,True,True,False
+REC-01564,Customer,HR Management,Consent,Legal,Salesforce CRM,50,Medium,False,True,False
+REC-01590,Customer,Customer Service,Consent,HR,Workday,50,Medium,False,False,True
+REC-01599,Employee,HR Management,Legitimate Interest,HR,SAP HR,50,Medium,True,True,False
+REC-00940,Customer,Security & Access Control,Legitimate Interest,HR,SAP HR,50,Medium,True,True,True
+REC-01540,Employee,HR Management,Contract,Legal,SAP HR,50,Medium,False,False,True
+REC-01525,Employee,Marketing,Consent,Operations,SAP HR,50,Medium,False,False,False
+REC-00079,Customer,Customer Service,Contract,Marketing,Access Control System,50,Medium,True,True,True
+REC-00983,Contractor,Analytics & Reporting,Legitimate Interest,HR,Workday,50,Medium,False,True,True
+REC-00990,Employee,Payroll Processing,Legal Obligation,Marketing,Email Server,50,Medium,False,True,False
+REC-01513,Customer,HR Management,Legitimate Interest,Sales,Oracle ERP,50,Medium,True,True,False
+REC-01516,Employee,Security & Access Control,Consent,HR,Salesforce CRM,50,Medium,True,True,False
+REC-01855,Customer,Payroll Processing,Contract,Sales,SAP HR,50,Medium,False,True,False
+REC-01837,Contractor,HR Management,Contract,Operations,Access Control System,50,Medium,False,True,False
+REC-01846,Applicant,Customer Service,Contract,Operations,Oracle ERP,50,Medium,True,True,True
+REC-00077,Customer,Security & Access Control,Contract,Legal,Access Control System,50,Medium,False,False,True
+REC-00258,Customer,Security & Access Control,Contract,Finance,SAP HR,50,Medium,True,True,False
+REC-00260,Employee,Marketing,Contract,IT,Oracle ERP,50,Medium,True,True,True
+REC-01529,Employee,Analytics & Reporting,Consent,IT,Oracle ERP,50,Medium,False,False,False
+REC-00290,Employee,Payroll Processing,Legitimate Interest,IT,Internal DB,50,Medium,False,True,False
+REC-00235,Customer,Customer Service,Legitimate Interest,IT,Internal DB,50,Medium,False,False,True
+REC-01559,Employee,Customer Service,Consent,Marketing,Internal DB,50,Medium,False,True,True
+REC-00252,Customer,Security & Access Control,Legal Obligation,Finance,Salesforce CRM,50,Medium,False,True,True
+REC-01573,Applicant,Security & Access Control,Legal Obligation,Operations,Salesforce CRM,50,Medium,False,True,True
+REC-00950,Employee,Marketing,Consent,HR,Salesforce CRM,50,Medium,True,True,True
+REC-00595,Employee,HR Management,Legitimate Interest,Legal,Internal DB,50,Medium,False,True,True
+REC-00561,Employee,Marketing,Legal Obligation,Legal,Workday,50,Medium,False,False,False
+REC-00965,Employee,Security & Access Control,Contract,Marketing,Oracle ERP,50,Medium,True,True,True
+REC-00583,Customer,Security & Access Control,Consent,HR,Access Control System,50,Medium,False,False,True
+REC-01983,Employee,Security & Access Control,Contract,Operations,Internal DB,50,Medium,False,False,False
+REC-00730,Employee,Customer Service,Contract,Legal,Internal DB,50,Medium,False,False,False
+REC-00736,Employee,Security & Access Control,Contract,Sales,SAP HR,50,Medium,False,False,True
+REC-01938,Employee,Payroll Processing,Contract,Marketing,Access Control System,50,Medium,False,False,True
+REC-01941,Customer,Payroll Processing,Legitimate Interest,Operations,Internal DB,50,Medium,True,True,True
+REC-00066,Employee,Security & Access Control,Contract,Legal,SAP HR,50,Medium,False,False,False
+REC-00717,Contractor,Customer Service,Contract,Finance,Oracle ERP,50,Medium,False,True,False
+REC-01973,Employee,Analytics & Reporting,Consent,Operations,Workday,50,Medium,False,False,False
+REC-01979,Employee,Security & Access Control,Consent,Sales,Access Control System,50,Medium,False,True,True
+REC-00048,Employee,Security & Access Control,Contract,HR,Workday,50,Medium,False,False,True
+REC-01968,Employee,Customer Service,Contract,Legal,Workday,50,Medium,False,False,False
+REC-01994,Employee,Analytics & Reporting,Consent,Operations,Internal DB,50,Medium,False,False,False
+REC-01950,Employee,Marketing,Contract,IT,Oracle ERP,50,Medium,False,False,False
+REC-01991,Employee,Marketing,Contract,IT,Salesforce CRM,50,Medium,False,False,False
+REC-00058,Customer,Security & Access Control,Contract,HR,Oracle ERP,50,Medium,False,False,False
+REC-00059,Employee,Security & Access Control,Contract,Marketing,Internal DB,50,Medium,False,False,False
+REC-00039,Customer,Marketing,Legitimate Interest,IT,Salesforce CRM,50,Medium,True,True,True
+REC-00053,Contractor,Payroll Processing,Contract,HR,SAP HR,50,Medium,False,False,True
+REC-00030,Employee,Marketing,Consent,Operations,Oracle ERP,45,Medium,False,False,True
+REC-01904,Customer,Customer Service,Legitimate Interest,Operations,Internal DB,45,Medium,False,True,True
+REC-01969,Customer,Analytics & Reporting,Legitimate Interest,HR,Oracle ERP,45,Medium,False,False,False
+REC-00012,Employee,HR Management,Contract,Legal,Salesforce CRM,45,Medium,False,False,False
+REC-01964,Employee,Security & Access Control,Contract,Legal,Oracle ERP,45,Medium,False,False,True
+REC-00049,Employee,Customer Service,Consent,IT,Salesforce CRM,45,Medium,False,False,False
+REC-00050,Customer,Security & Access Control,Contract,Marketing,Access Control System,45,Medium,False,True,False
+REC-00052,Customer,Analytics & Reporting,Legitimate Interest,Sales,Email Server,45,Medium,True,True,True
+REC-01963,Contractor,Security & Access Control,Legal Obligation,Operations,Access Control System,45,Medium,True,True,False
+REC-01960,Applicant,Payroll Processing,Legitimate Interest,Marketing,SAP HR,45,Medium,False,False,True
+REC-01921,Contractor,Customer Service,Consent,HR,Access Control System,45,Medium,False,True,False
+REC-00020,Employee,Security & Access Control,Legitimate Interest,IT,Workday,45,Medium,False,True,False
+REC-01701,Customer,Customer Service,Legal Obligation,Finance,Access Control System,45,Medium,False,True,False
+REC-01679,Contractor,Security & Access Control,Legitimate Interest,Operations,Access Control System,45,Medium,False,True,False
+REC-00042,Customer,Marketing,Legal Obligation,Marketing,Workday,45,Medium,True,True,False
+REC-00382,Contractor,Security & Access Control,Legitimate Interest,Operations,Access Control System,45,Medium,False,False,False
+REC-01330,Employee,Analytics & Reporting,Legal Obligation,HR,Internal DB,45,Medium,True,True,False
+REC-01340,Customer,HR Management,Consent,IT,Workday,45,Medium,False,False,False
+REC-01958,Employee,HR Management,Contract,Operations,Workday,45,Medium,True,True,False
+REC-00742,Employee,Marketing,Contract,HR,SAP HR,45,Medium,False,False,True
+REC-00729,Employee,HR Management,Legitimate Interest,Finance,Salesforce CRM,45,Medium,False,False,False
+REC-00028,Customer,Security & Access Control,Contract,Operations,Internal DB,45,Medium,False,True,False
+REC-01918,Contractor,HR Management,Legitimate Interest,Sales,Access Control System,45,Medium,False,False,True
+REC-01919,Customer,Customer Service,Contract,IT,Email Server,45,Medium,False,True,False
+REC-01920,Customer,HR Management,Legitimate Interest,Finance,Oracle ERP,45,Medium,False,False,True
+REC-01678,Contractor,Analytics & Reporting,Contract,Operations,Oracle ERP,45,Medium,False,True,False
+REC-01819,Applicant,Analytics & Reporting,Legitimate Interest,Finance,Salesforce CRM,45,Medium,False,True,True
+REC-01822,Contractor,Customer Service,Consent,IT,Workday,45,Medium,False,True,False
+REC-01250,Customer,Analytics & Reporting,Consent,Sales,Salesforce CRM,45,Medium,False,False,True
+REC-01252,Employee,Customer Service,Contract,Marketing,Email Server,45,Medium,False,True,True
+REC-00422,Customer,Customer Service,Contract,HR,Oracle ERP,45,Medium,False,True,False
+REC-01510,Customer,Security & Access Control,Contract,Sales,Oracle ERP,45,Medium,False,True,False
+REC-01861,Employee,Payroll Processing,Legal Obligation,IT,Access Control System,45,Medium,False,False,True
+REC-00979,Employee,Payroll Processing,Legal Obligation,Marketing,Access Control System,45,Medium,False,True,False
+REC-00084,Employee,Marketing,Contract,Finance,SAP HR,45,Medium,False,True,True
+REC-00984,Customer,Customer Service,Contract,Legal,Internal DB,45,Medium,False,True,False
+REC-01521,Contractor,HR Management,Legal Obligation,IT,Oracle ERP,45,Medium,False,True,False
+REC-01527,Employee,Payroll Processing,Contract,HR,Oracle ERP,45,Medium,False,True,False
+REC-01551,Employee,Customer Service,Contract,Operations,Salesforce CRM,45,Medium,False,True,True
+REC-01557,Customer,HR Management,Contract,HR,Oracle ERP,45,Medium,False,False,True
+REC-01730,Contractor,Payroll Processing,Legitimate Interest,Sales,SAP HR,45,Medium,False,False,True
+REC-00142,Employee,Customer Service,Consent,HR,Access Control System,45,Medium,False,False,True
+REC-00577,Employee,Security & Access Control,Legitimate Interest,Marketing,Workday,45,Medium,False,True,True
+REC-01752,Contractor,Marketing,Consent,Finance,Email Server,45,Medium,False,False,False
+REC-01754,Customer,Security & Access Control,Legal Obligation,Operations,Email Server,45,Medium,True,True,False
+REC-01756,Employee,Marketing,Legal Obligation,Operations,Email Server,45,Medium,True,True,False
+REC-01758,Customer,Security & Access Control,Contract,Finance,Access Control System,45,Medium,True,True,True
+REC-00364,Customer,Customer Service,Contract,Sales,Internal DB,45,Medium,False,False,True
+REC-00370,Employee,Security & Access Control,Contract,HR,SAP HR,45,Medium,False,False,True
+REC-01369,Customer,Customer Service,Consent,Marketing,Access Control System,45,Medium,False,True,False
+REC-01589,Applicant,Customer Service,Legitimate Interest,IT,Salesforce CRM,45,Medium,False,True,False
+REC-01592,Customer,Security & Access Control,Legitimate Interest,Finance,Internal DB,45,Medium,False,True,False
+REC-01619,Customer,HR Management,Legitimate Interest,Finance,Email Server,45,Medium,False,True,False
+REC-01568,Contractor,Payroll Processing,Legitimate Interest,HR,SAP HR,45,Medium,True,True,True
+REC-01611,Employee,Customer Service,Contract,Operations,Salesforce CRM,45,Medium,False,True,False
+REC-01612,Employee,HR Management,Consent,Marketing,Internal DB,45,Medium,False,True,False
+REC-00550,Contractor,Payroll Processing,Contract,Sales,Access Control System,45,Medium,False,True,False
+REC-00554,Contractor,Marketing,Consent,IT,Internal DB,45,Medium,True,True,False
+REC-01000,Employee,Customer Service,Contract,Marketing,Access Control System,45,Medium,False,False,False
+REC-00531,Customer,HR Management,Contract,IT,Salesforce CRM,45,Medium,False,True,False
+REC-01005,Contractor,Payroll Processing,Contract,HR,Oracle ERP,45,Medium,True,True,False
+REC-00573,Customer,Marketing,Contract,HR,Access Control System,45,Medium,True,True,True
+REC-01041,Employee,Analytics & Reporting,Consent,IT,SAP HR,45,Medium,False,False,True
+REC-01574,Customer,Security & Access Control,Contract,IT,Workday,45,Medium,False,True,False
+REC-00425,Employee,Security & Access Control,Legitimate Interest,HR,Oracle ERP,45,Medium,True,True,False
+REC-00445,Contractor,Payroll Processing,Contract,Legal,Salesforce CRM,45,Medium,False,False,False
+REC-01278,Contractor,Security & Access Control,Consent,Legal,Access Control System,45,Medium,False,True,False
+REC-01281,Employee,HR Management,Legitimate Interest,HR,Oracle ERP,45,Medium,True,True,True
+REC-01259,Employee,Payroll Processing,Legitimate Interest,Finance,Oracle ERP,45,Medium,False,False,False
+REC-01263,Contractor,Customer Service,Legal Obligation,HR,Workday,45,Medium,False,True,True
+REC-01288,Employee,Marketing,Contract,IT,Internal DB,45,Medium,False,False,False
+REC-01295,Contractor,Customer Service,Legitimate Interest,HR,Email Server,45,Medium,False,False,False
+REC-01297,Employee,Analytics & Reporting,Contract,Sales,Workday,45,Medium,False,True,True
+REC-01284,Employee,Security & Access Control,Legitimate Interest,Marketing,Oracle ERP,45,Medium,False,False,True
+REC-01798,Contractor,Payroll Processing,Consent,IT,SAP HR,45,Medium,False,False,False
+REC-01780,Employee,Analytics & Reporting,Consent,Legal,Access Control System,45,Medium,False,True,True
+REC-01759,Customer,HR Management,Legitimate Interest,IT,Workday,45,Medium,False,False,False
+REC-00351,Contractor,Customer Service,Legitimate Interest,IT,Oracle ERP,45,Medium,False,True,False
+REC-01750,Contractor,Marketing,Consent,Sales,Salesforce CRM,45,Medium,False,False,False
+REC-00165,Applicant,Analytics & Reporting,Contract,Marketing,Access Control System,45,Medium,True,True,False
+REC-01810,Customer,Marketing,Consent,IT,Access Control System,45,Medium,False,False,False
+REC-00157,Customer,Analytics & Reporting,Legitimate Interest,Finance,Workday,45,Medium,False,False,False
+REC-00158,Customer,Payroll Processing,Consent,Operations,Internal DB,45,Medium,False,True,True
+REC-01481,Employee,Security & Access Control,Consent,Legal,SAP HR,45,Medium,False,True,True
+REC-01482,Applicant,Security & Access Control,Legitimate Interest,Finance,Salesforce CRM,45,Medium,False,False,False
+REC-01488,Employee,Payroll Processing,Contract,Marketing,Oracle ERP,45,Medium,False,False,True
+REC-01493,Customer,Payroll Processing,Legitimate Interest,HR,Email Server,45,Medium,False,False,True
+REC-00152,Employee,Security & Access Control,Contract,Sales,Email Server,45,Medium,True,True,False
+REC-01501,Applicant,Security & Access Control,Consent,Legal,Salesforce CRM,45,Medium,True,True,False
+REC-01085,Contractor,HR Management,Contract,Legal,SAP HR,45,Medium,False,True,True
+REC-01044,Employee,Security & Access Control,Contract,Operations,SAP HR,45,Medium,False,True,False
+REC-01047,Employee,Payroll Processing,Contract,Marketing,Internal DB,45,Medium,False,True,False
+REC-01053,Customer,Security & Access Control,Contract,Operations,Workday,45,Medium,False,False,False
+REC-01054,Contractor,Analytics & Reporting,Consent,Legal,Internal DB,45,Medium,True,True,True
+REC-00530,Contractor,Customer Service,Legitimate Interest,Sales,Salesforce CRM,45,Medium,True,True,False
+REC-01058,Employee,Marketing,Contract,HR,Access Control System,45,Medium,True,True,False
+REC-01060,Employee,Customer Service,Contract,IT,Access Control System,45,Medium,True,True,True
+REC-00935,Customer,Payroll Processing,Contract,Marketing,Email Server,45,Medium,False,True,False
+REC-00910,Employee,Payroll Processing,Contract,HR,Workday,45,Medium,False,True,False
+REC-01867,Contractor,Security & Access Control,Legitimate Interest,Legal,Oracle ERP,45,Medium,False,False,True
+REC-00941,Customer,Customer Service,Contract,HR,Workday,45,Medium,True,True,True
+REC-01582,Employee,Payroll Processing,Legitimate Interest,HR,Email Server,45,Medium,False,True,False
+REC-00807,Customer,HR Management,Legitimate Interest,IT,Access Control System,45,Medium,False,False,True
+REC-00808,Customer,Marketing,Contract,Legal,SAP HR,45,Medium,False,True,False
+REC-00811,Contractor,Security & Access Control,Legitimate Interest,IT,Oracle ERP,45,Medium,False,False,True
+REC-01716,Customer,Marketing,Legitimate Interest,IT,Internal DB,45,Medium,False,True,False
+REC-01695,Customer,Security & Access Control,Contract,Sales,Workday,45,Medium,True,True,True
+REC-01662,Applicant,Payroll Processing,Legitimate Interest,,SAP HR,45,Medium,False,False,True
+REC-01664,Contractor,Customer Service,Contract,Operations,Oracle ERP,45,Medium,False,True,True
+REC-01705,Employee,HR Management,Legitimate Interest,Sales,Internal DB,45,Medium,False,True,False
+REC-01666,Employee,Customer Service,Legitimate Interest,Operations,Access Control System,45,Medium,False,False,True
+REC-00173,Customer,Marketing,Legitimate Interest,IT,Access Control System,45,Medium,False,False,False
+REC-00195,Employee,Analytics & Reporting,Contract,IT,Internal DB,45,Medium,False,True,False
+REC-00175,Applicant,HR Management,Contract,Legal,Workday,45,Medium,True,True,False
+REC-00183,Customer,Customer Service,Contract,Finance,Oracle ERP,45,Medium,False,True,False
+REC-00876,Employee,Marketing,Legitimate Interest,HR,Internal DB,45,Medium,True,True,False
+REC-01787,Contractor,Security & Access Control,Consent,Legal,Salesforce CRM,45,Medium,False,True,False
+REC-00470,Employee,Analytics & Reporting,Contract,Operations,Workday,45,Medium,False,True,False
+REC-00494,Customer,Payroll Processing,Consent,Marketing,Internal DB,45,Medium,False,False,True
+REC-00478,Employee,HR Management,Contract,Marketing,Workday,45,Medium,False,False,True
+REC-00482,Customer,HR Management,Legal Obligation,Legal,Oracle ERP,45,Medium,False,False,True
+REC-00097,Employee,Analytics & Reporting,Legal Obligation,IT,SAP HR,45,Medium,False,False,True
+REC-01899,Customer,Customer Service,Legitimate Interest,HR,Oracle ERP,45,Medium,False,True,True
+REC-00887,Contractor,Customer Service,Legal Obligation,HR,Salesforce CRM,45,Medium,False,False,False
+REC-01895,Customer,HR Management,Contract,Legal,Email Server,45,Medium,False,False,True
+REC-01897,Employee,Analytics & Reporting,Contract,Marketing,Access Control System,45,Medium,False,True,False
+REC-00906,Applicant,Marketing,Consent,Operations,Salesforce CRM,45,Medium,False,True,False
+REC-00111,Employee,Marketing,Consent,Operations,Email Server,45,Medium,False,False,False
+REC-01834,Customer,Analytics & Reporting,Contract,Marketing,Salesforce CRM,45,Medium,False,False,True
+REC-00121,Contractor,Marketing,Legal Obligation,Finance,Internal DB,45,Medium,False,False,False
+REC-01074,Employee,Payroll Processing,Legal Obligation,Marketing,Email Server,45,Medium,False,True,False
+REC-01075,Employee,Marketing,Legitimate Interest,Sales,SAP HR,45,Medium,False,False,False
+REC-01001,Employee,HR Management,Contract,HR,Email Server,45,Medium,False,True,False
+REC-00149,Applicant,Customer Service,Legitimate Interest,Finance,SAP HR,45,Medium,True,True,False
+REC-00154,Employee,Customer Service,Contract,HR,Email Server,45,Medium,False,True,False
+REC-00155,Customer,HR Management,Contract,Marketing,Salesforce CRM,45,Medium,False,True,False
+REC-00485,Employee,Payroll Processing,Legal Obligation,IT,SAP HR,45,Medium,True,False,False
+REC-01258,Customer,HR Management,Contract,Operations,SAP HR,45,Medium,False,True,False
+REC-00438,Employee,Marketing,Consent,Operations,Oracle ERP,45,Medium,False,False,True
+REC-00440,Customer,Analytics & Reporting,Contract,Marketing,Salesforce CRM,45,Medium,False,True,True
+REC-00452,Applicant,HR Management,Legitimate Interest,Operations,Workday,45,Medium,False,True,False
+REC-01230,Contractor,Customer Service,Consent,,Workday,45,Medium,True,True,False
+REC-01193,Customer,Payroll Processing,Consent,HR,Workday,45,Medium,False,False,False
+REC-01226,Customer,Security & Access Control,Contract,Sales,SAP HR,45,Medium,False,True,True
+REC-00327,Employee,Security & Access Control,Legitimate Interest,Sales,Workday,45,Medium,False,False,True
+REC-01393,Employee,Analytics & Reporting,Legal Obligation,IT,Email Server,45,Medium,True,True,False
+REC-01394,Employee,Analytics & Reporting,Legitimate Interest,,Salesforce CRM,45,Medium,False,False,False
+REC-00352,Employee,Security & Access Control,Consent,Sales,Internal DB,45,Medium,True,True,True
+REC-00353,Contractor,Analytics & Reporting,Legitimate Interest,IT,SAP HR,45,Medium,False,True,False
+REC-00329,Customer,HR Management,Contract,IT,SAP HR,45,Medium,False,True,True
+REC-00332,Customer,Customer Service,Consent,HR,Access Control System,45,Medium,False,True,False
+REC-00344,Customer,Analytics & Reporting,Contract,IT,Oracle ERP,45,Medium,False,True,False
+REC-00350,Applicant,Marketing,Contract,IT,Email Server,45,Medium,False,True,False
+REC-01396,Customer,Payroll Processing,Consent,Finance,SAP HR,45,Medium,False,False,True
+REC-01449,Employee,Security & Access Control,Contract,HR,SAP HR,45,Medium,False,False,False
+REC-00297,Employee,Security & Access Control,Contract,Legal,Oracle ERP,45,Medium,False,True,False
+REC-01467,Employee,Payroll Processing,Consent,Marketing,Workday,45,Medium,False,True,False
+REC-01476,Employee,HR Management,Contract,HR,Oracle ERP,45,Medium,True,True,True
+REC-00672,Contractor,Analytics & Reporting,Legitimate Interest,Legal,Salesforce CRM,45,Medium,False,True,True
+REC-00853,Applicant,Security & Access Control,Consent,Marketing,Salesforce CRM,45,Medium,False,False,True
+REC-01632,Customer,Customer Service,Legitimate Interest,Finance,Access Control System,45,Medium,False,True,False
+REC-01634,Customer,Security & Access Control,Legitimate Interest,Sales,Workday,45,Medium,False,False,True
+REC-00190,Employee,Security & Access Control,Legitimate Interest,Finance,Email Server,45,Medium,True,True,True
+REC-00202,Contractor,Security & Access Control,Consent,IT,Workday,45,Medium,False,False,True
+REC-00224,Employee,Analytics & Reporting,Contract,HR,Internal DB,45,Medium,False,False,False
+REC-00538,Employee,Payroll Processing,Legitimate Interest,Sales,Workday,45,Medium,False,True,False
+REC-01871,Customer,Analytics & Reporting,Legitimate Interest,Legal,Oracle ERP,45,Medium,False,False,True
+REC-00862,Customer,Payroll Processing,Contract,Marketing,Oracle ERP,45,Medium,False,False,True
+REC-00866,Customer,Customer Service,Contract,Marketing,Oracle ERP,45,Medium,True,True,False
+REC-00823,Employee,HR Management,Legal Obligation,HR,Workday,45,Medium,False,True,False
+REC-00827,Employee,Security & Access Control,Contract,Finance,Oracle ERP,45,Medium,False,True,True
+REC-00834,Employee,Security & Access Control,Legitimate Interest,Sales,Email Server,45,Medium,False,True,False
+REC-00835,Contractor,HR Management,Consent,HR,Internal DB,45,Medium,False,True,False
+REC-00837,Contractor,Analytics & Reporting,Contract,Legal,Salesforce CRM,45,Medium,False,False,False
+REC-00818,Employee,Analytics & Reporting,Legal Obligation,Operations,SAP HR,45,Medium,False,True,True
+REC-00820,Employee,Payroll Processing,Legitimate Interest,Operations,Internal DB,45,Medium,False,True,False
+REC-00831,Customer,HR Management,Contract,Legal,Email Server,45,Medium,False,True,False
+REC-00626,Employee,HR Management,Legitimate Interest,Marketing,Oracle ERP,45,Medium,False,False,False
+REC-00631,Customer,Marketing,Consent,IT,Workday,45,Medium,False,True,False
+REC-00636,Contractor,Customer Service,Legitimate Interest,HR,Salesforce CRM,45,Medium,False,False,False
+REC-00640,Employee,Marketing,,Marketing,Email Server,45,Medium,False,True,False
+REC-01173,Customer,Customer Service,Legitimate Interest,Finance,SAP HR,45,Medium,False,False,False
+REC-01232,Contractor,Payroll Processing,Contract,Sales,Access Control System,45,Medium,False,True,True
+REC-01641,Employee,HR Management,Contract,IT,Oracle ERP,45,Medium,False,False,False
+REC-00295,Customer,HR Management,Contract,Sales,Salesforce CRM,45,Medium,False,False,True
+REC-01148,Customer,Analytics & Reporting,Contract,Finance,Oracle ERP,45,Medium,False,True,True
+REC-01123,Employee,Customer Service,Contract,Sales,Internal DB,45,Medium,False,False,False
+REC-01153,Employee,HR Management,Legitimate Interest,Finance,Oracle ERP,45,Medium,False,True,False
+REC-01154,Employee,Marketing,Consent,Operations,Email Server,45,Medium,False,False,False
+REC-00486,Customer,Customer Service,Contract,Finance,Oracle ERP,45,Medium,False,False,True
+REC-00489,Customer,HR Management,Legal Obligation,Finance,Internal DB,45,Medium,False,True,False
+REC-00491,Employee,Customer Service,Legal Obligation,Finance,Internal DB,45,Medium,False,True,True
+REC-01159,Employee,Security & Access Control,Legitimate Interest,Legal,Access Control System,45,Medium,False,True,False
+REC-01163,Customer,Security & Access Control,Contract,Marketing,Workday,45,Medium,False,True,False
+REC-01165,Applicant,Security & Access Control,Legitimate Interest,Sales,Internal DB,45,Medium,True,True,True
+REC-01134,Contractor,Analytics & Reporting,Legal Obligation,IT,Internal DB,45,Medium,False,False,False
+REC-01111,Contractor,Security & Access Control,Legal Obligation,Sales,SAP HR,45,Medium,False,False,True
+REC-01415,Employee,Security & Access Control,Contract,Sales,Workday,45,Medium,False,False,True
+REC-01421,Customer,Payroll Processing,Legitimate Interest,Sales,Salesforce CRM,45,Medium,False,False,True
+REC-00310,Contractor,Security & Access Control,Contract,Marketing,Access Control System,45,Medium,True,True,True
+REC-01428,Customer,Customer Service,Legitimate Interest,Finance,Oracle ERP,45,Medium,True,True,False
+REC-01091,Contractor,Marketing,Contract,IT,Internal DB,45,Medium,False,True,False
+REC-01099,Contractor,Payroll Processing,Legal Obligation,Legal,Oracle ERP,45,Medium,True,True,False
+REC-00263,Employee,HR Management,Consent,Operations,Salesforce CRM,45,Medium,False,True,True
+REC-00296,Employee,Analytics & Reporting,Contract,Legal,Internal DB,45,Medium,True,True,False
+REC-01974,Customer,HR Management,Consent,Sales,SAP HR,45,Medium,False,False,False
+REC-01978,Customer,Security & Access Control,Contract,Operations,Oracle ERP,45,Medium,True,True,True
+REC-01926,Employee,Customer Service,Legitimate Interest,IT,Salesforce CRM,45,Medium,False,False,True
+REC-00715,Contractor,Customer Service,Legitimate Interest,Sales,Salesforce CRM,45,Medium,False,True,False
+REC-00735,Customer,Analytics & Reporting,Consent,Finance,Access Control System,45,Medium,False,True,True
+REC-00738,Customer,Marketing,Contract,Operations,Internal DB,45,Medium,False,False,False
+REC-00740,Employee,Marketing,Legal Obligation,Marketing,Salesforce CRM,45,Medium,False,False,False
+REC-00562,Customer,Marketing,Legitimate Interest,Finance,Access Control System,45,Medium,False,True,False
+REC-00565,Employee,Analytics & Reporting,Legitimate Interest,Operations,SAP HR,45,Medium,False,False,False
+REC-00968,Customer,Customer Service,Legal Obligation,Marketing,SAP HR,45,Medium,False,False,True
+REC-00589,Customer,HR Management,Legal Obligation,HR,Salesforce CRM,45,Medium,False,False,True
+REC-00391,Employee,Marketing,Legal Obligation,Operations,Access Control System,45,Medium,False,True,True
+REC-00401,Customer,Customer Service,Contract,Legal,Oracle ERP,45,Medium,False,False,True
+REC-00402,Employee,Payroll Processing,Legal Obligation,Legal,SAP HR,45,Medium,False,False,False
+REC-01374,Customer,Customer Service,Legitimate Interest,Marketing,Oracle ERP,45,Medium,True,True,False
+REC-01361,Customer,Marketing,Legitimate Interest,Sales,Workday,45,Medium,False,False,False
+REC-01687,Applicant,Payroll Processing,Contract,Sales,Email Server,45,Medium,False,False,False
+REC-00681,Applicant,Analytics & Reporting,Contract,Marketing,Access Control System,45,Medium,False,True,False
+REC-00758,Customer,HR Management,Consent,Operations,Internal DB,45,Medium,False,True,False
+REC-00760,Employee,Analytics & Reporting,Contract,IT,Oracle ERP,45,Medium,False,True,True
+REC-00693,Customer,HR Management,Consent,Marketing,Oracle ERP,45,Medium,True,True,False
+REC-00709,Employee,Analytics & Reporting,Consent,Marketing,Salesforce CRM,45,Medium,False,False,False
+REC-00686,Customer,Security & Access Control,Legal Obligation,Finance,Internal DB,45,Medium,False,False,False
+REC-00005,Customer,Payroll Processing,Contract,Sales,Salesforce CRM,45,Medium,False,False,True
+REC-00663,Contractor,Customer Service,Contract,Marketing,Internal DB,45,Medium,False,False,False
+REC-00667,Customer,HR Management,Legitimate Interest,Finance,Email Server,45,Medium,False,False,True
+REC-00788,Applicant,Payroll Processing,Contract,Sales,Email Server,45,Medium,False,False,True
+REC-01947,Applicant,Payroll Processing,Contract,Operations,Oracle ERP,45,Medium,False,False,True
+REC-01934,Customer,Payroll Processing,Contract,Finance,Access Control System,45,Medium,False,False,True
+REC-00003,Customer,HR Management,Contract,Operations,Salesforce CRM,45,Medium,False,True,False
+REC-01693,Customer,Analytics & Reporting,Legal Obligation,Finance,SAP HR,45,Medium,True,True,False
+REC-01670,Customer,HR Management,Legitimate Interest,Legal,Email Server,45,Medium,False,True,False
+REC-01943,Customer,Customer Service,Contract,Legal,SAP HR,40,Medium,False,True,True
+REC-01673,Employee,Security & Access Control,Consent,IT,SAP HR,40,Medium,False,False,True
+REC-01677,Employee,Security & Access Control,Legitimate Interest,HR,Access Control System,40,Medium,False,False,False
+REC-01988,Contractor,HR Management,Legitimate Interest,HR,Oracle ERP,40,Medium,False,True,True
+REC-00713,Customer,Customer Service,Consent,IT,Workday,40,Medium,False,True,True
+REC-00665,Employee,Analytics & Reporting,Legitimate Interest,Legal,Internal DB,40,Medium,False,False,True
+REC-00668,Employee,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,40,Medium,True,True,True
+REC-00764,Contractor,Payroll Processing,Consent,Marketing,Internal DB,40,Medium,False,True,True
+REC-00696,Customer,Payroll Processing,Contract,Sales,Salesforce CRM,40,Medium,False,True,True
+REC-00772,Employee,Security & Access Control,Consent,Legal,Email Server,40,Medium,False,True,False
+REC-00705,Customer,Marketing,Legitimate Interest,Marketing,Internal DB,40,Medium,False,False,False
+REC-01359,Employee,Analytics & Reporting,Legitimate Interest,HR,Internal DB,40,Medium,False,True,True
+REC-01703,Employee,Customer Service,Contract,HR,Access Control System,40,Medium,False,False,False
+REC-01684,Applicant,Payroll Processing,Legal Obligation,Sales,Email Server,40,Medium,False,True,False
+REC-00774,Employee,Analytics & Reporting,Contract,Legal,Salesforce CRM,40,Medium,False,False,False
+REC-01304,Customer,Payroll Processing,Contract,IT,Email Server,40,Medium,False,True,True
+REC-01305,Customer,HR Management,Contract,Sales,Salesforce CRM,40,Medium,False,True,True
+REC-00400,Contractor,Analytics & Reporting,Contract,HR,Salesforce CRM,40,Medium,False,True,True
+REC-00406,Employee,HR Management,Legitimate Interest,Marketing,Access Control System,40,Medium,False,True,False
+REC-00964,Employee,Payroll Processing,Contract,Legal,Access Control System,40,Medium,False,False,True
+REC-00949,Employee,Analytics & Reporting,Contract,Legal,Email Server,40,Medium,False,True,True
+REC-00604,Employee,Analytics & Reporting,Legal Obligation,HR,Email Server,40,Medium,False,False,False
+REC-00962,Customer,Marketing,Legitimate Interest,Legal,Internal DB,40,Medium,False,False,True
+REC-00724,Applicant,Security & Access Control,Legal Obligation,Finance,Salesforce CRM,40,Medium,False,False,True
+REC-01911,Customer,Customer Service,Legitimate Interest,IT,Oracle ERP,40,Medium,True,True,True
+REC-00024,Customer,Marketing,Legal Obligation,Finance,SAP HR,40,Medium,False,True,False
+REC-00558,Customer,Payroll Processing,Contract,IT,Oracle ERP,40,Medium,False,True,False
+REC-01977,Employee,Marketing,Consent,Marketing,Internal DB,40,Medium,False,True,False
+REC-01962,Contractor,Analytics & Reporting,Contract,Sales,Workday,40,Medium,False,True,False
+REC-01936,Employee,Analytics & Reporting,Legitimate Interest,Finance,Email Server,40,Medium,False,True,True
+REC-01937,Employee,Analytics & Reporting,Contract,Marketing,Workday,40,Medium,False,True,True
+REC-00064,Customer,HR Management,Contract,Sales,Internal DB,40,Medium,False,True,True
+REC-01087,Customer,Payroll Processing,Contract,Finance,Oracle ERP,40,Medium,False,True,True
+REC-01067,Customer,Marketing,Contract,Legal,Oracle ERP,40,Medium,False,True,True
+REC-00286,Customer,Marketing,Contract,HR,Access Control System,40,Medium,False,True,False
+REC-00265,Employee,Security & Access Control,Legitimate Interest,Finance,Workday,40,Medium,False,True,True
+REC-01419,Applicant,Analytics & Reporting,Legitimate Interest,HR,Access Control System,40,Medium,False,True,False
+REC-01447,Contractor,Marketing,Legitimate Interest,HR,Workday,40,Medium,False,True,False
+REC-01431,Customer,Security & Access Control,Legitimate Interest,Finance,Workday,40,Medium,False,False,True
+REC-00509,Employee,HR Management,Contract,Operations,Email Server,40,Medium,False,True,True
+REC-01133,Employee,Security & Access Control,Legal Obligation,HR,SAP HR,40,Medium,False,True,False
+REC-01130,Applicant,Analytics & Reporting,Legitimate Interest,Finance,Oracle ERP,40,Medium,False,True,True
+REC-01157,Employee,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,40,Medium,False,False,False
+REC-01152,Applicant,Customer Service,Contract,Legal,Workday,40,Medium,False,True,False
+REC-00112,Customer,Security & Access Control,Consent,HR,Oracle ERP,40,Medium,False,True,False
+REC-00487,Employee,Marketing,Consent,Marketing,Salesforce CRM,40,Medium,False,False,True
+REC-01653,Applicant,Security & Access Control,Legal Obligation,Operations,Oracle ERP,40,Medium,False,True,False
+REC-00318,Customer,Marketing,Legal Obligation,Finance,Workday,40,Medium,False,False,False
+REC-01124,Customer,Security & Access Control,Contract,,Workday,40,Medium,False,False,False
+REC-01127,Customer,Customer Service,Contract,Finance,Internal DB,40,Medium,False,False,True
+REC-00633,Employee,Marketing,Contract,HR,Access Control System,40,Medium,False,True,False
+REC-00844,Employee,HR Management,Contract,HR,Salesforce CRM,40,Medium,False,True,False
+REC-01174,Customer,HR Management,Contract,Finance,Workday,40,Medium,False,True,False
+REC-00646,Employee,Payroll Processing,Legal Obligation,Operations,SAP HR,40,Medium,False,True,False
+REC-00659,Customer,Security & Access Control,Consent,HR,Internal DB,40,Medium,False,False,True
+REC-00832,Contractor,Marketing,Contract,Finance,Email Server,40,Medium,False,False,True
+REC-00882,Employee,Marketing,Contract,HR,Oracle ERP,40,Medium,False,True,False
+REC-00821,Customer,HR Management,Contract,IT,Email Server,40,Medium,False,True,True
+REC-00524,Customer,HR Management,Legal Obligation,Sales,Internal DB,40,Medium,False,True,False
+REC-00526,Employee,Payroll Processing,Legitimate Interest,HR,Workday,40,Medium,False,True,False
+REC-00130,Customer,Customer Service,Contract,IT,Oracle ERP,40,Medium,False,False,False
+REC-00214,Contractor,Security & Access Control,Legitimate Interest,IT,Access Control System,40,Medium,False,True,True
+REC-01876,Customer,Payroll Processing,Contract,Sales,Email Server,40,Medium,False,False,True
+REC-01877,Employee,Marketing,Contract,Sales,Salesforce CRM,40,Medium,False,False,True
+REC-00193,Employee,Payroll Processing,Legitimate Interest,Finance,Workday,40,Medium,False,True,True
+REC-00204,Employee,Analytics & Reporting,Legal Obligation,Legal,Workday,40,Medium,True,True,False
+REC-00208,Customer,Analytics & Reporting,Contract,Marketing,SAP HR,40,Medium,False,False,False
+REC-00198,Employee,Marketing,Contract,Finance,Workday,40,Medium,False,True,False
+REC-00228,Employee,Security & Access Control,Consent,Finance,Internal DB,40,Medium,False,False,True
+REC-01639,Customer,Payroll Processing,Legal Obligation,HR,Salesforce CRM,40,Medium,False,False,True
+REC-00676,Employee,Analytics & Reporting,Contract,IT,Salesforce CRM,40,Medium,False,True,True
+REC-00867,Employee,HR Management,Legitimate Interest,IT,SAP HR,40,Medium,False,False,True
+REC-00868,Employee,Customer Service,Legitimate Interest,Finance,Salesforce CRM,40,Medium,False,True,True
+REC-00847,Customer,Marketing,Consent,Marketing,Salesforce CRM,40,Medium,True,True,True
+REC-01464,Customer,Payroll Processing,Legal Obligation,Legal,SAP HR,40,Medium,False,True,False
+REC-01465,Contractor,Marketing,Contract,IT,Oracle ERP,40,Medium,False,False,False
+REC-00304,Customer,Security & Access Control,Consent,Operations,Salesforce CRM,40,Medium,False,False,True
+REC-00305,Contractor,HR Management,Legal Obligation,HR,Workday,40,Medium,False,False,True
+REC-01456,Contractor,Marketing,Legitimate Interest,Finance,Email Server,40,Medium,True,True,True
+REC-01461,Applicant,Payroll Processing,Legitimate Interest,HR,SAP HR,40,Medium,False,True,True
+REC-01438,Applicant,Payroll Processing,Consent,Legal,SAP HR,40,Medium,False,True,False
+REC-01442,Applicant,Analytics & Reporting,Contract,Marketing,Access Control System,40,Medium,False,False,True
+REC-01444,Employee,Customer Service,Contract,Finance,Internal DB,40,Medium,False,True,False
+REC-01402,Employee,Payroll Processing,Contract,Marketing,Salesforce CRM,40,Medium,False,True,False
+REC-00347,Contractor,Security & Access Control,Legitimate Interest,,Oracle ERP,40,Medium,False,False,False
+REC-01239,Employee,HR Management,Consent,IT,Access Control System,40,Medium,False,False,True
+REC-01221,Contractor,Marketing,Legitimate Interest,Marketing,Internal DB,40,Medium,False,False,True
+REC-01225,Employee,Marketing,Legal Obligation,Operations,Access Control System,40,Medium,False,True,True
+REC-01228,Employee,Analytics & Reporting,Contract,IT,SAP HR,40,Medium,False,False,False
+REC-00447,Employee,Marketing,Contract,Legal,Internal DB,40,Medium,False,False,True
+REC-01213,Employee,Analytics & Reporting,Contract,Sales,Salesforce CRM,40,Medium,False,False,False
+REC-01030,Contractor,Payroll Processing,Consent,Operations,SAP HR,40,Medium,False,False,True
+REC-00146,Customer,Customer Service,Legitimate Interest,Legal,SAP HR,40,Medium,True,True,True
+REC-00147,Applicant,Analytics & Reporting,Contract,Sales,SAP HR,40,Medium,False,False,True
+REC-00153,Customer,HR Management,Contract,Marketing,Oracle ERP,40,Medium,True,True,False
+REC-00133,Customer,Payroll Processing,Consent,HR,SAP HR,40,Medium,True,True,False
+REC-00120,Customer,HR Management,Contract,HR,Workday,40,Medium,False,True,False
+REC-01071,Customer,HR Management,Contract,Finance,Internal DB,40,Medium,False,True,False
+REC-00894,Employee,Customer Service,Contract,Finance,Access Control System,40,Medium,False,True,True
+REC-00615,Applicant,Security & Access Control,Legal Obligation,Finance,SAP HR,40,Medium,False,True,True
+REC-00616,Employee,Security & Access Control,Legal Obligation,Finance,SAP HR,40,Medium,False,False,True
+REC-00621,Applicant,Security & Access Control,Consent,HR,Salesforce CRM,40,Medium,True,True,False
+REC-00909,Employee,Analytics & Reporting,Legitimate Interest,Finance,Salesforce CRM,40,Medium,False,False,True
+REC-01879,Employee,Customer Service,Legal Obligation,IT,Oracle ERP,40,Medium,True,True,False
+REC-00095,Applicant,Analytics & Reporting,Consent,Legal,Access Control System,40,Medium,False,True,False
+REC-01898,Applicant,Marketing,Contract,Operations,Internal DB,40,Medium,False,False,False
+REC-01880,Employee,Analytics & Reporting,Legitimate Interest,HR,Internal DB,40,Medium,False,True,False
+REC-00888,Employee,Customer Service,Legal Obligation,Marketing,Oracle ERP,40,Medium,True,True,False
+REC-01177,Employee,Marketing,Legal Obligation,HR,SAP HR,40,Medium,False,False,True
+REC-00461,Employee,Customer Service,Contract,Legal,SAP HR,40,Medium,False,True,False
+REC-00466,Applicant,Security & Access Control,Legal Obligation,HR,Salesforce CRM,40,Medium,False,False,True
+REC-00484,Employee,Customer Service,Consent,Legal,Salesforce CRM,40,Medium,False,False,True
+REC-00181,Applicant,Analytics & Reporting,Contract,Marketing,Oracle ERP,40,Medium,False,False,False
+REC-01788,Customer,Payroll Processing,Legal Obligation,IT,SAP HR,40,Medium,True,True,True
+REC-01698,Customer,Payroll Processing,Legal Obligation,,Email Server,40,Medium,False,True,False
+REC-01663,Customer,Marketing,Contract,Finance,Salesforce CRM,40,Medium,False,False,False
+REC-01667,Employee,HR Management,Legitimate Interest,Operations,Access Control System,40,Medium,True,True,True
+REC-01668,Employee,Security & Access Control,Consent,Operations,Workday,40,Medium,True,True,True
+REC-00810,Customer,Customer Service,Contract,IT,Salesforce CRM,40,Medium,False,True,False
+REC-01714,Customer,Security & Access Control,Legitimate Interest,Operations,Oracle ERP,40,Medium,False,True,True
+REC-01717,Customer,Analytics & Reporting,Legitimate Interest,HR,SAP HR,40,Medium,True,True,False
+REC-00931,Applicant,Analytics & Reporting,Consent,Legal,Workday,40,Medium,False,True,False
+REC-00933,Customer,Payroll Processing,Contract,Marketing,Access Control System,40,Medium,False,True,False
+REC-01862,Customer,Marketing,Legal Obligation,HR,Email Server,40,Medium,False,True,False
+REC-01046,Employee,Marketing,Consent,Finance,Access Control System,40,Medium,False,False,True
+REC-00518,Applicant,Analytics & Reporting,Consent,HR,Access Control System,40,Medium,False,False,True
+REC-01503,Contractor,Customer Service,Contract,Finance,Workday,40,Medium,False,True,False
+REC-01505,Employee,Marketing,Contract,IT,Workday,40,Medium,False,False,True
+REC-01509,Employee,Customer Service,Consent,Sales,Internal DB,40,Medium,False,True,True
+REC-01104,Employee,Analytics & Reporting,Consent,Sales,Email Server,40,Medium,False,True,True
+REC-01106,Employee,Marketing,Contract,Sales,SAP HR,40,Medium,False,True,True
+REC-01490,Employee,Customer Service,Contract,Operations,Internal DB,40,Medium,False,False,True
+REC-01749,Employee,HR Management,Legal Obligation,Marketing,Salesforce CRM,40,Medium,False,False,True
+REC-01806,Customer,Security & Access Control,Legal Obligation,HR,Oracle ERP,40,Medium,False,True,False
+REC-00796,Contractor,HR Management,Consent,Operations,Workday,40,Medium,False,True,True
+REC-00785,Applicant,Payroll Processing,Contract,Marketing,SAP HR,40,Medium,False,False,False
+REC-01794,Contractor,Payroll Processing,Consent,HR,Salesforce CRM,40,Medium,True,True,True
+REC-01775,Employee,Security & Access Control,Legal Obligation,Sales,Workday,40,Medium,False,True,False
+REC-01777,Contractor,Security & Access Control,Contract,Finance,Workday,40,Medium,False,True,False
+REC-01743,Employee,Analytics & Reporting,Legal Obligation,IT,Oracle ERP,40,Medium,False,True,False
+REC-01769,Applicant,Payroll Processing,Legitimate Interest,Marketing,Access Control System,40,Medium,False,True,True
+REC-01261,Employee,HR Management,Legitimate Interest,Sales,Salesforce CRM,40,Medium,False,False,True
+REC-01283,Employee,HR Management,Legal Obligation,Sales,Email Server,40,Medium,False,False,False
+REC-00442,Employee,Marketing,Contract,Marketing,SAP HR,40,Medium,False,True,False
+REC-00446,Employee,HR Management,Legal Obligation,Legal,Salesforce CRM,40,Medium,False,False,False
+REC-00429,Contractor,HR Management,Legitimate Interest,Marketing,Oracle ERP,40,Medium,False,True,True
+REC-00432,Employee,Marketing,Contract,IT,Salesforce CRM,40,Medium,True,True,True
+REC-00232,Employee,Payroll Processing,Contract,Operations,SAP HR,40,Medium,False,False,True
+REC-00233,Customer,Analytics & Reporting,Legitimate Interest,Legal,Email Server,40,Medium,False,False,False
+REC-01580,Customer,Payroll Processing,Contract,Operations,Access Control System,40,Medium,False,False,False
+REC-00244,Contractor,Marketing,Consent,Legal,Workday,40,Medium,False,False,False
+REC-00253,Contractor,Analytics & Reporting,Legitimate Interest,Legal,Salesforce CRM,40,Medium,False,True,False
+REC-00254,Customer,HR Management,Consent,HR,Workday,40,Medium,True,True,True
+REC-01575,Employee,Security & Access Control,Legal Obligation,,Oracle ERP,40,Medium,False,True,False
+REC-00532,Employee,Marketing,Legal Obligation,HR,Oracle ERP,40,Medium,False,False,False
+REC-00534,Contractor,Security & Access Control,Contract,IT,Workday,40,Medium,False,True,True
+REC-01012,Employee,HR Management,Contract,HR,Oracle ERP,40,Medium,True,True,True
+REC-00575,Customer,Marketing,Consent,Finance,SAP HR,40,Medium,False,False,True
+REC-01022,Employee,Customer Service,Legitimate Interest,Operations,Salesforce CRM,40,Medium,False,True,False
+REC-00569,Employee,Customer Service,Contract,IT,Workday,40,Medium,False,False,True
+REC-00993,Customer,Payroll Processing,Legitimate Interest,HR,Oracle ERP,40,Medium,False,False,True
+REC-00555,Customer,HR Management,Legitimate Interest,Legal,Workday,40,Medium,False,True,False
+REC-00954,Employee,Customer Service,Contract,Operations,Salesforce CRM,40,Medium,False,False,True
+REC-01598,Employee,Marketing,Legitimate Interest,Operations,SAP HR,40,Medium,False,False,False
+REC-00568,Employee,Analytics & Reporting,Contract,HR,SAP HR,40,Medium,False,True,True
+REC-01378,Employee,Payroll Processing,Legal Obligation,IT,SAP HR,40,Medium,False,True,False
+REC-01534,Customer,HR Management,Contract,Sales,Oracle ERP,40,Medium,False,False,False
+REC-01546,Applicant,Customer Service,Legitimate Interest,Operations,Workday,40,Medium,False,True,False
+REC-01547,Employee,HR Management,Legal Obligation,Marketing,Access Control System,40,Medium,False,True,False
+REC-00135,Employee,Analytics & Reporting,Legitimate Interest,Marketing,Workday,40,Medium,True,True,False
+REC-00930,Customer,HR Management,Legitimate Interest,,Oracle ERP,40,Medium,False,True,True
+REC-00969,Employee,Security & Access Control,Contract,Sales,Oracle ERP,40,Medium,False,False,True
+REC-01541,Contractor,Marketing,Contract,Operations,Workday,40,Medium,False,False,False
+REC-01526,Employee,HR Management,Legitimate Interest,Sales,SAP HR,40,Medium,False,True,False
+REC-01579,Employee,Payroll Processing,Consent,Operations,Email Server,40,Medium,False,True,False
+REC-00073,Customer,Customer Service,Contract,HR,SAP HR,40,Medium,False,False,False
+REC-00078,Employee,Customer Service,Consent,Operations,Internal DB,40,Medium,False,False,False
+REC-01851,Contractor,Payroll Processing,Legitimate Interest,Sales,SAP HR,40,Medium,False,False,False
+REC-01818,Customer,Payroll Processing,Legal Obligation,Operations,SAP HR,40,Medium,False,True,True
+REC-01823,Applicant,Payroll Processing,Legal Obligation,Marketing,Oracle ERP,40,Medium,False,True,False
+REC-01251,Employee,Payroll Processing,Consent,,Internal DB,40,Medium,False,False,False
+REC-01913,Customer,Security & Access Control,Consent,Sales,Salesforce CRM,40,Medium,True,True,False
+REC-00001,Employee,Marketing,Contract,HR,Workday,40,Medium,False,False,False
+REC-00388,Employee,Security & Access Control,Contract,Finance,Oracle ERP,40,Medium,True,True,False
+REC-01345,Customer,Payroll Processing,Contract,Operations,Salesforce CRM,40,Medium,False,True,False
+REC-00034,Customer,Marketing,Legitimate Interest,Finance,Oracle ERP,40,Medium,False,False,True
+REC-00748,Contractor,Customer Service,Legal Obligation,Operations,Workday,40,Medium,False,True,False
+REC-00752,Employee,Security & Access Control,Contract,HR,Internal DB,40,Medium,False,True,False
+REC-00411,Employee,Analytics & Reporting,Legitimate Interest,Sales,Email Server,40,Medium,False,False,True
+REC-00398,Customer,Customer Service,Legitimate Interest,Marketing,Oracle ERP,40,Medium,False,True,True
+REC-01387,Contractor,HR Management,Legitimate Interest,Operations,Workday,40,Medium,False,True,True
+REC-01327,Customer,Payroll Processing,Contract,Legal,Oracle ERP,40,Medium,False,False,True
+REC-01329,Customer,Security & Access Control,Consent,HR,Workday,40,Medium,False,False,True
+REC-00384,Customer,Payroll Processing,Contract,Finance,SAP HR,40,Medium,False,True,False
+REC-00045,Customer,Analytics & Reporting,Legitimate Interest,HR,Email Server,40,Medium,False,True,False
+REC-00041,Customer,HR Management,Legitimate Interest,HR,Oracle ERP,40,Medium,False,True,True
+REC-00040,Employee,Marketing,Legal Obligation,Sales,SAP HR,40,Medium,False,True,True
+REC-00062,Employee,Payroll Processing,Contract,IT,Oracle ERP,40,Medium,False,True,True
+REC-00057,Customer,Customer Service,Contract,Legal,Workday,40,Medium,False,True,False
+REC-01967,Employee,Analytics & Reporting,Contract,Legal,Email Server,40,Medium,False,False,True
+REC-00013,Contractor,Analytics & Reporting,Consent,Operations,Salesforce CRM,40,Medium,False,True,True
+REC-00011,Contractor,Analytics & Reporting,Contract,Legal,Oracle ERP,40,Medium,False,True,False
+REC-01997,Customer,HR Management,Contract,Marketing,Access Control System,35,Medium,False,False,False
+REC-00002,Customer,Customer Service,Contract,Sales,Access Control System,35,Medium,False,True,False
+REC-01909,Applicant,HR Management,Legitimate Interest,Legal,Internal DB,35,Medium,False,True,False
+REC-01923,Contractor,Customer Service,Legitimate Interest,Marketing,Workday,35,Medium,False,True,False
+REC-00732,Employee,Security & Access Control,Contract,Marketing,Oracle ERP,35,Medium,True,True,True
+REC-01933,Customer,Marketing,Contract,Marketing,SAP HR,35,Medium,False,True,True
+REC-00714,Employee,Marketing,Contract,Legal,Access Control System,35,Medium,False,True,False
+REC-00816,Employee,Marketing,Contract,IT,SAP HR,35,Medium,False,True,False
+REC-00794,Employee,Customer Service,Consent,Finance,Access Control System,35,Medium,False,True,False
+REC-00795,Employee,Customer Service,Contract,Operations,Salesforce CRM,35,Medium,False,True,False
+REC-00803,Customer,Analytics & Reporting,Legitimate Interest,Finance,Salesforce CRM,35,Medium,False,True,False
+REC-00783,Employee,Payroll Processing,Contract,IT,Internal DB,35,Medium,False,True,False
+REC-00167,Employee,Payroll Processing,Contract,Sales,Workday,35,Medium,False,True,True
+REC-00169,Customer,Security & Access Control,Contract,HR,Access Control System,35,Medium,False,False,True
+REC-01661,Customer,Payroll Processing,Legitimate Interest,Operations,Internal DB,35,Medium,True,True,True
+REC-01713,Customer,HR Management,Legal Obligation,Sales,Salesforce CRM,35,Medium,False,True,True
+REC-00872,Customer,Customer Service,Legitimate Interest,Marketing,Workday,35,Medium,False,True,True
+REC-00859,Contractor,Payroll Processing,Legal Obligation,Sales,Oracle ERP,35,Medium,False,True,False
+REC-00863,Customer,Payroll Processing,Consent,Marketing,Internal DB,35,Medium,False,True,False
+REC-00196,Customer,Payroll Processing,Legal Obligation,HR,Workday,35,Medium,False,True,False
+REC-00180,Employee,Marketing,Legal Obligation,,Internal DB,35,Medium,True,True,False
+REC-00630,Applicant,Customer Service,Consent,HR,Salesforce CRM,35,Medium,False,False,True
+REC-00634,Applicant,Payroll Processing,Legitimate Interest,HR,Oracle ERP,35,Medium,False,True,True
+REC-00830,Contractor,Analytics & Reporting,Contract,HR,Email Server,35,Medium,False,True,True
+REC-00870,Employee,Customer Service,Legitimate Interest,Finance,Oracle ERP,35,Medium,False,True,True
+REC-01748,Contractor,Analytics & Reporting,Contract,Operations,Workday,35,Medium,False,True,False
+REC-01782,Employee,Analytics & Reporting,Contract,Operations,Access Control System,35,Medium,False,False,True
+REC-01287,Applicant,HR Management,Legitimate Interest,Marketing,Workday,35,Medium,False,True,True
+REC-01768,Employee,Marketing,Contract,HR,Oracle ERP,35,Medium,False,True,True
+REC-01772,Employee,Security & Access Control,Contract,IT,Access Control System,35,Medium,False,True,True
+REC-01762,Contractor,HR Management,Legitimate Interest,Legal,Internal DB,35,Medium,False,False,False
+REC-01379,Customer,Marketing,Contract,Operations,Salesforce CRM,35,Medium,False,True,False
+REC-01380,Customer,Marketing,Legal Obligation,Marketing,Internal DB,35,Medium,False,True,False
+REC-01763,Employee,Customer Service,Legitimate Interest,Operations,Access Control System,35,Medium,False,False,False
+REC-01300,Employee,Payroll Processing,Contract,HR,Internal DB,35,Medium,False,True,False
+REC-01362,Customer,HR Management,Legal Obligation,Operations,Workday,35,Medium,False,True,True
+REC-00189,Contractor,Payroll Processing,Consent,Legal,Email Server,35,Medium,False,True,False
+REC-00855,Customer,Analytics & Reporting,Legitimate Interest,Legal,SAP HR,35,Medium,False,True,False
+REC-00858,Customer,Analytics & Reporting,Legal Obligation,HR,Email Server,35,Medium,False,True,False
+REC-00677,Customer,Customer Service,Contract,Marketing,Salesforce CRM,35,Medium,False,False,True
+REC-00841,Employee,Payroll Processing,Contract,Sales,Oracle ERP,35,Medium,False,True,False
+REC-00637,Employee,Security & Access Control,Contract,Marketing,Internal DB,35,Medium,False,True,True
+REC-00217,Customer,Customer Service,Legal Obligation,Finance,Internal DB,35,Medium,False,False,True
+REC-00226,Employee,Marketing,Legal Obligation,Sales,Internal DB,35,Medium,False,True,True
+REC-01637,Employee,Analytics & Reporting,Legitimate Interest,Operations,SAP HR,35,Medium,False,True,False
+REC-00200,Customer,Analytics & Reporting,Contract,Marketing,Email Server,35,Medium,False,False,True
+REC-00201,Customer,Marketing,Legal Obligation,Operations,Workday,35,Medium,False,False,False
+REC-01626,Customer,Security & Access Control,Contract,Legal,Workday,35,Medium,False,False,False
+REC-00893,Customer,Analytics & Reporting,Consent,Operations,Email Server,35,Medium,False,True,False
+REC-01894,Employee,Security & Access Control,Contract,Marketing,Workday,35,Medium,False,True,True
+REC-01873,Contractor,Payroll Processing,Contract,Operations,Salesforce CRM,35,Medium,False,True,True
+REC-01878,Employee,Customer Service,Contract,Operations,Email Server,35,Medium,False,True,False
+REC-01651,Applicant,Payroll Processing,Consent,Marketing,Oracle ERP,35,Medium,False,True,False
+REC-00605,Customer,Customer Service,Contract,Marketing,Workday,35,Medium,False,True,False
+REC-00966,Customer,Marketing,Consent,Legal,Email Server,35,Medium,False,True,False
+REC-00635,Applicant,Security & Access Control,Legitimate Interest,Finance,Internal DB,35,Medium,False,True,True
+REC-00619,Customer,Security & Access Control,Legal Obligation,Sales,Salesforce CRM,35,Medium,False,True,True
+REC-01222,Customer,HR Management,Contract,Operations,SAP HR,35,Medium,False,True,False
+REC-01227,Contractor,Security & Access Control,Contract,Operations,Internal DB,35,Medium,False,True,False
+REC-01229,Customer,Customer Service,Consent,Finance,Oracle ERP,35,Medium,False,True,False
+REC-01206,Employee,Marketing,Consent,Legal,Internal DB,35,Medium,False,True,True
+REC-01208,Employee,Security & Access Control,Consent,Operations,Email Server,35,Medium,False,True,False
+REC-01209,Customer,Marketing,Legitimate Interest,Sales,SAP HR,35,Medium,False,True,False
+REC-01738,Applicant,Security & Access Control,Legitimate Interest,HR,Email Server,35,Medium,False,False,True
+REC-00345,Employee,Analytics & Reporting,Consent,Sales,Access Control System,35,Medium,False,True,True
+REC-00346,Employee,Marketing,Contract,Operations,Internal DB,35,Medium,False,True,True
+REC-00331,Customer,Analytics & Reporting,Contract,Legal,Internal DB,35,Medium,False,True,False
+REC-00334,Customer,HR Management,Contract,HR,Workday,35,Medium,False,True,False
+REC-01405,Employee,HR Management,Consent,Marketing,Workday,35,Medium,False,True,False
+REC-01413,Employee,Analytics & Reporting,Legitimate Interest,Finance,Email Server,35,Medium,True,True,True
+REC-00160,Customer,Customer Service,Consent,Sales,Oracle ERP,35,Medium,False,True,False
+REC-00162,Customer,Marketing,Legitimate Interest,Operations,Access Control System,35,Medium,False,True,True
+REC-01735,Employee,Payroll Processing,Legal Obligation,Sales,SAP HR,35,Medium,False,False,True
+REC-01737,Customer,HR Management,Legitimate Interest,Marketing,Email Server,35,Medium,True,True,True
+REC-01264,Employee,Marketing,Contract,Sales,Workday,35,Medium,False,True,False
+REC-00430,Contractor,Marketing,Contract,Finance,Workday,35,Medium,False,True,True
+REC-00435,Contractor,Analytics & Reporting,Consent,Legal,SAP HR,35,Medium,False,True,True
+REC-00423,Applicant,Security & Access Control,Legitimate Interest,Sales,Salesforce CRM,35,Medium,False,True,False
+REC-01816,Customer,Payroll Processing,Contract,Legal,Access Control System,35,Medium,False,True,True
+REC-00309,Employee,Customer Service,Consent,IT,SAP HR,35,Medium,False,True,False
+REC-01119,Customer,Analytics & Reporting,Legitimate Interest,Operations,Access Control System,35,Medium,False,True,True
+REC-01448,Customer,Analytics & Reporting,Legal Obligation,HR,Access Control System,35,Medium,False,True,False
+REC-01459,Customer,Marketing,Contract,HR,Access Control System,35,Medium,False,True,True
+REC-01430,Applicant,Analytics & Reporting,Legal Obligation,Operations,Salesforce CRM,35,Medium,False,False,True
+REC-01432,Employee,Marketing,Legitimate Interest,Marketing,Access Control System,35,Medium,True,True,True
+REC-01186,Applicant,Analytics & Reporting,Legitimate Interest,Legal,Salesforce CRM,35,Medium,False,True,True
+REC-01167,Contractor,HR Management,Legitimate Interest,Legal,Internal DB,35,Medium,False,True,True
+REC-01238,Employee,Marketing,Contract,Operations,Workday,35,Medium,False,True,True
+REC-01401,Applicant,Payroll Processing,Contract,Operations,Salesforce CRM,35,Medium,False,False,True
+REC-01196,Employee,Analytics & Reporting,Contract,Legal,Email Server,35,Medium,False,True,True
+REC-01255,Customer,Analytics & Reporting,Contract,Finance,Salesforce CRM,35,Medium,True,True,False
+REC-00439,Applicant,HR Management,Legitimate Interest,Legal,Access Control System,35,Medium,False,True,False
+REC-00462,Customer,Customer Service,Consent,IT,Oracle ERP,35,Medium,False,True,False
+REC-00937,Customer,Analytics & Reporting,Consent,HR,Workday,35,Medium,False,False,True
+REC-00938,Customer,Marketing,Legal Obligation,IT,Oracle ERP,35,Medium,False,True,False
+REC-00943,Employee,Security & Access Control,Consent,Finance,Email Server,35,Medium,False,True,True
+REC-00916,Customer,Security & Access Control,Contract,Sales,Internal DB,35,Medium,False,True,False
+REC-00645,Employee,Security & Access Control,Legitimate Interest,Sales,Access Control System,35,Medium,False,True,False
+REC-00903,Employee,Marketing,Consent,Finance,Access Control System,35,Medium,False,False,True
+REC-01581,Contractor,Payroll Processing,Consent,IT,Access Control System,35,Medium,False,True,True
+REC-01584,Customer,Payroll Processing,Consent,Sales,Email Server,35,Medium,False,True,True
+REC-01585,Employee,Marketing,Contract,HR,Oracle ERP,35,Medium,False,True,False
+REC-01587,Customer,Payroll Processing,Contract,Legal,SAP HR,35,Medium,False,True,True
+REC-01588,Employee,HR Management,Contract,Finance,Oracle ERP,35,Medium,False,True,True
+REC-00227,Customer,Marketing,Legitimate Interest,Marketing,Workday,35,Medium,False,True,False
+REC-01601,Contractor,Customer Service,Legitimate Interest,Legal,Internal DB,35,Medium,False,False,True
+REC-01602,Employee,Customer Service,Legitimate Interest,Sales,Access Control System,35,Medium,False,True,False
+REC-01608,Employee,Marketing,Legitimate Interest,Legal,Access Control System,35,Medium,False,True,False
+REC-01600,Employee,HR Management,Contract,Finance,Access Control System,35,Medium,False,False,True
+REC-00961,Employee,HR Management,Contract,Legal,Internal DB,35,Medium,False,True,False
+REC-01474,Contractor,Marketing,Legal Obligation,Operations,Access Control System,35,Medium,False,True,True
+REC-01469,Contractor,HR Management,Contract,Finance,Salesforce CRM,35,Medium,False,False,True
+REC-01147,Customer,Customer Service,Consent,Sales,Workday,35,Medium,False,True,True
+REC-01128,Customer,Analytics & Reporting,Consent,Legal,SAP HR,35,Medium,False,True,False
+REC-00323,Contractor,Customer Service,Contract,Operations,Salesforce CRM,35,Medium,False,True,True
+REC-00307,Applicant,Marketing,Contract,Operations,SAP HR,35,Medium,False,True,True
+REC-01828,Contractor,Customer Service,Legitimate Interest,Operations,Email Server,35,Medium,True,True,True
+REC-00102,Employee,Payroll Processing,Contract,Operations,Internal DB,35,Medium,False,True,False
+REC-00103,Contractor,Customer Service,Contract,Marketing,Workday,35,Medium,False,False,True
+REC-00508,Employee,Payroll Processing,Legal Obligation,Marketing,Salesforce CRM,35,Medium,False,False,False
+REC-00513,Customer,Analytics & Reporting,Consent,IT,Salesforce CRM,35,Medium,False,True,True
+REC-00236,Customer,Analytics & Reporting,Consent,Finance,Oracle ERP,35,Medium,False,True,False
+REC-00240,Contractor,Marketing,Consent,Sales,SAP HR,35,Medium,False,True,False
+REC-00597,Employee,Marketing,Contract,HR,Email Server,35,Medium,False,True,False
+REC-00599,Employee,Customer Service,Contract,Legal,SAP HR,35,Medium,False,True,False
+REC-00963,Applicant,Payroll Processing,Legal Obligation,Operations,Salesforce CRM,35,Medium,True,True,False
+REC-00584,Employee,Payroll Processing,Legal Obligation,HR,SAP HR,35,Medium,False,True,False
+REC-01518,Applicant,HR Management,Consent,HR,Oracle ERP,35,Medium,False,True,False
+REC-01520,Customer,Payroll Processing,Legal Obligation,HR,Email Server,35,Medium,False,True,False
+REC-01578,Employee,Analytics & Reporting,Contract,HR,SAP HR,35,Medium,False,True,False
+REC-00242,Employee,Payroll Processing,Contract,Sales,Salesforce CRM,35,Medium,False,True,False
+REC-00080,Employee,Security & Access Control,Legitimate Interest,Finance,Oracle ERP,35,Medium,False,True,True
+REC-01852,Contractor,Marketing,Contract,Operations,Access Control System,35,Medium,False,True,True
+REC-01839,Contractor,Customer Service,Consent,Marketing,Email Server,35,Medium,True,True,True
+REC-00989,Customer,Security & Access Control,Consent,HR,Access Control System,35,Medium,False,False,True
+REC-00973,Applicant,Security & Access Control,Consent,Marketing,Workday,35,Medium,False,True,False
+REC-00976,Employee,Security & Access Control,Contract,Finance,Oracle ERP,35,Medium,False,True,False
+REC-00980,Contractor,Marketing,Contract,Finance,Oracle ERP,35,Medium,False,False,False
+REC-00082,Employee,HR Management,Contract,Legal,Workday,35,Medium,False,True,False
+REC-00086,Customer,Customer Service,Legitimate Interest,IT,Access Control System,35,Medium,False,True,True
+REC-01506,Applicant,Marketing,Legitimate Interest,Sales,Access Control System,35,Medium,True,True,False
+REC-00159,Customer,Analytics & Reporting,Contract,Operations,Salesforce CRM,35,Medium,False,True,False
+REC-00143,Customer,Customer Service,Contract,HR,Salesforce CRM,35,Medium,False,False,False
+REC-00144,Contractor,Security & Access Control,Contract,Finance,Email Server,35,Medium,False,True,False
+REC-00148,Contractor,Payroll Processing,Contract,IT,SAP HR,35,Medium,False,True,False
+REC-00520,Employee,Marketing,Contract,Finance,SAP HR,35,Medium,False,True,True
+REC-01055,Customer,Security & Access Control,Contract,Legal,Email Server,35,Medium,False,True,True
+REC-01107,Contractor,Security & Access Control,Legitimate Interest,HR,Oracle ERP,35,Medium,False,True,True
+REC-01108,Customer,Marketing,Contract,Legal,Salesforce CRM,35,Medium,True,True,False
+REC-00125,Contractor,Payroll Processing,Contract,Finance,Email Server,35,Medium,False,True,True
+REC-00537,Employee,Customer Service,Contract,Marketing,Internal DB,35,Medium,False,True,True
+REC-00529,Customer,Marketing,Legitimate Interest,Sales,Workday,35,Medium,False,True,False
+REC-01059,Applicant,Payroll Processing,Consent,Legal,Workday,35,Medium,True,True,True
+REC-01076,Customer,Marketing,Consent,IT,Salesforce CRM,35,Medium,False,True,False
+REC-00544,Customer,Marketing,Contract,Sales,SAP HR,35,Medium,False,False,False
+REC-01831,Customer,Marketing,Contract,HR,Oracle ERP,35,Medium,False,True,False
+REC-01832,Customer,Customer Service,Legitimate Interest,Finance,SAP HR,35,Medium,False,True,False
+REC-01835,Employee,HR Management,Consent,Sales,Salesforce CRM,35,Medium,False,True,False
+REC-00123,Customer,Customer Service,Contract,Legal,SAP HR,35,Medium,False,False,True
+REC-01552,Employee,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,35,Medium,False,True,False
+REC-01537,Employee,Payroll Processing,Legitimate Interest,Finance,Email Server,35,Medium,False,False,True
+REC-01538,Customer,Analytics & Reporting,Consent,HR,Oracle ERP,35,Medium,False,True,False
+REC-01544,Employee,Analytics & Reporting,Legal Obligation,HR,Access Control System,35,Medium,False,True,False
+REC-01528,Customer,Customer Service,Consent,HR,Salesforce CRM,35,Medium,False,True,True
+REC-00987,Customer,Security & Access Control,Legal Obligation,Operations,Oracle ERP,35,Medium,False,True,False
+REC-01718,Customer,Customer Service,Contract,IT,Salesforce CRM,35,Medium,False,True,False
+REC-01719,Customer,Payroll Processing,Contract,Operations,Oracle ERP,35,Medium,False,False,True
+REC-01728,Applicant,HR Management,Legitimate Interest,Marketing,Salesforce CRM,35,Medium,False,True,True
+REC-01550,Customer,Security & Access Control,Legitimate Interest,Finance,Access Control System,35,Medium,False,True,False
+REC-01024,Contractor,Customer Service,Legal Obligation,Finance,Oracle ERP,35,Medium,False,False,False
+REC-00535,Customer,HR Management,Legal Obligation,HR,Email Server,35,Medium,False,False,False
+REC-01039,Employee,Analytics & Reporting,Legitimate Interest,HR,SAP HR,35,Medium,False,True,False
+REC-01040,Customer,Marketing,Contract,Finance,Access Control System,35,Medium,False,True,True
+REC-01020,Contractor,Customer Service,Legitimate Interest,IT,Oracle ERP,35,Medium,False,True,True
+REC-01992,Customer,Security & Access Control,Contract,Sales,Access Control System,35,Medium,False,False,False
+REC-01993,Customer,Payroll Processing,Consent,Sales,Oracle ERP,35,Medium,False,True,False
+REC-01955,Customer,Analytics & Reporting,Contract,IT,Access Control System,35,Medium,False,True,True
+REC-00725,Customer,Security & Access Control,Contract,Sales,Email Server,35,Medium,False,True,False
+REC-00766,Contractor,Security & Access Control,Legal Obligation,Legal,Internal DB,35,Medium,True,True,True
+REC-01672,Employee,Payroll Processing,Legitimate Interest,Finance,SAP HR,35,Medium,False,True,False
+REC-00687,Employee,Customer Service,Legal Obligation,Finance,Workday,35,Medium,False,True,True
+REC-00692,Customer,Payroll Processing,Contract,Operations,Oracle ERP,35,Medium,False,False,False
+REC-00771,Customer,Analytics & Reporting,Contract,Sales,Internal DB,35,Medium,False,True,False
+REC-00755,Contractor,Customer Service,Contract,Legal,Internal DB,35,Medium,False,True,False
+REC-00780,Employee,Marketing,Legitimate Interest,Legal,Email Server,35,Medium,False,True,False
+REC-00781,Employee,Security & Access Control,Legitimate Interest,Finance,Email Server,35,Medium,False,True,True
+REC-00710,Employee,Security & Access Control,Consent,Marketing,Oracle ERP,35,Medium,False,True,False
+REC-00700,Employee,Analytics & Reporting,Contract,Operations,SAP HR,35,Medium,False,True,True
+REC-00385,Employee,HR Management,Contract,IT,Email Server,35,Medium,False,True,False
+REC-00378,Employee,Marketing,Contract,Finance,SAP HR,35,Medium,False,True,True
+REC-00383,Customer,Payroll Processing,Legitimate Interest,Operations,Access Control System,35,Medium,False,True,False
+REC-00358,Employee,Analytics & Reporting,Contract,Sales,Oracle ERP,35,Medium,False,True,True
+REC-00410,Employee,Payroll Processing,Legal Obligation,IT,Oracle ERP,35,Medium,False,True,True
+REC-00403,Employee,Customer Service,Contract,Operations,Oracle ERP,35,Medium,False,True,True
+REC-01355,Customer,Marketing,Contract,Operations,Email Server,35,Medium,False,True,False
+REC-01339,Employee,HR Management,Consent,,SAP HR,35,Medium,False,True,False
+REC-01341,Contractor,Payroll Processing,Legitimate Interest,Finance,Workday,35,Medium,False,True,False
+REC-01344,Contractor,Security & Access Control,Legitimate Interest,Marketing,Oracle ERP,35,Medium,False,True,True
+REC-01326,Contractor,Analytics & Reporting,Consent,Sales,Email Server,35,Medium,False,False,True
+REC-00031,Contractor,Analytics & Reporting,Contract,Finance,Email Server,35,Medium,False,True,True
+REC-00035,Employee,Analytics & Reporting,Legal Obligation,HR,Email Server,35,Medium,False,False,True
+REC-01982,Employee,Customer Service,Consent,Marketing,Oracle ERP,35,Medium,False,True,True
+REC-01940,Employee,Customer Service,Contract,Legal,Oracle ERP,35,Medium,False,True,False
+REC-01930,Customer,Security & Access Control,Legal Obligation,Operations,Internal DB,35,Medium,False,False,False
+REC-01966,Employee,Analytics & Reporting,Contract,HR,Access Control System,35,Medium,False,True,False
+REC-00727,Customer,Customer Service,Contract,Marketing,Access Control System,30,Medium,False,True,True
+REC-01985,Customer,Payroll Processing,Legitimate Interest,HR,Internal DB,30,Medium,False,True,True
+REC-01970,Customer,Payroll Processing,Contract,Legal,Salesforce CRM,30,Medium,False,True,False
+REC-01965,Customer,HR Management,Consent,Legal,Oracle ERP,30,Medium,False,True,True
+REC-01961,Employee,Payroll Processing,Consent,HR,Salesforce CRM,30,Medium,False,True,True
+REC-00018,Customer,Customer Service,Contract,Marketing,Access Control System,30,Medium,False,True,True
+REC-01367,Customer,Customer Service,Consent,Operations,Access Control System,30,Medium,False,True,False
+REC-01349,Contractor,HR Management,Contract,IT,Salesforce CRM,30,Medium,False,True,False
+REC-01350,Customer,HR Management,Contract,Finance,Access Control System,30,Medium,False,True,True
+REC-01353,Employee,Marketing,Contract,Sales,Access Control System,30,Medium,False,True,True
+REC-01354,Employee,Payroll Processing,Legitimate Interest,Marketing,Salesforce CRM,30,Medium,False,True,True
+REC-01334,Applicant,HR Management,Contract,Marketing,Internal DB,30,Medium,False,True,False
+REC-01320,Customer,Marketing,Legal Obligation,HR,SAP HR,30,Medium,False,True,True
+REC-00399,Employee,Security & Access Control,Consent,HR,SAP HR,30,Medium,False,True,True
+REC-01312,Employee,Analytics & Reporting,Contract,HR,SAP HR,30,Medium,False,True,True
+REC-00786,Employee,HR Management,Contract,Sales,Oracle ERP,30,Medium,False,True,False
+REC-00791,Applicant,Customer Service,Contract,Legal,Access Control System,30,Medium,False,True,False
+REC-00775,Applicant,Analytics & Reporting,Legitimate Interest,IT,SAP HR,30,Medium,False,True,True
+REC-00703,Employee,Payroll Processing,Legal Obligation,Marketing,Access Control System,30,Medium,False,True,True
+REC-00708,Contractor,Analytics & Reporting,Contract,IT,Workday,30,Medium,False,True,False
+REC-00684,Employee,Security & Access Control,Contract,Finance,Internal DB,30,Medium,False,True,False
+REC-00695,Customer,Payroll Processing,Contract,Finance,Email Server,30,Medium,False,True,False
+REC-00767,Employee,Security & Access Control,Contract,Finance,Oracle ERP,30,Medium,False,True,True
+REC-01682,Employee,Marketing,Legal Obligation,Marketing,Internal DB,30,Medium,False,True,True
+REC-01686,Customer,Payroll Processing,Legal Obligation,IT,Email Server,30,Medium,False,True,True
+REC-01688,Employee,HR Management,Contract,Marketing,Salesforce CRM,30,Medium,False,True,True
+REC-01689,Customer,Analytics & Reporting,Legitimate Interest,Sales,Workday,30,Medium,False,True,False
+REC-01680,Customer,Marketing,Legal Obligation,Operations,Workday,30,Medium,False,True,True
+REC-01957,Employee,Analytics & Reporting,Legitimate Interest,Legal,Internal DB,30,Medium,False,True,False
+REC-01995,Customer,Analytics & Reporting,Legal Obligation,Finance,SAP HR,30,Medium,False,True,False
+REC-00017,Employee,Analytics & Reporting,Legitimate Interest,Legal,SAP HR,30,Medium,False,True,False
+REC-01945,Customer,Security & Access Control,Legal Obligation,Sales,Email Server,30,Medium,False,True,True
+REC-01952,Employee,Security & Access Control,Consent,IT,Oracle ERP,30,Medium,False,False,False
+REC-01849,Employee,Analytics & Reporting,Contract,Marketing,Workday,30,Medium,False,True,True
+REC-01850,Customer,Customer Service,Legitimate Interest,Finance,Oracle ERP,30,Medium,False,True,True
+REC-01038,Customer,Analytics & Reporting,Legitimate Interest,Sales,Internal DB,30,Medium,False,True,True
+REC-01016,Customer,Payroll Processing,Consent,Finance,Workday,30,Medium,False,True,False
+REC-01023,Customer,Payroll Processing,Consent,Finance,Internal DB,30,Medium,False,True,False
+REC-01006,Applicant,Payroll Processing,Legitimate Interest,Marketing,Email Server,30,Medium,False,True,False
+REC-00574,Contractor,HR Management,Contract,Legal,Access Control System,30,Medium,False,True,True
+REC-00999,Employee,Security & Access Control,Contract,Operations,Internal DB,30,Medium,False,True,False
+REC-00134,Customer,Marketing,Contract,Operations,Access Control System,30,Medium,False,False,False
+REC-00136,Customer,HR Management,Contract,HR,Access Control System,30,Medium,False,True,False
+REC-00137,Customer,Payroll Processing,Contract,IT,Internal DB,30,Medium,False,True,False
+REC-00139,Customer,Analytics & Reporting,Legal Obligation,Marketing,Internal DB,30,Medium,False,True,False
+REC-01721,Employee,Payroll Processing,Contract,Operations,Internal DB,30,Medium,False,True,True
+REC-01724,Employee,Customer Service,Contract,Sales,Salesforce CRM,30,Medium,False,True,True
+REC-01548,Customer,Payroll Processing,Contract,Sales,Email Server,30,Medium,False,True,True
+REC-01555,Employee,Customer Service,Legitimate Interest,Finance,SAP HR,30,Medium,False,True,True
+REC-01545,Employee,Security & Access Control,Consent,Finance,Oracle ERP,30,Medium,False,True,False
+REC-00545,Customer,Payroll Processing,Legal Obligation,IT,Access Control System,30,Medium,False,True,True
+REC-00549,Contractor,Customer Service,Legal Obligation,IT,Access Control System,30,Medium,False,True,False
+REC-00126,Employee,Marketing,Contract,Marketing,Oracle ERP,30,Medium,False,True,False
+REC-00107,Contractor,Security & Access Control,Consent,Marketing,SAP HR,30,Medium,False,True,False
+REC-00536,Contractor,Payroll Processing,Legitimate Interest,Finance,Workday,30,Medium,False,True,False
+REC-00525,Customer,Marketing,Consent,Operations,Oracle ERP,30,Medium,False,True,True
+REC-00521,Employee,HR Management,Legal Obligation,Finance,Workday,30,Medium,False,True,False
+REC-01048,Employee,HR Management,Contract,HR,Access Control System,30,Medium,False,True,True
+REC-01102,Customer,Payroll Processing,Legitimate Interest,HR,Internal DB,30,Medium,False,True,False
+REC-01078,Applicant,HR Management,Legal Obligation,Marketing,Access Control System,30,Medium,False,True,False
+REC-00262,Employee,Marketing,Contract,Marketing,Internal DB,30,Medium,False,True,False
+REC-00156,Employee,HR Management,Legitimate Interest,HR,Access Control System,30,Medium,False,True,True
+REC-01732,Employee,HR Management,Legal Obligation,Legal,Internal DB,30,Medium,False,True,False
+REC-00974,Customer,Marketing,Legitimate Interest,Finance,Access Control System,30,Medium,False,True,False
+REC-00087,Employee,Security & Access Control,Contract,IT,Oracle ERP,30,Medium,False,True,True
+REC-00091,Employee,Analytics & Reporting,Contract,IT,Workday,30,Medium,False,True,True
+REC-00092,Applicant,Marketing,Legal Obligation,Operations,Workday,30,Medium,False,True,True
+REC-00074,Employee,Security & Access Control,Contract,HR,Workday,30,Medium,False,True,True
+REC-01856,Employee,HR Management,Consent,Operations,SAP HR,30,Medium,False,True,False
+REC-00070,Customer,Marketing,Contract,HR,Oracle ERP,30,Medium,False,True,True
+REC-01531,Employee,HR Management,Legitimate Interest,HR,Internal DB,30,Medium,False,True,True
+REC-01517,Customer,Security & Access Control,Legitimate Interest,HR,Access Control System,30,Medium,False,True,False
+REC-00257,Employee,Analytics & Reporting,Contract,Finance,Salesforce CRM,30,Medium,False,True,False
+REC-00231,Employee,HR Management,Contract,Operations,Access Control System,30,Medium,False,True,True
+REC-01558,Contractor,Marketing,Contract,Marketing,Workday,30,Medium,False,False,True
+REC-01560,Employee,Customer Service,Contract,Marketing,Workday,30,Medium,False,True,False
+REC-00507,Customer,Marketing,Legitimate Interest,Sales,Workday,30,Medium,False,False,True
+REC-00512,Employee,Marketing,Legitimate Interest,Legal,Internal DB,30,Medium,False,True,False
+REC-00495,Customer,Analytics & Reporting,Contract,HR,Workday,30,Medium,False,True,True
+REC-00499,Employee,Marketing,Contract,Sales,Internal DB,30,Medium,False,True,False
+REC-00500,Contractor,Analytics & Reporting,Contract,HR,Email Server,30,Medium,False,True,False
+REC-00503,Customer,Customer Service,Contract,Sales,Salesforce CRM,30,Medium,False,True,True
+REC-00118,Employee,Security & Access Control,Legitimate Interest,Finance,SAP HR,30,Medium,False,True,False
+REC-00119,Employee,Customer Service,Contract,Marketing,Salesforce CRM,30,Medium,False,True,True
+REC-01827,Customer,Security & Access Control,Legitimate Interest,IT,Workday,30,Medium,False,True,True
+REC-01829,Employee,Analytics & Reporting,Contract,HR,Email Server,30,Medium,False,True,False
+REC-00106,Applicant,Security & Access Control,Contract,Finance,Email Server,30,Medium,False,True,True
+REC-01136,Employee,Analytics & Reporting,Consent,Sales,Salesforce CRM,30,Medium,False,True,False
+REC-01131,Applicant,Marketing,Contract,Marketing,Email Server,30,Medium,False,True,True
+REC-00300,Employee,Customer Service,Legal Obligation,HR,Access Control System,30,Medium,False,True,True
+REC-00303,Employee,Payroll Processing,Legal Obligation,Sales,Oracle ERP,30,Medium,False,False,True
+REC-00298,Employee,HR Management,Contract,IT,Internal DB,30,Medium,False,True,True
+REC-01466,Contractor,Analytics & Reporting,Consent,Sales,Salesforce CRM,30,Medium,False,True,False
+REC-00280,Applicant,Security & Access Control,Legitimate Interest,Legal,Email Server,30,Medium,False,False,False
+REC-00281,Customer,Analytics & Reporting,Contract,Legal,Salesforce CRM,30,Medium,False,False,True
+REC-01069,Employee,Marketing,Legal Obligation,Sales,Internal DB,30,Medium,False,True,False
+REC-01070,Employee,Payroll Processing,Contract,Legal,Workday,30,Medium,False,True,True
+REC-00948,Customer,Marketing,Consent,Sales,Internal DB,30,Medium,False,True,True
+REC-00952,Employee,Marketing,Contract,Marketing,Internal DB,30,Medium,False,True,False
+REC-00953,Contractor,HR Management,Legitimate Interest,Finance,Internal DB,30,Medium,False,True,False
+REC-00959,Employee,HR Management,Consent,Legal,Email Server,30,Medium,False,True,False
+REC-00981,Employee,Customer Service,Contract,Finance,Workday,30,Medium,False,True,False
+REC-01567,Contractor,HR Management,Legal Obligation,Marketing,Email Server,30,Medium,False,True,True
+REC-01614,Customer,Marketing,Legitimate Interest,Legal,Email Server,30,Medium,False,True,True
+REC-01605,Employee,Customer Service,Contract,Sales,Email Server,30,Medium,False,True,False
+REC-01607,Employee,Marketing,Legal Obligation,Marketing,Oracle ERP,30,Medium,False,True,False
+REC-01610,Customer,Marketing,Contract,Operations,Internal DB,30,Medium,False,True,True
+REC-01593,Contractor,Payroll Processing,Consent,Finance,SAP HR,30,Medium,False,False,True
+REC-01583,Employee,Security & Access Control,Legitimate Interest,Sales,Internal DB,30,Medium,False,True,False
+REC-01868,Employee,Analytics & Reporting,Contract,Marketing,Workday,30,Medium,False,True,True
+REC-00947,Customer,Security & Access Control,Consent,Finance,Internal DB,30,Medium,False,True,True
+REC-00911,Employee,Security & Access Control,Consent,Sales,Workday,30,Medium,False,True,True
+REC-01199,Customer,HR Management,Contract,HR,Email Server,30,Medium,False,False,True
+REC-01204,Contractor,Customer Service,Legitimate Interest,Marketing,Access Control System,30,Medium,False,True,False
+REC-00474,Contractor,Security & Access Control,Legal Obligation,Legal,SAP HR,30,Medium,False,True,True
+REC-00458,Contractor,Payroll Processing,Contract,HR,Workday,30,Medium,False,True,False
+REC-00473,Customer,Security & Access Control,Consent,HR,Oracle ERP,30,Medium,False,True,True
+REC-01176,Applicant,Marketing,Contract,Marketing,Internal DB,30,Medium,False,True,False
+REC-01189,Contractor,Payroll Processing,Contract,IT,Oracle ERP,30,Medium,False,True,True
+REC-01166,Employee,Analytics & Reporting,Legitimate Interest,Operations,Access Control System,30,Medium,False,True,True
+REC-01452,Applicant,Marketing,Legitimate Interest,Legal,Oracle ERP,30,Medium,False,True,True
+REC-01455,Contractor,Customer Service,Legitimate Interest,HR,Email Server,30,Medium,False,True,False
+REC-01439,Customer,Marketing,Contract,Sales,Oracle ERP,30,Medium,False,True,True
+REC-01416,Applicant,Payroll Processing,Contract,IT,Email Server,30,Medium,False,True,False
+REC-01112,Customer,Marketing,Legitimate Interest,Sales,Access Control System,30,Medium,False,True,False
+REC-01117,Applicant,Marketing,Legal Obligation,Sales,Workday,30,Medium,False,True,False
+REC-01121,Employee,Security & Access Control,Legitimate Interest,HR,Salesforce CRM,30,Medium,False,True,False
+REC-00516,Customer,Marketing,Contract,HR,Workday,30,Medium,False,True,True
+REC-01158,Employee,Analytics & Reporting,Consent,Sales,Email Server,30,Medium,False,True,True
+REC-01164,Contractor,HR Management,Legal Obligation,HR,Oracle ERP,30,Medium,False,True,True
+REC-01820,Employee,Customer Service,Legitimate Interest,Legal,Internal DB,30,Medium,False,True,False
+REC-01821,Customer,Payroll Processing,Contract,Finance,Email Server,30,Medium,False,True,True
+REC-01801,Customer,Security & Access Control,Contract,Finance,Oracle ERP,30,Medium,False,True,True
+REC-01809,Employee,Marketing,Contract,Marketing,SAP HR,30,Medium,False,True,False
+REC-01784,Employee,Customer Service,Contract,Sales,Email Server,30,Medium,False,True,True
+REC-00164,Employee,Marketing,Contract,Legal,Access Control System,30,Medium,False,True,True
+REC-01734,Customer,Marketing,Contract,Legal,SAP HR,30,Medium,False,True,True
+REC-00326,Employee,Security & Access Control,Legitimate Interest,Marketing,Access Control System,30,Medium,False,True,False
+REC-01244,Customer,Analytics & Reporting,Consent,Sales,Email Server,30,Medium,False,True,True
+REC-01220,Customer,Security & Access Control,Contract,IT,Access Control System,30,Medium,False,True,True
+REC-00905,Employee,Security & Access Control,Contract,HR,Workday,30,Medium,False,True,True
+REC-00609,Applicant,Marketing,Legitimate Interest,Legal,Internal DB,30,Medium,False,True,False
+REC-00883,Employee,Analytics & Reporting,Contract,IT,Email Server,30,Medium,False,True,True
+REC-00886,Customer,Customer Service,Legitimate Interest,Marketing,Oracle ERP,30,Medium,False,True,True
+REC-01896,Customer,Security & Access Control,Consent,HR,Internal DB,30,Medium,False,True,False
+REC-01901,Applicant,Customer Service,Contract,Operations,Oracle ERP,30,Medium,False,True,True
+REC-01885,Customer,Security & Access Control,Legitimate Interest,IT,Oracle ERP,30,Medium,False,True,False
+REC-01652,Contractor,HR Management,Contract,Marketing,Email Server,30,Medium,False,True,False
+REC-00207,Contractor,Marketing,Legitimate Interest,Sales,SAP HR,30,Medium,False,True,True
+REC-01635,Employee,Analytics & Reporting,Legal Obligation,Legal,Salesforce CRM,30,Medium,False,True,True
+REC-00194,Contractor,Marketing,Contract,Finance,Salesforce CRM,30,Medium,False,True,False
+REC-01313,Employee,Customer Service,Consent,Legal,Salesforce CRM,30,Medium,False,True,False
+REC-01315,Employee,Marketing,Legitimate Interest,HR,SAP HR,30,Medium,False,True,False
+REC-00390,Applicant,Analytics & Reporting,Legal Obligation,Legal,Salesforce CRM,30,Medium,False,True,True
+REC-00393,Customer,HR Management,Legitimate Interest,HR,Internal DB,30,Medium,False,True,True
+REC-01302,Employee,Customer Service,Legal Obligation,Marketing,Salesforce CRM,30,Medium,False,True,False
+REC-01356,Employee,HR Management,Contract,Operations,Internal DB,30,Medium,False,True,False
+REC-01366,Customer,Security & Access Control,Legitimate Interest,Legal,Workday,30,Medium,False,True,False
+REC-00371,Employee,Analytics & Reporting,Contract,,SAP HR,30,Medium,False,True,True
+REC-00374,Customer,HR Management,Contract,Finance,Access Control System,30,Medium,False,True,False
+REC-01377,Customer,HR Management,Contract,HR,SAP HR,30,Medium,False,True,True
+REC-01766,Employee,Security & Access Control,Legitimate Interest,Marketing,Access Control System,30,Medium,False,True,True
+REC-01767,Employee,Security & Access Control,Legal Obligation,Sales,Internal DB,30,Medium,False,False,False
+REC-01773,Customer,Marketing,Legitimate Interest,Legal,Workday,30,Medium,False,True,False
+REC-01757,Customer,HR Management,Legitimate Interest,Sales,Internal DB,30,Medium,False,True,True
+REC-01739,Employee,Security & Access Control,Contract,Operations,Access Control System,30,Medium,False,True,False
+REC-01740,Customer,Analytics & Reporting,Contract,Operations,Internal DB,30,Medium,False,True,True
+REC-01746,Customer,Payroll Processing,Contract,Finance,Email Server,30,Medium,False,False,False
+REC-01779,Customer,Customer Service,Contract,Marketing,Salesforce CRM,30,Medium,False,True,True
+REC-01291,Applicant,Customer Service,Consent,Sales,Internal DB,30,Medium,False,True,False
+REC-01286,Customer,Analytics & Reporting,Legal Obligation,HR,Internal DB,30,Medium,False,True,True
+REC-01282,Contractor,Security & Access Control,Contract,Legal,Workday,30,Medium,False,True,True
+REC-00644,Employee,Payroll Processing,Consent,IT,Workday,30,Medium,False,True,True
+REC-00628,Customer,Customer Service,Contract,Finance,SAP HR,30,Medium,False,True,False
+REC-00629,Customer,Analytics & Reporting,Legitimate Interest,Operations,Oracle ERP,30,Medium,False,True,True
+REC-00657,Contractor,Analytics & Reporting,Legitimate Interest,IT,Oracle ERP,30,Medium,False,True,True
+REC-00871,Employee,Security & Access Control,Contract,HR,Email Server,30,Medium,False,True,True
+REC-00873,Employee,Payroll Processing,Contract,Operations,Workday,30,Medium,False,True,False
+REC-00174,Customer,Payroll Processing,Contract,IT,Email Server,30,Medium,False,True,True
+REC-00185,Contractor,Payroll Processing,Legal Obligation,Sales,Oracle ERP,30,Medium,False,True,False
+REC-01669,Employee,Security & Access Control,Contract,Marketing,Email Server,30,Medium,False,True,True
+REC-01655,Employee,Customer Service,Contract,HR,Salesforce CRM,30,Medium,False,False,False
+REC-01712,Customer,Marketing,Legal Obligation,Sales,Internal DB,30,Medium,False,True,True
+REC-01697,Customer,Analytics & Reporting,Contract,IT,Workday,30,Medium,False,True,True
+REC-00815,Customer,HR Management,Contract,IT,Access Control System,30,Medium,False,True,True
+REC-00784,Employee,Payroll Processing,Legitimate Interest,Operations,Oracle ERP,30,Medium,False,True,True
+REC-00733,Contractor,Analytics & Reporting,Contract,Marketing,Salesforce CRM,30,Medium,False,True,True
+REC-00745,Employee,Marketing,Contract,Sales,Access Control System,30,Medium,False,True,True
+REC-00009,Employee,Payroll Processing,Consent,HR,Email Server,30,Medium,False,True,True
+REC-01917,Customer,Security & Access Control,Legal Obligation,HR,Salesforce CRM,30,Medium,False,True,False
+REC-00025,Customer,Security & Access Control,Contract,IT,Salesforce CRM,25,Low,False,True,True
+REC-00026,Customer,Payroll Processing,Contract,Operations,Access Control System,25,Low,False,True,False
+REC-00033,Customer,Security & Access Control,Consent,Sales,SAP HR,25,Low,False,True,True
+REC-01981,Employee,Analytics & Reporting,Legitimate Interest,Finance,Access Control System,25,Low,False,True,True
+REC-00063,Employee,Customer Service,Legitimate Interest,HR,Access Control System,25,Low,False,True,True
+REC-00067,Employee,Analytics & Reporting,Legal Obligation,Marketing,Oracle ERP,25,Low,False,True,True
+REC-00069,Customer,Marketing,Legitimate Interest,Marketing,Internal DB,25,Low,False,True,True
+REC-01694,Employee,Analytics & Reporting,Contract,Sales,Internal DB,25,Low,False,True,False
+REC-01927,Customer,Marketing,Legal Obligation,Finance,Internal DB,25,Low,False,True,False
+REC-01948,Employee,Security & Access Control,Consent,IT,SAP HR,25,Low,False,True,True
+REC-01674,Applicant,Security & Access Control,Consent,Finance,Oracle ERP,25,Low,False,True,True
+REC-01659,Employee,Customer Service,Legal Obligation,HR,Email Server,25,Low,False,True,True
+REC-01704,Customer,Payroll Processing,Contract,Marketing,Access Control System,25,Low,False,True,True
+REC-01700,Customer,Security & Access Control,Legitimate Interest,Operations,Salesforce CRM,25,Low,False,True,True
+REC-01699,Customer,Customer Service,Consent,HR,Email Server,25,Low,False,True,True
+REC-01596,Applicant,Analytics & Reporting,Legal Obligation,Sales,Internal DB,25,Low,False,True,True
+REC-00241,Customer,Payroll Processing,Legitimate Interest,Operations,Salesforce CRM,25,Low,False,True,True
+REC-01504,Contractor,Payroll Processing,Contract,Legal,Salesforce CRM,25,Low,False,True,True
+REC-01496,Customer,Customer Service,Consent,Legal,Internal DB,25,Low,False,True,True
+REC-00191,Applicant,HR Management,Legal Obligation,Finance,Internal DB,25,Low,False,True,False
+REC-00182,Contractor,Analytics & Reporting,Legitimate Interest,IT,Access Control System,25,Low,False,True,True
+REC-01616,Customer,Marketing,Consent,HR,Oracle ERP,25,Low,False,True,False
+REC-01603,Employee,Analytics & Reporting,Legitimate Interest,Operations,Access Control System,25,Low,False,True,False
+REC-00245,Employee,Payroll Processing,Legitimate Interest,Marketing,Oracle ERP,25,Low,False,True,True
+REC-01622,Employee,Customer Service,Legitimate Interest,Operations,Salesforce CRM,25,Low,False,True,True
+REC-00234,Customer,Security & Access Control,Consent,Legal,Email Server,25,Low,False,True,True
+REC-00397,Employee,Payroll Processing,Legitimate Interest,IT,SAP HR,25,Low,False,True,False
+REC-00375,Employee,Analytics & Reporting,Contract,Operations,Salesforce CRM,25,Low,False,True,True
+REC-00379,Customer,Analytics & Reporting,Legitimate Interest,Sales,Salesforce CRM,25,Low,False,True,False
+REC-00376,Employee,Security & Access Control,Legitimate Interest,Marketing,Workday,25,Low,False,True,True
+REC-00387,Customer,Marketing,Contract,Finance,Salesforce CRM,25,Low,False,True,True
+REC-01388,Employee,Analytics & Reporting,Contract,Legal,Oracle ERP,25,Low,False,True,True
+REC-01395,Applicant,Customer Service,Contract,Legal,Salesforce CRM,25,Low,False,True,True
+REC-01403,Customer,Security & Access Control,Contract,Marketing,Internal DB,25,Low,False,True,False
+REC-01412,Customer,Marketing,Consent,HR,Workday,25,Low,False,True,True
+REC-01753,Customer,Marketing,Legitimate Interest,Finance,Oracle ERP,25,Low,False,True,True
+REC-00377,Employee,Payroll Processing,Consent,IT,Salesforce CRM,25,Low,False,True,False
+REC-01434,Employee,HR Management,Contract,Operations,Access Control System,25,Low,False,True,True
+REC-01441,Customer,Marketing,Contract,Operations,Internal DB,25,Low,False,True,False
+REC-01473,Customer,Marketing,Consent,Marketing,Workday,25,Low,False,True,True
+REC-00355,Employee,Analytics & Reporting,Legal Obligation,Marketing,Oracle ERP,25,Low,False,True,True
+REC-01418,Customer,Security & Access Control,Legal Obligation,Finance,Access Control System,25,Low,False,True,True
+REC-01426,Customer,Analytics & Reporting,Contract,Finance,Salesforce CRM,25,Low,False,True,True
+REC-00287,Contractor,Analytics & Reporting,Consent,HR,Workday,25,Low,False,True,False
+REC-01472,Employee,Analytics & Reporting,Legitimate Interest,HR,Salesforce CRM,25,Low,False,True,True
+REC-00266,Applicant,Security & Access Control,Contract,Finance,Salesforce CRM,25,Low,False,True,False
+REC-00264,Employee,Marketing,Consent,HR,Access Control System,25,Low,False,True,True
+REC-00434,Employee,Marketing,Consent,Marketing,Email Server,25,Low,False,True,False
+REC-01248,Customer,Customer Service,Contract,HR,Email Server,25,Low,False,True,False
+REC-01814,Employee,HR Management,Contract,Operations,Access Control System,25,Low,False,True,False
+REC-01800,Contractor,Marketing,Contract,Finance,Oracle ERP,25,Low,False,True,True
+REC-01786,Employee,Security & Access Control,Consent,IT,Internal DB,25,Low,False,True,True
+REC-01783,Customer,Security & Access Control,Legitimate Interest,Finance,Internal DB,25,Low,False,True,False
+REC-01289,Customer,Analytics & Reporting,Legitimate Interest,Operations,Workday,25,Low,False,True,False
+REC-01280,Employee,Security & Access Control,Contract,Sales,Workday,25,Low,False,True,True
+REC-01294,Employee,Payroll Processing,Legitimate Interest,Finance,SAP HR,25,Low,False,True,False
+REC-01292,Employee,HR Management,Consent,Marketing,SAP HR,25,Low,False,True,True
+REC-01364,Customer,Payroll Processing,Contract,Marketing,Workday,25,Low,False,True,False
+REC-01306,Employee,Analytics & Reporting,Contract,HR,Oracle ERP,25,Low,False,True,True
+REC-01347,Employee,Customer Service,Legitimate Interest,Sales,SAP HR,25,Low,False,True,True
+REC-01333,Customer,Analytics & Reporting,Legitimate Interest,Legal,Internal DB,25,Low,False,True,True
+REC-01319,Customer,Analytics & Reporting,Contract,IT,Internal DB,25,Low,False,True,True
+REC-01383,Customer,Customer Service,Contract,Finance,Oracle ERP,25,Low,False,True,False
+REC-01310,Contractor,Marketing,Contract,Sales,Workday,25,Low,False,True,False
+REC-01314,Applicant,Analytics & Reporting,Contract,Legal,Oracle ERP,25,Low,False,True,True
+REC-01269,Applicant,HR Management,Consent,,SAP HR,25,Low,False,True,False
+REC-00409,Employee,Security & Access Control,Contract,Sales,Salesforce CRM,25,Low,False,True,False
+REC-00394,Contractor,Security & Access Control,Consent,HR,SAP HR,25,Low,False,True,True
+REC-00010,Customer,Payroll Processing,Contract,Finance,Oracle ERP,25,Low,False,True,True
+REC-01912,Contractor,Payroll Processing,Contract,Sales,Salesforce CRM,25,Low,False,True,True
+REC-00753,Customer,Payroll Processing,Contract,Sales,Salesforce CRM,25,Low,False,True,True
+REC-00793,Customer,Payroll Processing,Legal Obligation,IT,Workday,25,Low,False,True,False
+REC-00798,Customer,Marketing,Consent,IT,Salesforce CRM,25,Low,False,True,False
+REC-00813,Employee,Payroll Processing,Consent,Operations,Workday,25,Low,False,True,False
+REC-00814,Employee,Customer Service,Consent,HR,Oracle ERP,25,Low,False,True,False
+REC-00666,Customer,HR Management,Legitimate Interest,Operations,Workday,25,Low,False,True,False
+REC-00670,Employee,Security & Access Control,Legal Obligation,Marketing,Oracle ERP,25,Low,False,True,True
+REC-00649,Employee,Marketing,Consent,Legal,SAP HR,25,Low,False,True,False
+REC-00880,Contractor,Marketing,Consent,Operations,SAP HR,25,Low,False,True,False
+REC-01103,Applicant,Marketing,Consent,Operations,Internal DB,25,Low,False,True,True
+REC-01057,Employee,HR Management,Legitimate Interest,HR,Access Control System,25,Low,False,True,False
+REC-00527,Employee,Marketing,Consent,Operations,Workday,25,Low,False,True,False
+REC-01037,Customer,Marketing,Legitimate Interest,Sales,Access Control System,25,Low,False,True,True
+REC-00994,Customer,Payroll Processing,Legal Obligation,Finance,Workday,25,Low,False,True,False
+REC-00557,Contractor,Marketing,Contract,Operations,Oracle ERP,25,Low,False,True,False
+REC-00085,Applicant,Customer Service,Consent,Legal,Access Control System,25,Low,False,True,False
+REC-00083,Employee,Customer Service,Legal Obligation,Operations,Internal DB,25,Low,False,True,True
+REC-00975,Contractor,Payroll Processing,Consent,Operations,Workday,25,Low,False,True,True
+REC-00977,Customer,Payroll Processing,Legitimate Interest,IT,Salesforce CRM,25,Low,False,True,True
+REC-00985,Employee,HR Management,Legal Obligation,Operations,Oracle ERP,25,Low,False,True,False
+REC-00986,Customer,Security & Access Control,Contract,IT,Email Server,25,Low,False,True,False
+REC-01151,Customer,Security & Access Control,Contract,Sales,Internal DB,25,Low,False,True,True
+REC-00131,Employee,Security & Access Control,Legal Obligation,HR,Access Control System,25,Low,False,True,True
+REC-00132,Customer,Marketing,Contract,Operations,Email Server,25,Low,False,True,True
+REC-00539,Contractor,Analytics & Reporting,Legitimate Interest,HR,Salesforce CRM,25,Low,False,True,True
+REC-00502,Customer,HR Management,Legitimate Interest,Marketing,Salesforce CRM,25,Low,False,True,True
+REC-00504,Employee,Marketing,Contract,HR,Internal DB,25,Low,False,True,True
+REC-00511,Contractor,Marketing,Consent,IT,SAP HR,25,Low,False,True,False
+REC-00514,Customer,Customer Service,Legitimate Interest,Operations,Email Server,25,Low,False,False,True
+REC-01146,Customer,Marketing,Legitimate Interest,Operations,Salesforce CRM,25,Low,False,True,True
+REC-01161,Applicant,Marketing,Contract,Operations,Salesforce CRM,25,Low,False,True,False
+REC-01825,Customer,Analytics & Reporting,Legitimate Interest,Marketing,Salesforce CRM,25,Low,False,True,True
+REC-00492,Employee,Analytics & Reporting,Contract,HR,Oracle ERP,25,Low,False,True,False
+REC-01236,Customer,Customer Service,Legitimate Interest,Finance,Internal DB,25,Low,False,True,True
+REC-01170,Customer,Security & Access Control,Legitimate Interest,Operations,Access Control System,25,Low,False,True,True
+REC-00483,Employee,Security & Access Control,Legitimate Interest,Legal,Workday,25,Low,False,True,True
+REC-01235,Customer,Payroll Processing,Contract,IT,Oracle ERP,25,Low,False,True,False
+REC-01214,Contractor,Customer Service,Legal Obligation,Finance,Oracle ERP,25,Low,False,True,True
+REC-01215,Customer,Analytics & Reporting,Contract,Marketing,Access Control System,25,Low,False,True,True
+REC-01202,Employee,Customer Service,Legal Obligation,Marketing,Internal DB,25,Low,False,True,True
+REC-00451,Applicant,HR Management,Legitimate Interest,Sales,Email Server,25,Low,False,True,False
+REC-00006,Applicant,Payroll Processing,Contract,Legal,Internal DB,25,Low,False,True,True
+REC-01916,Employee,Marketing,Contract,Marketing,Salesforce CRM,25,Low,False,True,True
+REC-01906,Contractor,Customer Service,Contract,Marketing,Salesforce CRM,25,Low,False,True,False
+REC-00682,Applicant,Security & Access Control,Legal Obligation,Marketing,Internal DB,25,Low,False,True,False
+REC-01984,Employee,Payroll Processing,Contract,IT,Internal DB,25,Low,False,True,False
+REC-00747,Employee,Payroll Processing,Consent,HR,Salesforce CRM,25,Low,False,True,True
+REC-00885,Customer,Payroll Processing,Contract,Sales,Internal DB,25,Low,False,True,True
+REC-00944,Contractor,Customer Service,Legitimate Interest,Legal,Workday,25,Low,False,True,False
+REC-00907,Customer,Security & Access Control,Legitimate Interest,Marketing,Email Server,25,Low,False,True,True
+REC-00914,Contractor,Security & Access Control,Contract,IT,Workday,25,Low,False,True,True
+REC-00936,Customer,Security & Access Control,Contract,Finance,Workday,25,Low,False,True,True
+REC-01902,Customer,Analytics & Reporting,Legitimate Interest,Marketing,SAP HR,25,Low,False,True,False
+REC-00743,Contractor,Security & Access Control,Contract,Operations,Access Control System,25,Low,False,True,True
+REC-01900,Customer,Customer Service,Consent,Finance,Salesforce CRM,25,Low,False,False,True
+REC-00851,Customer,Customer Service,Legal Obligation,Marketing,Workday,25,Low,False,True,True
+REC-00643,Customer,HR Management,Legitimate Interest,Finance,Internal DB,25,Low,False,True,False
+REC-00099,Contractor,HR Management,Legal Obligation,Legal,Internal DB,25,Low,False,True,True
+REC-00100,Contractor,Marketing,Contract,Finance,Salesforce CRM,25,Low,False,True,True
+REC-01866,Customer,Analytics & Reporting,Legitimate Interest,Marketing,Email Server,25,Low,False,True,False
+REC-01872,Customer,Customer Service,Contract,Operations,Access Control System,25,Low,False,True,False
+REC-01891,Customer,Analytics & Reporting,Legal Obligation,Marketing,Access Control System,25,Low,False,True,True
+REC-00622,Contractor,Security & Access Control,Legal Obligation,IT,Oracle ERP,25,Low,False,True,False
+REC-00587,Employee,Marketing,Legitimate Interest,Operations,Salesforce CRM,25,Low,False,True,True
+REC-00586,Customer,Analytics & Reporting,Legitimate Interest,Sales,Internal DB,25,Low,False,True,True
+REC-00902,Applicant,Marketing,Legal Obligation,Legal,SAP HR,25,Low,False,True,True
+REC-00590,Applicant,Security & Access Control,Legal Obligation,Sales,Access Control System,25,Low,False,True,True
+REC-00932,Employee,Marketing,Consent,Sales,Email Server,25,Low,False,True,False
+REC-01018,Employee,Marketing,Contract,HR,Internal DB,20,Low,False,True,True
+REC-01013,Applicant,Marketing,Consent,HR,Access Control System,20,Low,False,True,True
+REC-01015,Employee,Payroll Processing,Consent,Finance,Email Server,20,Low,False,True,True
+REC-01883,Employee,Customer Service,Contract,Sales,Oracle ERP,20,Low,False,True,False
+REC-00799,Employee,HR Management,Contract,Sales,Internal DB,20,Low,False,True,False
+REC-01507,Employee,Customer Service,Contract,IT,SAP HR,20,Low,False,True,True
+REC-01586,Customer,Security & Access Control,Legitimate Interest,HR,Access Control System,20,Low,False,True,False
+REC-00211,Customer,Security & Access Control,Legitimate Interest,Sales,SAP HR,20,Low,False,True,True
+REC-01631,Customer,Marketing,Contract,Finance,Workday,20,Low,False,True,False
+REC-01625,Contractor,Analytics & Reporting,Legitimate Interest,Marketing,Internal DB,20,Low,False,True,False
+REC-00176,Customer,Customer Service,Contract,Finance,Salesforce CRM,20,Low,False,True,False
+REC-01932,Employee,Marketing,Legal Obligation,Sales,Internal DB,20,Low,False,True,False
+REC-01658,Employee,Payroll Processing,Consent,Legal,Oracle ERP,20,Low,False,True,False
+REC-01733,Employee,Payroll Processing,Legitimate Interest,IT,Access Control System,20,Low,False,True,True
+REC-01685,Employee,HR Management,Contract,Marketing,Access Control System,20,Low,False,True,True
+REC-01975,Contractor,Analytics & Reporting,Legitimate Interest,Sales,Internal DB,20,Low,False,True,False
+REC-01002,Customer,Customer Service,Legitimate Interest,Legal,Workday,20,Low,False,True,False
+REC-01346,Employee,Analytics & Reporting,Consent,Sales,Internal DB,20,Low,False,True,False
+REC-01338,Applicant,Payroll Processing,Legitimate Interest,HR,Oracle ERP,20,Low,False,True,True
+REC-01797,Customer,Marketing,Consent,IT,Oracle ERP,20,Low,False,True,True
+REC-00433,Customer,Security & Access Control,Legal Obligation,Legal,Oracle ERP,20,Low,False,True,True
+REC-00328,Applicant,HR Management,Legitimate Interest,Sales,Oracle ERP,20,Low,False,True,False
+REC-00299,Employee,Payroll Processing,Legitimate Interest,Operations,Internal DB,20,Low,False,True,False
+REC-00288,Employee,HR Management,Consent,Finance,Oracle ERP,20,Low,False,True,False
+REC-01471,Contractor,Customer Service,Consent,IT,SAP HR,20,Low,False,True,True
+REC-00277,Contractor,Marketing,Contract,Sales,Salesforce CRM,20,Low,False,True,True
+REC-00272,Customer,Payroll Processing,Legitimate Interest,Operations,Oracle ERP,20,Low,False,True,True
+REC-01617,Employee,Security & Access Control,Contract,Operations,Access Control System,20,Low,False,True,False
+REC-00255,Employee,Marketing,Contract,Sales,Internal DB,20,Low,False,True,False
+REC-01729,Employee,HR Management,Contract,,Internal DB,20,Low,False,True,True
+REC-01524,Customer,Security & Access Control,Consent,Finance,Workday,20,Low,False,True,True
+REC-01535,Employee,HR Management,Legitimate Interest,Finance,SAP HR,20,Low,False,True,True
+REC-01725,Customer,HR Management,Legitimate Interest,Marketing,Email Server,20,Low,False,True,True
+REC-01285,Employee,Analytics & Reporting,Contract,Operations,Access Control System,20,Low,False,True,True
+REC-00426,Employee,HR Management,Legal Obligation,Legal,Email Server,20,Low,False,True,True
+REC-00414,Customer,Analytics & Reporting,Contract,IT,Oracle ERP,20,Low,False,True,False
+REC-00417,Contractor,Security & Access Control,Legitimate Interest,Operations,Email Server,20,Low,False,True,False
+REC-00751,Customer,HR Management,Consent,Finance,Oracle ERP,20,Low,False,True,True
+REC-00769,Employee,Payroll Processing,Legitimate Interest,Legal,Salesforce CRM,20,Low,False,True,False
+REC-00719,Employee,Marketing,Contract,HR,Internal DB,20,Low,False,True,True
+REC-00726,Contractor,HR Management,Contract,Finance,Workday,20,Low,False,True,False
+REC-00817,Employee,Marketing,Contract,Operations,Email Server,20,Low,False,True,True
+REC-00877,Customer,Customer Service,Contract,IT,Email Server,20,Low,False,True,True
+REC-00669,Contractor,Payroll Processing,Legitimate Interest,Legal,Email Server,20,Low,False,True,True
+REC-00768,Customer,Marketing,Consent,Marketing,Oracle ERP,20,Low,False,True,False
+REC-00613,Employee,Security & Access Control,Contract,Marketing,Salesforce CRM,20,Low,False,True,False
+REC-00603,Employee,Customer Service,Legitimate Interest,Finance,Workday,20,Low,False,True,True
+REC-00602,Customer,Marketing,Contract,Finance,Internal DB,20,Low,False,True,True
+REC-00567,Employee,Payroll Processing,Legal Obligation,IT,SAP HR,20,Low,False,True,True
+REC-01841,Customer,HR Management,Contract,Legal,Email Server,20,Low,False,True,False
+REC-00551,Contractor,Customer Service,Contract,HR,Workday,20,Low,False,True,True
+REC-01847,Employee,HR Management,Consent,Finance,SAP HR,20,Low,False,True,True
+REC-00076,Applicant,Customer Service,Contract,IT,Access Control System,20,Low,False,True,False
+REC-01050,Customer,HR Management,Legal Obligation,Marketing,Email Server,20,Low,False,True,True
+REC-00998,Employee,Analytics & Reporting,Contract,HR,SAP HR,20,Low,False,True,False
+REC-01008,Customer,HR Management,Contract,IT,Workday,20,Low,False,True,False
+REC-00522,Customer,Payroll Processing,Legitimate Interest,Marketing,Workday,20,Low,False,True,True
+REC-01216,Employee,Customer Service,Consent,HR,Salesforce CRM,20,Low,False,True,False
+REC-00437,Contractor,HR Management,Contract,HR,Oracle ERP,20,Low,False,True,False
+REC-01169,Customer,Payroll Processing,Consent,Finance,Access Control System,20,Low,False,True,True
+REC-00481,Customer,Customer Service,Contract,Sales,Internal DB,20,Low,False,True,True
+REC-01116,Customer,Marketing,Legitimate Interest,HR,Oracle ERP,20,Low,False,True,True
+REC-01184,Employee,Customer Service,Contract,Operations,Internal DB,20,Low,False,True,True
+REC-01168,Customer,Analytics & Reporting,Legal Obligation,Legal,SAP HR,20,Low,False,True,True
+REC-00497,Applicant,Customer Service,Legitimate Interest,HR,Internal DB,20,Low,False,True,True
+REC-00541,Employee,Payroll Processing,Contract,Marketing,Access Control System,20,Low,False,True,True
+REC-01156,Employee,Analytics & Reporting,Contract,HR,Internal DB,20,Low,False,True,True
+REC-00542,Customer,HR Management,Consent,Operations,SAP HR,20,Low,False,True,True
+REC-01854,Customer,Customer Service,Legal Obligation,Legal,Internal DB,20,Low,False,True,True
+REC-01999,Contractor,Security & Access Control,Contract,HR,Email Server,20,Low,False,True,True
+REC-01907,Customer,Analytics & Reporting,Consent,IT,Access Control System,20,Low,False,True,True
+REC-00928,Employee,Security & Access Control,Consent,Sales,Internal DB,20,Low,False,True,True
+REC-00623,Employee,HR Management,Contract,Marketing,Access Control System,20,Low,False,True,True
+REC-00913,Customer,Marketing,Contract,IT,Access Control System,20,Low,False,True,True
+REC-01870,Employee,HR Management,Consent,Legal,Internal DB,20,Low,False,True,True
+REC-01445,Employee,Customer Service,Contract,Operations,Internal DB,15,Low,False,True,False
+REC-01774,Customer,Payroll Processing,Contract,IT,Salesforce CRM,15,Low,False,True,True
+REC-01951,Customer,HR Management,Contract,HR,Oracle ERP,15,Low,False,True,False
+REC-01512,Customer,Customer Service,Legal Obligation,HR,SAP HR,15,Low,False,True,False
+REC-01485,Customer,Customer Service,Contract,Operations,SAP HR,15,Low,False,True,True
+REC-01370,Employee,Marketing,Contract,Legal,Salesforce CRM,15,Low,False,True,True
+REC-00330,Applicant,Security & Access Control,Legitimate Interest,Marketing,Email Server,15,Low,False,True,True
+REC-01381,Applicant,Security & Access Control,Contract,IT,Access Control System,15,Low,False,True,True
+REC-01770,Employee,Payroll Processing,Consent,Sales,Salesforce CRM,15,Low,False,True,True
+REC-01407,Customer,Payroll Processing,Legitimate Interest,Legal,Email Server,15,Low,False,True,True
+REC-00553,Customer,Customer Service,Contract,IT,Workday,15,Low,False,True,True
+REC-01804,Contractor,Payroll Processing,Contract,HR,Workday,15,Low,False,True,False
+REC-00075,Employee,Payroll Processing,Contract,Sales,Workday,15,Low,False,True,False
+REC-00081,Customer,Security & Access Control,Contract,HR,SAP HR,15,Low,False,True,True
+REC-01090,Employee,Security & Access Control,Legitimate Interest,Sales,Oracle ERP,15,Low,False,True,True
+REC-01068,Employee,HR Management,Consent,Sales,Oracle ERP,15,Low,False,True,False
+REC-01063,Employee,Payroll Processing,Legitimate Interest,HR,Access Control System,15,Low,False,True,True
+REC-01198,Customer,Customer Service,Consent,HR,Access Control System,15,Low,False,True,False
+REC-00660,Customer,HR Management,Contract,Marketing,Access Control System,15,Low,False,True,True
+REC-01845,Employee,Analytics & Reporting,Contract,Operations,Internal DB,15,Low,False,True,False
+REC-00892,Customer,Security & Access Control,Consent,IT,SAP HR,15,Low,False,True,False
+REC-00946,Employee,Analytics & Reporting,Consent,Sales,Access Control System,15,Low,False,True,False
+REC-00624,Contractor,Customer Service,Contract,IT,Internal DB,15,Low,False,True,True
+REC-00216,Employee,Customer Service,Contract,Operations,Access Control System,10,Low,False,True,False
+REC-01888,Contractor,Customer Service,Legitimate Interest,IT,Workday,10,Low,False,True,True
+REC-01915,Contractor,Payroll Processing,Legitimate Interest,HR,Internal DB,5,Low,False,True,False
